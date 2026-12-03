@@ -1,6 +1,6 @@
 {
  "title": "Roz Show Up Karo",
- "duration": 145.92,
+ "duration": 146.95,
  "shots": [
   {
    "id": "a01",
@@ -556,7 +556,7 @@
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Kuch nahi yaar... motivation hi nahi aata."
   },
   {
    "id": "e04",
@@ -571,7 +571,7 @@
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Motivation ka wait mat kar. Bas aa ja. Roz."
   },
   {
    "id": "e05",
@@ -586,7 +586,7 @@
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Das minute. Bas das minute."
   },
   {
    "id": "e06",
@@ -594,29 +594,29 @@
    "scene": "Close-up: HERO, a tiny spark",
    "say": "d14",
    "start": 85.07,
-   "end": 87.52,
+   "end": 87.47,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Sirf das minute?"
   },
   {
    "id": "f01",
    "set": "room",
    "scene": "Night: HERO looks at the dusty sneakers by the door; the Doubt behind",
    "say": "d15",
-   "start": 87.52,
-   "end": 90.52,
+   "start": 87.47,
+   "end": 90.78,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Tumse nahi hoga."
   },
   {
    "id": "f02",
@@ -630,14 +630,14 @@
     }
    ],
    "say": "d16",
-   "start": 90.52,
-   "end": 93.72,
+   "start": 90.78,
+   "end": 93.98,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "notes": "",
-   "line": ""
+   "line": "Das minute... ho jayega."
   },
   {
    "id": "f03",
@@ -650,8 +650,8 @@
      "gain": -14
     }
    ],
-   "start": 93.72,
-   "end": 95.92,
+   "start": 93.98,
+   "end": 96.18,
    "in": {
     "type": "cut"
    },
@@ -670,8 +670,8 @@
      "gain": -10
     }
    ],
-   "start": 95.92,
-   "end": 97.92,
+   "start": 96.18,
+   "end": 98.18,
    "in": {
     "type": "cut"
    },
@@ -692,27 +692,27 @@
     "gain": -22
    },
    "say": "d17",
-   "start": 97.92,
-   "end": 101.52,
+   "start": 98.18,
+   "end": 102.55,
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Aaj chhod do... thand hai."
   },
   {
    "id": "g02",
    "set": "terrace",
    "scene": "HERO panting but smiling",
    "say": "d18",
-   "start": 101.52,
-   "end": 104.32,
+   "start": 102.55,
+   "end": 105.35,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Bas aaya hoon. Kaafi hai."
   },
   {
    "id": "g03",
@@ -739,8 +739,8 @@
      "gain": -12
     }
    ],
-   "start": 104.32,
-   "end": 106.52,
+   "start": 105.35,
+   "end": 107.55,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -756,8 +756,8 @@
      "gain": -14
     }
    ],
-   "start": 106.52,
-   "end": 109.32,
+   "start": 107.55,
+   "end": 110.35,
    "in": {
     "type": "cut"
    },
@@ -780,8 +780,8 @@
      "gain": -14
     }
    ],
-   "start": 109.32,
-   "end": 111.52,
+   "start": 110.35,
+   "end": 112.55,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -797,8 +797,8 @@
      "gain": -10
     }
    ],
-   "start": 111.52,
-   "end": 113.72,
+   "start": 112.55,
+   "end": 114.75,
    "in": {
     "type": "cut"
    },
@@ -815,15 +815,15 @@
     "gain": -22
    },
    "say": "d19",
-   "start": 113.72,
-   "end": 117.72,
+   "start": 114.75,
+   "end": 118.75,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Aaj bahut thaka hoon... bas paanch minute."
   },
   {
    "id": "g08",
@@ -837,8 +837,8 @@
      "gain": -10
     }
    ],
-   "start": 117.72,
-   "end": 120.32,
+   "start": 118.75,
+   "end": 121.35,
    "in": {
     "type": "cut"
    },
@@ -866,8 +866,8 @@
      "gain": -12
     }
    ],
-   "start": 120.32,
-   "end": 122.72,
+   "start": 121.35,
+   "end": 123.75,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -880,8 +880,8 @@
     "name": "roomtone",
     "gain": -26
    },
-   "start": 122.72,
-   "end": 125.72,
+   "start": 123.75,
+   "end": 126.75,
    "in": {
     "type": "cut"
    },
@@ -895,15 +895,15 @@
    "set": "room",
    "scene": "The corner: a TINY Doubt squeaks",
    "say": "d20",
-   "start": 125.72,
-   "end": 128.72,
+   "start": 126.75,
+   "end": 129.75,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Tumse... nahi hoga..."
   },
   {
    "id": "h04",
@@ -916,8 +916,8 @@
      "gain": -14
     }
    ],
-   "start": 128.72,
-   "end": 130.92,
+   "start": 129.75,
+   "end": 131.95,
    "in": {
     "type": "cut"
    },
@@ -930,15 +930,15 @@
    "set": "room",
    "scene": "HERO crouches and answers the tiny Doubt",
    "say": "d21",
-   "start": 130.92,
-   "end": 133.72,
+   "start": 131.95,
+   "end": 134.75,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": ""
+   "line": "Ho raha hai. Roz."
   },
   {
    "id": "h06",
@@ -957,8 +957,8 @@
      "gain": -8
     }
    ],
-   "start": 133.72,
-   "end": 135.92,
+   "start": 134.75,
+   "end": 136.95,
    "in": {
     "type": "cut"
    },
@@ -982,8 +982,8 @@
      "gain": -14
     }
    ],
-   "start": 135.92,
-   "end": 139.12,
+   "start": 136.95,
+   "end": 140.15,
    "in": {
     "type": "cut"
    },
@@ -1000,8 +1000,8 @@
     "dur": 0.6
    },
    "captions": false,
-   "start": 139.12,
-   "end": 142.72,
+   "start": 140.15,
+   "end": 143.75,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1016,8 +1016,8 @@
     "dur": 0.4
    },
    "captions": false,
-   "start": 142.72,
-   "end": 145.92,
+   "start": 143.75,
+   "end": 146.95,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1053,37 +1053,37 @@
    "start": 69.87,
    "mood": "calm",
    "intensity": 0.3,
-   "end": 90.52
+   "end": 90.78
   },
   {
-   "start": 90.52,
+   "start": 90.78,
    "mood": "hopeful",
    "intensity": 0.45,
-   "end": 104.32
+   "end": 105.35
   },
   {
-   "start": 104.32,
+   "start": 105.35,
    "mood": "triumph",
    "intensity": 0.6,
-   "end": 113.72
+   "end": 114.75
   },
   {
-   "start": 113.72,
+   "start": 114.75,
    "mood": "sad",
    "intensity": 0.3,
-   "end": 120.32
+   "end": 121.35
   },
   {
-   "start": 120.32,
+   "start": 121.35,
    "mood": "triumph",
    "intensity": 0.75,
-   "end": 139.12
+   "end": 140.15
   },
   {
-   "start": 139.12,
+   "start": 140.15,
    "mood": "calm",
    "intensity": 0.35,
-   "end": 145.92
+   "end": 146.95
   }
  ],
  "sfx": []

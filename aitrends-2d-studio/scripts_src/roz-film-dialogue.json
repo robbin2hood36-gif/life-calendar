@@ -1,31 +1,134 @@
 {
  "voices": {
-  "hero":   {"ref": "build_vo/roz-show-up-vs/ref_hero.wav", "ref_text": "मैं रोज़ आऊँगा। चाहे कुछ भी हो जाए, मैं रुकूँगा नहीं।", "speed": 0.95},
-  "doubt":  {"ref": "build_vo/roz-show-up-vs/ref_monster.wav", "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।", "speed": 0.85, "fx": "doubt"},
-  "tiny":   {"ref": "build_vo/roz-show-up-vs/ref_monster.wav", "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।", "speed": 0.9, "fx": "tiny"},
-  "friend": {"instruct": "male, young adult, high pitch", "seed": 11, "speed": 1.0, "ref_text": "अरे भाई, कैसा है? चल, आज साथ में शुरू करते हैं। मज़ा आएगा।"}
+  "hero": {
+   "ref": "build_vo/roz-show-up-vs/ref_hero.wav",
+   "ref_text": "मैं रोज़ आऊँगा। चाहे कुछ भी हो जाए, मैं रुकूँगा नहीं।",
+   "speed": 0.95
+  },
+  "doubt": {
+   "ref": "build_vo/roz-show-up-vs/ref_monster.wav",
+   "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।",
+   "speed": 0.85,
+   "fx": "doubt"
+  },
+  "tiny": {
+   "ref": "build_vo/roz-show-up-vs/ref_monster.wav",
+   "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।",
+   "speed": 0.9,
+   "fx": "tiny"
+  },
+  "friend": {
+   "instruct": "male, young adult, high pitch",
+   "seed": 11,
+   "speed": 1.0,
+   "ref_text": "अरे भाई, कैसा है? चल, आज साथ में शुरू करते हैं। मज़ा आएगा।"
+  }
  },
  "lines": {
-  "d01": {"who": "hero",   "hi": "कल से... सब बदलेगा।", "en": "Kal se... sab badlega."},
-  "d02": {"who": "hero",   "hi": "चलो! डे वन!", "en": "Chalo! Day one!"},
-  "d03": {"who": "hero",   "hi": "हो गया... पहला दिन!", "en": "Ho gaya... pehla din!"},
-  "d04": {"who": "doubt",  "hi": "बाहर बारिश है... आज रहने दो।", "en": "Bahar baarish hai... aaj rehne do."},
-  "d05": {"who": "hero",   "hi": "बस पाँच मिनट और...", "en": "Bas paanch minute aur..."},
-  "d06": {"who": "doubt",  "hi": "कल से पक्का।", "en": "Kal se pakka."},
-  "d07": {"who": "doubt",  "hi": "देखा? सब आगे निकल गए।", "en": "Dekha? Sab aage nikal gaye."},
-  "d08": {"who": "doubt",  "hi": "तुमसे नहीं होगा।", "en": "Tumse nahi hoga."},
-  "d09": {"who": "hero",   "hi": "शायद... मैं बना ही नहीं इसके लिए।", "en": "Shayad... main bana hi nahi iske liye."},
-  "d10": {"who": "friend", "hi": "भाई, कितना हुआ?", "en": "Bhai, kitna hua?"},
-  "d11": {"who": "hero",   "hi": "कुछ नहीं यार... मोटिवेशन ही नहीं आता।", "en": "Kuch nahi yaar... motivation hi nahi aata."},
-  "d12": {"who": "friend", "hi": "मोटिवेशन का वेट मत कर। बस आ जा। रोज़।", "en": "Motivation ka wait mat kar. Bas aa ja. Roz."},
-  "d13": {"who": "friend", "hi": "दस मिनट। बस दस मिनट।", "en": "Das minute. Bas das minute."},
-  "d14": {"who": "hero",   "hi": "सिर्फ़ दस मिनट?", "en": "Sirf das minute?"},
-  "d15": {"who": "doubt",  "hi": "तुमसे नहीं होगा।", "en": "Tumse nahi hoga."},
-  "d16": {"who": "hero",   "hi": "दस मिनट... हो जाएगा।", "en": "Das minute... ho jayega."},
-  "d17": {"who": "doubt",  "hi": "आज छोड़ दो... ठंड है।", "en": "Aaj chhod do... thand hai."},
-  "d18": {"who": "hero",   "hi": "बस आया हूँ। काफ़ी है।", "en": "Bas aaya hoon. Kaafi hai."},
-  "d19": {"who": "hero",   "hi": "आज बहुत थका हूँ... बस पाँच मिनट।", "en": "Aaj bahut thaka hoon... bas paanch minute."},
-  "d20": {"who": "tiny",   "hi": "तुमसे... नहीं होगा...", "en": "Tumse... nahi hoga..."},
-  "d21": {"who": "hero",   "hi": "हो रहा है। रोज़।", "en": "Ho raha hai. Roz."}
+  "d01": {
+   "who": "hero",
+   "hi": "कल से... सब बदलेगा।",
+   "en": "Kal se... sab badlega."
+  },
+  "d02": {
+   "who": "hero",
+   "hi": "चलो! डे वन!",
+   "en": "Chalo! Day one!"
+  },
+  "d03": {
+   "who": "hero",
+   "hi": "हो गया... पहला दिन!",
+   "en": "Ho gaya... pehla din!"
+  },
+  "d04": {
+   "who": "doubt",
+   "hi": "बाहर बारिश है... आज रहने दो।",
+   "en": "Bahar baarish hai... aaj rehne do."
+  },
+  "d05": {
+   "who": "hero",
+   "hi": "बस पाँच मिनट और...",
+   "en": "Bas paanch minute aur..."
+  },
+  "d06": {
+   "who": "doubt",
+   "hi": "कल से पक्का।",
+   "en": "Kal se pakka."
+  },
+  "d07": {
+   "who": "doubt",
+   "hi": "देखा? सब आगे निकल गए।",
+   "en": "Dekha? Sab aage nikal gaye."
+  },
+  "d08": {
+   "who": "doubt",
+   "hi": "तुमसे नहीं होगा।",
+   "en": "Tumse nahi hoga."
+  },
+  "d09": {
+   "who": "hero",
+   "hi": "शायद... मैं बना ही नहीं इसके लिए।",
+   "en": "Shayad... main bana hi nahi iske liye."
+  },
+  "d10": {
+   "who": "friend",
+   "hi": "भाई, कितना हुआ?",
+   "en": "Bhai, kitna hua?"
+  },
+  "d11": {
+   "who": "hero",
+   "hi": "कुछ नहीं यार... मोटिवेशन ही नहीं आता।",
+   "en": "Kuch nahi yaar... motivation hi nahi aata."
+  },
+  "d12": {
+   "who": "friend",
+   "hi": "मोटिवेशन का वेट मत कर। बस आ जा। रोज़।",
+   "en": "Motivation ka wait mat kar. Bas aa ja. Roz."
+  },
+  "d13": {
+   "who": "friend",
+   "hi": "दस मिनट। बस दस मिनट।",
+   "en": "Das minute. Bas das minute."
+  },
+  "d14": {
+   "who": "hero",
+   "hi": "सिर्फ़ दस मिनट?",
+   "en": "Sirf das minute?"
+  },
+  "d15": {
+   "who": "doubt",
+   "hi": "तुमसे नहीं होगा।",
+   "en": "Tumse nahi hoga."
+  },
+  "d16": {
+   "who": "hero",
+   "hi": "दस मिनट... हो जाएगा।",
+   "en": "Das minute... ho jayega."
+  },
+  "d17": {
+   "who": "doubt",
+   "hi": "आज छोड़ दो... बहुत सर्दी है।",
+   "en": "Aaj chhod do... bahut sardi hai."
+  },
+  "d18": {
+   "who": "hero",
+   "hi": "बस आया हूँ। काफ़ी है।",
+   "en": "Bas aaya hoon. Kaafi hai."
+  },
+  "d19": {
+   "who": "hero",
+   "hi": "आज बहुत थका हूँ... बस पाँच मिनट।",
+   "en": "Aaj bahut thaka hoon... bas paanch minute."
+  },
+  "d20": {
+   "who": "tiny",
+   "hi": "तुमसे... नहीं होगा...",
+   "en": "Tumse... nahi hoga..."
+  },
+  "d21": {
+   "who": "hero",
+   "hi": "हो रहा है। रोज़।",
+   "en": "Ho raha hai. Roz."
+  }
  }
 }

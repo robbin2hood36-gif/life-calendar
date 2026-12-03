@@ -551,7 +551,7 @@
  },
  "d17": {
   "who": "doubt",
-  "dur": 3.42,
+  "dur": 4.0,
   "words": [
    {
     "word": "Aaj",
@@ -572,19 +572,25 @@
     "end": 1.526
    },
    {
+    "word": "bahut",
+    "dev": "बहुत",
+    "start": 2.05,
+    "end": 2.807
+   },
+   {
     "word": "thand",
     "dev": "ठंड",
-    "start": 2.05,
-    "end": 2.763
+    "start": 2.856,
+    "end": 3.445
    },
    {
     "word": "hai.",
     "dev": "है।",
-    "start": 2.808,
-    "end": 3.317
+    "start": 3.482,
+    "end": 3.903
    }
   ],
-  "en": "Aaj chhod do... thand hai."
+  "en": "Aaj chhod do... bahut thand hai."
  },
  "d18": {
   "who": "hero",
@@ -671,5 +677,61 @@
    }
   ],
   "en": "Aaj bahut thaka hoon... bas paanch minute."
+ },
+ "d20": {
+  "who": "tiny",
+  "dur": 1.66,
+  "words": [
+   {
+    "word": "Tumse",
+    "dev": "तुमसे",
+    "start": 0.05,
+    "end": 0.426
+   },
+   {
+    "word": "nahi",
+    "dev": "नहीं",
+    "start": 0.95,
+    "end": 1.251
+   },
+   {
+    "word": "hoga",
+    "dev": "होगा",
+    "start": 1.27,
+    "end": 1.571
+   }
+  ],
+  "en": "Tumse... nahi hoga..."
+ },
+ "d21": {
+  "who": "hero",
+  "dur": 1.17,
+  "words": [
+   {
+    "word": "Ho",
+    "dev": "हो",
+    "start": 0.05,
+    "end": 0.256
+   },
+   {
+    "word": "raha",
+    "dev": "रहा",
+    "start": 0.269,
+    "end": 0.557
+   },
+   {
+    "word": "hai.",
+    "dev": "है।",
+    "start": 0.575,
+    "end": 0.781
+   },
+   {
+    "word": "Roz.",
+    "dev": "रोज़।",
+    "start": 0.794,
+    "end": 1.082
+   }
+  ],
+  "en": "Ho raha hai. Roz."
  }
 }

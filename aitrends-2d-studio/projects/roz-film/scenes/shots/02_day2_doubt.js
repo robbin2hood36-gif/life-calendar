@@ -154,7 +154,7 @@ function fairyLightsDim(g, t) { for (let i = 0; i < 12; i++) glow(g, 100 + i * 1
 registerShot('d07', { draw(g, t, info) {
   const c = { ...cam(t, info.dur, { z0: 1.0, z1: 1.1 }) }; const sh = shake(t, 5, 3); c.x += sh[0]; c.y += sh[1]; const T = TIMES.night;
   layer(g, c, 1, (g) => { g.fillStyle = shade3(T.wall); g.fillRect(-300, -300, 2600, 1800); g.fillStyle = T.floor; g.fillRect(-300, 900, 2600, 600);
-    doubt(g, 960, 1150, lerp(400, 470, ease.out(prog(t, 0, 1.2))), t, { moodE: 'sly', density: 1.3 });
+    doubt(g, 960, 1150, lerp(350, 410, ease.out(prog(t, 0, 1.2))), t, { moodE: 'sly', density: 1.3 });
     person(g, { x: 960, y: 1060, s: 0.55, t, expr: 'worried', arms: ARMS.hug, look: [0, -1] }); });
   const wk = prog(t, 0.35, 1.3); g.save(); g.beginPath(); g.rect(0, 0, E.W * wk, E.H); g.clip(); hand(g, 'TUMSE NAHI HOGA', 960, 150, { size: 140, color: '#f3e7d3', jitter: 7, t, glowC: alpha('#ffd54a', 0.5) }); g.restore();
   veil(g, '#0c0a18', 0.15); paper(g);
@@ -165,7 +165,7 @@ const shade3 = (c) => '#2e2650';
 registerShot('d08', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.22, z1: 1.02, x0: 0, x1: 0, y0: 60, y1: 0 }); const tk = talkFor(info.globalT, 'd09');
   room(g, t, c, { time: 'rain', notes: [['KAL SE\nPAKKA', 1180, 400, -0.06]], lampOn: false, extra: (g) => {
-    doubt(g, 960, GY + 30, 360, t, { moodE: 'smug', alpha: 0.92, density: 1.2, look: [0, 0.8] });
+    doubt(g, 960, GY + 30, 320, t, { moodE: 'smug', alpha: 0.92, density: 1.2, look: [0, 0.8] });
     person(g, { x: 960, y: GY + 40, s: 0.85, t, expr: 'sad', talk: tk, arms: ARMS.hug, legs: 'none', look: [0, 0.4] });
     for (const sx of [-1, 1]) { ell(g, 960 + sx * 34, GY - 90, 42, 70, HERO.legs, { t, seed: 50 + sx }); ell(g, 960 + sx * 44, GY + 26, 38, 18, HERO.shoes, { t, seed: 52 + sx }); }
     ell(g, 960 - 40, GY - 150, 20, 20, HERO.skin, { t }); ell(g, 960 + 40, GY - 150, 20, 20, HERO.skin, { t });

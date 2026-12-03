@@ -18,7 +18,7 @@ export function insertArm(g, sx, sy, hx, hy, t, o = {}) {
   tube(g, [[sx, sy], [mx, my], [cx, cy]], w, who.topColor, { t, seed: 300, lw: 6 });
   tube(g, [[cx - Math.cos(ang) * w * 0.12, cy - Math.sin(ang) * w * 0.12], [cx, cy]], w * 1.04, who.topShade || who.topColor, { t, seed: 304, lw: 6, amp: 0.5 });
   const side = o.side ?? (hx > sx ? -1 : 1);
-  drawHand(g, cx, cy, ang, o.pose || (point ? 'point' : fist ? 'fist' : 'open'), side, who, t, w / 44);
+  drawHand(g, cx, cy, ang, o.pose || (point ? 'point' : fist ? 'fist' : 'use'), side, who, t, w / 44);
 }
 // draw a polyline progressively (k 0..1)
 export function partial(g, pts, k, col = LINE, w = 6, o = {}) {
