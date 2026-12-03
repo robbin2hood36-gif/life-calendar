@@ -59,7 +59,7 @@ registerShot('f01', { draw(g, t, info) {
 
 // f02 — he picks up the sneakers, dust puff — "Das minute... ho jayega."
 registerShot('f02', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.06 }); const tk = talkFor(info.globalT, 'd16'); const up = ease.inOut(prog(t, 0.2, 1.0));
+  const c = cam(t, info.dur, { z0: 1.0, z1: 1.14, y0: 0, y1: 30 }); const tk = talkFor(info.globalT, 'd16'); const up = ease.inOut(prog(t, 0.2, 1.0));
   deskFront(g, t, c, { time: 'night', heroS: 1.45, expr: tk > 0 ? 'determined' : 'determined', talk: tk, arms: { l: [0.5, 1.4], r: [0.5, 1.4] }, lampOn: true, notes: [['KAL SE\nPAKKA', 560, 300, -0.07]],
     front: (g) => { sneakers(g, 960, lerp(1300, 980, up), 1.6, t, { dust: 1 - prog(t, 1.0, 1.4) }); dustPuff(g, 960, 960, t, 1.0, { dur: 1.2 }); } });
   paper(g);
@@ -80,7 +80,7 @@ registerShot('f03', { draw(g, t, info) {
 
 // f04 — the timer starts: 10:00
 registerShot('f04', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.12, z1: 1.0 }); const s = Math.max(0, 600 - Math.floor(prog(t, 0.6, 9) * 600 * 0)); const sec = t > 0.6 ? 599 - Math.floor((t - 0.6) * 1) : 600;
+  const c = cam(t, info.dur, { z0: 1.35, z1: 1.0, r: -0.03 }); const s = Math.max(0, 600 - Math.floor(prog(t, 0.6, 9) * 600 * 0)); const sec = t > 0.6 ? 599 - Math.floor((t - 0.6) * 1) : 600;
   layer(g, c, 1, (g) => { g.fillStyle = '#0f1220'; g.fillRect(-300, -300, 2600, 1800);
     phoneObj(g, 960, 540, 420, t, { bg: '#16233a', glowC: '#ffd58a', content: (g, w, h) => { g.fillStyle = '#16233a'; g.fillRect(-w, -h, 2 * w, 2 * h);
       g.strokeStyle = alpha('#ffffff', 0.15); g.lineWidth = 14; g.beginPath(); g.arc(0, -h * 0.05, w * 0.38, 0, 7); g.stroke();
@@ -141,7 +141,7 @@ registerShot('g06', { draw(g, t, info) {
 
 // g07 — rainy night, exhausted, still sets a 5:00 timer — "Aaj bahut thaka hoon... bas paanch minute."
 registerShot('g07', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.1, x0: -20, x1: 20 }); const tk = talkFor(info.globalT, 'd19'); const set = t > info.dur - 1.3;
+  const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, x0: -40, x1: 30 }); const tk = talkFor(info.globalT, 'd19'); const set = t > info.dur - 1.3;
   deskFront(g, t, c, { time: 'rain', heroS: 1.3, expr: set ? 'determined' : 'tired', talk: tk, arms: set ? ARMS.phone : ARMS.front, lampOn: true, notes: [['1 PAGE\nROZ', 560, 300, -0.07]],
     front: (g) => { phoneObj(g, set ? 960 : 1300, set ? 860 : 920, 120, t, { rot: set ? 0 : 1.4, glowC: '#ffd58a', content: (g, w, h) => hand(g, '5:00', 0, 0, { size: w * 0.32, color: '#fff' }) }); } });
   veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); paper(g);

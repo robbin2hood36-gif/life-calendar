@@ -42,7 +42,7 @@ registerShot('h03', { draw(g, t, info) {
 
 // h04 — close-up: he slowly smiles
 registerShot('h04', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.08, y0: 10, y1: -10 });
+  const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, y0: 10, y1: -30 });
   deskFront(g, t, c, { time: 'golden', heroS: 2.4, heroX: 960, expr: t < 0.7 ? 'neutral' : t < 1.4 ? 'smile' : 'smirk', arms: ARMS.down, window: false, notes: [], look: [0, 0.6], blink: blinkAt(t, 3, 0.5) });
   glow(g, 1600, 150, 600, '#fff1c0', 0.3); paper(g);
 }});

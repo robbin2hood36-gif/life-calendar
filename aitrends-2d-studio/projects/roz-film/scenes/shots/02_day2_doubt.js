@@ -44,8 +44,8 @@ registerShot('c03', { draw(g, t, info) {
 
 // c04 — the dark corner: two yellow eyes open
 registerShot('c04', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.25, z1: 1.38, x0: -560, x1: -600, y0: 120, y1: 130 });
-  room(g, t, c, { time: 'rain', notes: [], doubt: { x: -120, R: 150, eyes: ease.out(prog(t, 0.7, 1.3)), moodE: 'sly', look: [1, 0] } });
+  const c = cam(t, info.dur, { z0: 1.18, z1: 1.5, x0: -540, x1: -640, y0: 110, y1: 150, r: 0.035 });
+  room(g, t, c, { time: 'rain', notes: [], doubt: { x: -90, R: 215, eyes: ease.out(prog(t, 0.7, 1.3)), moodE: 'sly', look: [1, 0] } });
   veil(g, '#0c0a18', 0.62);
   const ex = E.W * 0.45, ey = E.H * 0.52; glow(g, ex, ey, 240, '#ffd54a', 0.12 * prog(t, 0.7, 1.4));
   rainWall(g, t, 0.1); paper(g);
@@ -62,7 +62,7 @@ registerShot('c05', { draw(g, t, info) {
 
 // c06 — close-up: sleepy mumble "Bas paanch minute aur..."
 registerShot('c06', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.07, r: 0.02 }); const tk = talkFor(info.globalT, 'd05');
+  const c = cam(t, info.dur, { z0: 1.0, z1: 1.16, y0: 0, y1: 25, r: 0.02 }); const tk = talkFor(info.globalT, 'd05');
   layer(g, c, 0.7, (g) => { g.fillStyle = '#fbf7f0'; g.fillRect(-300, -300, 2600, 1800); box(g, -100, -100, 2200, 520, '#e9e1d4', { r: 120, t, seed: 7 }); });
   layer(g, c, 1, (g) => { head(g, 900, 470, 260, { t, expr: 'sleepy', talk: tk * 0.6, tilt: -0.3, blink: true }); shape(g, [[-200, 640], [600, 600], [1300, 640], [2200, 600], [2200, 1300], [-200, 1300]], { fill: '#6f7bc9', t, seed: 8, lw: 7 }); stroke(g, [[500, 700], [560, 1000]], alpha(LINE, 0.35), 5, { t }); });
   hand(g, 'z', 1350 + Math.sin(t * 2) * 10, 260 - t * 30, { size: 70, color: alpha('#6f7bc9', 0.8), t }); hand(g, 'z', 1430, 180 - t * 30, { size: 50, color: alpha('#6f7bc9', 0.6), t });
@@ -95,7 +95,7 @@ registerShot('d01', { draw(g, t, info) {
 
 // d02 — sneakers by the door gather dust + a cobweb (low floor angle)
 registerShot('d02', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.1, y0: 20, y1: 0 }); const T = TIMES.night;
+  const c = cam(t, info.dur, { z0: 1.0, z1: 1.24, y0: 40, y1: 60 }); const T = TIMES.night;
   layer(g, c, 0.7, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); box(g, 900, -100, 700, 900, shade2(T.trim), { r: 8, t, seed: 9 }); ell(g, 980, 420, 18, 18, '#d6b25a', { t }); });
   layer(g, c, 1, (g) => { g.fillStyle = T.floor; g.fillRect(-300, 780, 2600, 800); sneakers(g, 960, 900, 3.2, t, { dust: ease.inOut(prog(t, 0.1, 1.8)), cobweb: prog(t, 0.8, 1.8) }); });
   veil(g, '#14102a', 0.15); paper(g);
