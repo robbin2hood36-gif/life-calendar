@@ -575,22 +575,22 @@
     "word": "bahut",
     "dev": "बहुत",
     "start": 2.05,
-    "end": 2.807
+    "end": 2.742
    },
    {
-    "word": "thand",
-    "dev": "ठंड",
-    "start": 2.856,
-    "end": 3.445
+    "word": "sardi",
+    "dev": "सर्दी",
+    "start": 2.786,
+    "end": 3.477
    },
    {
     "word": "hai.",
     "dev": "है।",
-    "start": 3.482,
-    "end": 3.903
+    "start": 3.521,
+    "end": 3.905
    }
   ],
-  "en": "Aaj chhod do... bahut thand hai."
+  "en": "Aaj chhod do... bahut sardi hai."
  },
  "d18": {
   "who": "hero",

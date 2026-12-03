@@ -1,6 +1,6 @@
 {
  "title": "Roz Show Up Karo",
- "duration": 146.95,
+ "duration": 147.53,
  "shots": [
   {
    "id": "a01",
@@ -693,19 +693,19 @@
    },
    "say": "d17",
    "start": 98.18,
-   "end": 102.55,
+   "end": 103.13,
    "bars": "none",
    "sfx": [],
    "notes": "",
-   "line": "Aaj chhod do... thand hai."
+   "line": "Aaj chhod do... bahut sardi hai."
   },
   {
    "id": "g02",
    "set": "terrace",
    "scene": "HERO panting but smiling",
    "say": "d18",
-   "start": 102.55,
-   "end": 105.35,
+   "start": 103.13,
+   "end": 105.93,
    "in": {
     "type": "cut"
    },
@@ -739,8 +739,8 @@
      "gain": -12
     }
    ],
-   "start": 105.35,
-   "end": 107.55,
+   "start": 105.93,
+   "end": 108.13,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -756,8 +756,8 @@
      "gain": -14
     }
    ],
-   "start": 107.55,
-   "end": 110.35,
+   "start": 108.13,
+   "end": 110.93,
    "in": {
     "type": "cut"
    },
@@ -780,8 +780,8 @@
      "gain": -14
     }
    ],
-   "start": 110.35,
-   "end": 112.55,
+   "start": 110.93,
+   "end": 113.13,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -797,8 +797,8 @@
      "gain": -10
     }
    ],
-   "start": 112.55,
-   "end": 114.75,
+   "start": 113.13,
+   "end": 115.33,
    "in": {
     "type": "cut"
    },
@@ -815,8 +815,8 @@
     "gain": -22
    },
    "say": "d19",
-   "start": 114.75,
-   "end": 118.75,
+   "start": 115.33,
+   "end": 119.33,
    "in": {
     "type": "cut"
    },
@@ -837,8 +837,8 @@
      "gain": -10
     }
    ],
-   "start": 118.75,
-   "end": 121.35,
+   "start": 119.33,
+   "end": 121.93,
    "in": {
     "type": "cut"
    },
@@ -866,8 +866,8 @@
      "gain": -12
     }
    ],
-   "start": 121.35,
-   "end": 123.75,
+   "start": 121.93,
+   "end": 124.33,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -880,8 +880,8 @@
     "name": "roomtone",
     "gain": -26
    },
-   "start": 123.75,
-   "end": 126.75,
+   "start": 124.33,
+   "end": 127.33,
    "in": {
     "type": "cut"
    },
@@ -895,8 +895,8 @@
    "set": "room",
    "scene": "The corner: a TINY Doubt squeaks",
    "say": "d20",
-   "start": 126.75,
-   "end": 129.75,
+   "start": 127.33,
+   "end": 130.33,
    "in": {
     "type": "cut"
    },
@@ -916,8 +916,8 @@
      "gain": -14
     }
    ],
-   "start": 129.75,
-   "end": 131.95,
+   "start": 130.33,
+   "end": 132.53,
    "in": {
     "type": "cut"
    },
@@ -930,8 +930,8 @@
    "set": "room",
    "scene": "HERO crouches and answers the tiny Doubt",
    "say": "d21",
-   "start": 131.95,
-   "end": 134.75,
+   "start": 132.53,
+   "end": 135.33,
    "in": {
     "type": "cut"
    },
@@ -957,8 +957,8 @@
      "gain": -8
     }
    ],
-   "start": 134.75,
-   "end": 136.95,
+   "start": 135.33,
+   "end": 137.53,
    "in": {
     "type": "cut"
    },
@@ -982,8 +982,8 @@
      "gain": -14
     }
    ],
-   "start": 136.95,
-   "end": 140.15,
+   "start": 137.53,
+   "end": 140.73,
    "in": {
     "type": "cut"
    },
@@ -1000,8 +1000,8 @@
     "dur": 0.6
    },
    "captions": false,
-   "start": 140.15,
-   "end": 143.75,
+   "start": 140.73,
+   "end": 144.33,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1016,8 +1016,8 @@
     "dur": 0.4
    },
    "captions": false,
-   "start": 143.75,
-   "end": 146.95,
+   "start": 144.33,
+   "end": 147.53,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1059,31 +1059,31 @@
    "start": 90.78,
    "mood": "hopeful",
    "intensity": 0.45,
-   "end": 105.35
+   "end": 105.93
   },
   {
-   "start": 105.35,
+   "start": 105.93,
    "mood": "triumph",
    "intensity": 0.6,
-   "end": 114.75
+   "end": 115.33
   },
   {
-   "start": 114.75,
+   "start": 115.33,
    "mood": "sad",
    "intensity": 0.3,
-   "end": 121.35
+   "end": 121.93
   },
   {
-   "start": 121.35,
+   "start": 121.93,
    "mood": "triumph",
    "intensity": 0.75,
-   "end": 140.15
+   "end": 140.73
   },
   {
-   "start": 140.15,
+   "start": 140.73,
    "mood": "calm",
    "intensity": 0.35,
-   "end": 146.95
+   "end": 147.53
   }
  ],
  "sfx": []
