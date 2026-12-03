@@ -8,3 +8,4 @@ __pycache__/
 aitrends-2d-studio/projects/*/audio/dialogue/cache/
 aitrends-2d-studio/projects/*/out/
 *.log
+aitrends-2d-studio/out/

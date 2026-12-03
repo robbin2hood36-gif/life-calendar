@@ -1,6 +1,6 @@
 // scenes/lib/common.js — helpers shared by the shots: lip-sync from dialogue words, inserts (sleeve + hand), partial strokes, birds.
 import { E, clamp, lerp, ease, prog, rng, alpha, glow } from '/engine/core.js';
-import { LINE, tube, ell, stroke, shape, boil } from './toon.js';
+import { LINE, tube, ell, stroke, shape, boil, drawHand } from './toon.js';
 import { HERO } from '../cast.js';
 
 // mouth openness for a dialogue line id (driven by its real word timings)
@@ -14,10 +14,11 @@ export const speaking = (globalT, lid) => { const [a, b] = lineSpan(lid); return
 // big insert arm: sleeve from off-frame (sx, sy) to the hand (hx, hy)
 export function insertArm(g, sx, sy, hx, hy, t, o = {}) {
   const { w = 120, who = HERO, fist = false, point = false } = o; const mx = lerp(sx, hx, 0.55) + (o.bend || 0), my = lerp(sy, hy, 0.55);
-  tube(g, [[sx, sy], [mx, my], [hx, hy]], w, who.topColor, { t, seed: 300, lw: 6 });
-  ell(g, hx, hy, w * 0.42, w * 0.38, who.skin, { t, seed: 301, lw: 5 });
-  if (point) tube(g, [[hx, hy - w * 0.1], [hx + (o.px ?? 0), hy - w * 0.62]], w * 0.16, who.skin, { t, seed: 302, lw: 5 });
-  else if (!fist) { for (let i = -1; i <= 1; i++) tube(g, [[hx + i * w * 0.17, hy - w * 0.2], [hx + i * w * 0.2, hy - w * 0.48]], w * 0.15, who.skin, { t, seed: 303 + i, lw: 5 }); }
+  const ang = Math.atan2(hy - my, hx - mx), cx = hx - Math.cos(ang) * w * 0.32, cy = hy - Math.sin(ang) * w * 0.32;
+  tube(g, [[sx, sy], [mx, my], [cx, cy]], w, who.topColor, { t, seed: 300, lw: 6 });
+  tube(g, [[cx - Math.cos(ang) * w * 0.12, cy - Math.sin(ang) * w * 0.12], [cx, cy]], w * 1.04, who.topShade || who.topColor, { t, seed: 304, lw: 6, amp: 0.5 });
+  const side = o.side ?? (hx > sx ? -1 : 1);
+  drawHand(g, cx, cy, ang, o.pose || (point ? 'point' : fist ? 'fist' : 'open'), side, who, t, w / 44);
 }
 // draw a polyline progressively (k 0..1)
 export function partial(g, pts, k, col = LINE, w = 6, o = {}) {

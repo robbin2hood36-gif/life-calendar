@@ -47,10 +47,10 @@ export function stroke(g, pts, col = LINE, w = 4, o = {}) { const p = wobble(pts
 export function face(g, x, y, r, o = {}) {
   const { expr = 'neutral', blink = false, talk = 0, look = [0, 0], t = 0, who = HERO, cheeks = true } = o; const k = r / 70;
   const ex = 26 * k, ey = 4 * k, lx = look[0] * 6 * k, ly = look[1] * 5 * k; const ink = who.eye || LINE;
-  if (cheeks) { g.save(); g.globalAlpha *= expr === 'tired' ? 0.25 : 0.55; ell(g, x - 40 * k, y + 22 * k, 13 * k, 8 * k, who.cheek, { line: null, amp: 0.5, t }); ell(g, x + 40 * k, y + 22 * k, 13 * k, 8 * k, who.cheek, { line: null, amp: 0.5, t }); g.restore(); }
+  if (cheeks) { g.save(); g.globalAlpha *= expr === 'tired' ? 0.15 : 0.3; ell(g, x - 40 * k, y + 22 * k, 13 * k, 8 * k, who.cheek, { line: null, amp: 0.5, t }); ell(g, x + 40 * k, y + 22 * k, 13 * k, 8 * k, who.cheek, { line: null, amp: 0.5, t }); g.restore(); }
   const closed = blink || expr === 'sleepy' || expr === 'happyClosed';
   // brows
-  const bw = 4.5 * k; const brow = (sx, tilt, dy = 0) => stroke(g, [[x + sx * ex - 11 * k, y - 26 * k + dy - tilt * sx * 5 * k], [x + sx * ex + 11 * k, y - 26 * k + dy + tilt * sx * 5 * k]].map(([a, b]) => [a, b]), who.brow || LINE, bw, { t, amp: 0.4 });
+  const bw = 6 * k; const brow = (sx, tilt, dy = 0) => stroke(g, [[x + sx * ex - 11 * k, y - 26 * k + dy - tilt * sx * 5 * k], [x + sx * ex + 11 * k, y - 26 * k + dy + tilt * sx * 5 * k]].map(([a, b]) => [a, b]), who.brow || LINE, bw, { t, amp: 0.4 });
   const T = { determined: 1, angry: 1.4, sad: -1, worried: -1.1, tired: -0.6, cry: -1.2 }[expr] ?? 0; brow(-1, T * (1), expr === 'surprised' ? -8 * k : 0); brow(1, T * (1), expr === 'surprised' ? -8 * k : 0);
   // eyes
   for (const sx of [-1, 1]) {
@@ -61,8 +61,10 @@ export function face(g, x, y, r, o = {}) {
     else { const er = (expr === 'surprised' ? 10 : 7.5) * k; ell(g, cx, cy, er * 0.85, er, ink, { line: null, amp: 0.4, t }); ell(g, cx + 2.5 * k, cy - 3 * k, 2.4 * k, 2.4 * k, '#fff', { line: null, amp: 0, n: 8 }); }
   }
   if (expr === 'cry' || expr === 'sad') { g.save(); g.globalAlpha *= expr === 'cry' ? 0.9 : 0.0; ell(g, x - ex, y + 22 * k, 4 * k, 7 * k, '#9fd4ff', { line: null, t }); g.restore(); }
+  // nose
+  stroke(g, [[x + 2 * k, y + 8 * k], [x + 7 * k, y + 22 * k], [x - 1 * k, y + 25 * k]], who.skinShade || LINE, 3.6 * k, { t, amp: 0.3 });
   // mouth
-  const my = y + 34 * k;
+  const my = y + 44 * k;
   if (talk > 0.05) { ell(g, x, my, 9 * k, (4 + 10 * talk) * k, '#5a2a26', { lw: 3 * k, t, amp: 0.4 }); return; }
   const M = {
     neutral: () => stroke(g, [[x - 8 * k, my], [x + 8 * k, my]], LINE, 4 * k, { t, amp: 0.4 }),
@@ -80,75 +82,119 @@ export function face(g, x, y, r, o = {}) {
   (M[expr] || M[{ big: 'big', happy: 'big', happyClosed: 'smile', angry: 'determined' }[expr]] || M.neutral)();
 }
 
-// ---------- head (front 3/4) ----------
+// ---------- head (front 3/4) — adult proportions: longer jaw, nose, light stubble ----------
 export function head(g, x, y, r, o = {}) {
   const { who = HERO, t = 0, tilt = 0, sweat = 0 } = o; const k = r / 70;
   g.save(); g.translate(x, y); g.rotate(tilt);
   // ears
-  ell(g, -r * 0.98, 6 * k, 13 * k, 17 * k, who.skin, { t, seed: 3, lw: 4 * k });
-  ell(g, r * 0.98, 6 * k, 13 * k, 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
-  // face (slightly wider jaw)
-  shape(g, [[-r, -10 * k], [-r * 0.92, -r * 0.62], [-r * 0.55, -r * 0.95], [0, -r * 1.02], [r * 0.55, -r * 0.95], [r * 0.92, -r * 0.62], [r, -10 * k], [r * 0.9, r * 0.5], [r * 0.5, r * 0.88], [0, r * 0.98], [-r * 0.5, r * 0.88], [-r * 0.9, r * 0.5]], { fill: who.skin, t, seed: 5, lw: 4.5 * k, amp: 1.2 * k });
-  // hair (messy cap + fringe spikes)
+  ell(g, -r * 0.96, 8 * k, 12 * k, 17 * k, who.skin, { t, seed: 3, lw: 4 * k }); ell(g, r * 0.96, 8 * k, 12 * k, 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
+  stroke(g, [[-r * 0.98, 2 * k], [-r * 0.9, 12 * k]], who.skinShade, 3 * k, { t }); stroke(g, [[r * 0.98, 2 * k], [r * 0.9, 12 * k]], who.skinShade, 3 * k, { t });
+  // face: longer, defined jaw + chin
+  const F = [[-r * 0.97, -12 * k], [-r * 0.9, -r * 0.62], [-r * 0.55, -r * 0.95], [0, -r * 1.02], [r * 0.55, -r * 0.95], [r * 0.9, -r * 0.62], [r * 0.97, -12 * k], [r * 0.9, r * 0.55], [r * 0.62, r * 0.95], [r * 0.25, r * 1.14], [0, r * 1.17], [-r * 0.25, r * 1.14], [-r * 0.62, r * 0.95], [-r * 0.9, r * 0.55]];
+  shape(g, F, { fill: who.skin, t, seed: 5, lw: 4.5 * k, amp: 1.1 * k });
+  if (who.stubble && !o.back) { g.save(); g.globalAlpha *= 0.16; shape(g, [[-r * 0.86, r * 0.42], [-r * 0.5, r * 0.62], [-r * 0.2, r * 0.5], [r * 0.2, r * 0.5], [r * 0.5, r * 0.62], [r * 0.86, r * 0.42], [r * 0.6, r * 0.93], [r * 0.24, r * 1.12], [0, r * 1.15], [-r * 0.24, r * 1.12], [-r * 0.6, r * 0.93]], { fill: who.stubble, line: null, t, seed: 17, amp: 0.8 * k }); g.restore(); }
+  // hair
   if (who.hairStyle === 'cap') {
     shape(g, [[-r * 1.02, -r * 0.18], [-r * 0.98, -r * 0.7], [-r * 0.5, -r * 1.08], [r * 0.2, -r * 1.12], [r * 0.85, -r * 0.82], [r * 1.02, -r * 0.3], [r * 0.4, -r * 0.48], [-r * 0.3, -r * 0.5]], { fill: who.hat, t, seed: 6, lw: 4.5 * k });
     shape(g, [[r * 0.3, -r * 0.42], [r * 1.35, -r * 0.42], [r * 1.3, -r * 0.3], [r * 0.3, -r * 0.3]], { fill: shade(who.hat, -0.25), t, seed: 7, lw: 4 * k });
-    shape(g, [[-r * 1.0, -r * 0.2], [-r * 0.95, r * 0.15], [-r * 0.85, -r * 0.25]], { fill: who.hair, t, seed: 8, lw: 3 * k });
+    shape(g, [[-r * 1.0, -r * 0.2], [-r * 0.95, r * 0.18], [-r * 0.85, -r * 0.25]], { fill: who.hair, t, seed: 8, lw: 3 * k });
   } else {
-    const hp = [[-r * 1.04, r * 0.05], [-r * 1.08, -r * 0.5], [-r * 0.8, -r * 0.98], [-r * 0.3, -r * 1.18], [r * 0.3, -r * 1.2], [r * 0.85, -r * 0.98], [r * 1.1, -r * 0.5], [r * 1.04, r * 0.05], [r * 0.9, -r * 0.3],
-      [r * 0.62, -r * 0.42], [r * 0.5, -r * 0.3], [r * 0.3, -r * 0.48], [r * 0.08, -r * 0.34], [-r * 0.12, -r * 0.52], [-r * 0.35, -r * 0.32], [-r * 0.55, -r * 0.5], [-r * 0.75, -r * 0.3], [-r * 0.9, -r * 0.35]];
-    shape(g, hp, { fill: who.hair, t, seed: 9, lw: 4.5 * k, amp: 1.4 * k });
+    // side-parted textured quiff (reads older than a fringe)
+    const hp = [[-r * 1.0, r * 0.02], [-r * 1.06, -r * 0.52], [-r * 0.86, -r * 1.0], [-r * 0.4, -r * 1.26], [r * 0.2, -r * 1.36], [r * 0.72, -r * 1.22], [r * 1.06, -r * 0.86], [r * 1.08, -r * 0.4], [r * 1.0, r * 0.02], [r * 0.9, -r * 0.42],
+      [r * 0.7, -r * 0.6], [r * 0.3, -r * 0.66], [-r * 0.1, -r * 0.62], [-r * 0.45, -r * 0.7], [-r * 0.62, -r * 0.58], [-r * 0.82, -r * 0.5], [-r * 0.9, -r * 0.3]];
+    shape(g, hp, { fill: who.hair, t, seed: 9, lw: 4.5 * k, amp: 1.3 * k });
+    if (!o.back) { stroke(g, [[-r * 0.3, -r * 1.12], [r * 0.25, -r * 0.82]], alpha('#ffffff', 0.18), 5 * k, { t }); stroke(g, [[r * 0.1, -r * 1.22], [r * 0.6, -r * 0.92]], alpha('#ffffff', 0.12), 4 * k, { t }); }
   }
-  if (o.back) { ell(g, 0, -r * 0.08, r * 1.06, r * 1.04, who.hair, { t, seed: 15, lw: 4.5 * k }); g.restore(); return; }
+  if (o.back) { ell(g, 0, -r * 0.1, r * 1.04, r * 1.08, who.hair, { t, seed: 15, lw: 4.5 * k }); g.restore(); return; }
   face(g, 0, 0, r, { ...o, who });
   if (sweat > 0) { g.save(); g.globalAlpha *= sweat; ell(g, r * 0.86, -r * 0.3, 7 * k, 11 * k, '#bfe6ff', { lw: 3 * k, t }); ell(g, -r * 0.8, -r * 0.1, 5 * k, 8 * k, '#bfe6ff', { lw: 3 * k, t, seed: 2 }); g.restore(); }
   g.restore();
 }
 
-// ---------- full figure, front view ----------
-// person(g, {x, y (feet), s, who, expr, arms:{l:[a1,a2], r:[a1,a2]}, legs:'stand'|'sit'|'none', t, blink, talk, look, lean, bob, prop})
-// arm angles in radians: a1 = shoulder (0 = straight down, + = outward/up), a2 = elbow bend (+ = forearm swings inward/up)
+// ---------- hands with fingers ----------
+// drawHand(g, x, y (wrist), ang (direction wrist->fingers, radians), pose, side (-1 screen-left hand, 1 screen-right), who, t, k (scale))
+// poses: relax, open, wave, fist, point, thumb, grip
+export function drawHand(g, x, y, ang, pose = 'relax', side = 1, who = HERO, t = 0, k = 1) {
+  const sk = who.skin, sd = who.skinShade, lw = 3.6; const fp = { t, lw, amp: 0.6 };
+  const th = ang - Math.PI / 2; let m = -side; if (Math.abs(Math.cos(ang)) > 0.6) m = Math.sin(th) > 0 ? -1 : 1;   // thumb toward the body; on a level arm, thumb up
+  g.save(); g.translate(x, y); g.rotate(th); g.scale(m * k, k);   // local +y = toward the fingertips, +x = thumb side
+  const finger = (x0, y0, a, L, w = 10, curl = 0) => { const x1 = x0 + Math.sin(a) * L * 0.55, y1 = y0 + Math.cos(a) * L * 0.55; const a2 = a + curl; tube(g, [[x0, y0], [x1, y1], [x1 + Math.sin(a2) * L * 0.45, y1 + Math.cos(a2) * L * 0.45]], w, sk, { ...fp, seed: 60 + x0 }); };
+  if (pose === 'fist' || pose === 'point' || pose === 'thumb' || pose === 'grip') {
+    if (pose === 'point') finger(9, 30, 0.05, 38, 10);
+    shape(g, [[-17, 2], [17, 2], [21, 18], [19, 36], [8, 42], [-8, 42], [-19, 36], [-20, 16]], { fill: sk, t, seed: 61, lw: 4 });
+    for (const fx of [-11, -3, 5, pose === 'point' ? null : 13].filter(v => v !== null)) stroke(g, [[fx, 30], [fx + 1, 41]], sd, 2.6, { t, amp: 0.3 });
+    stroke(g, [[-16, 30], [16, 30]], alpha(sd, 0.7), 2.4, { t, amp: 0.4 });
+    if (pose !== 'thumb') tube(g, [[18, 8], [12, 22], [0, 27]], 10, sk, { ...fp, seed: 62 });
+  } else {
+    const spread = pose === 'open' ? 0.16 : pose === 'wave' ? 0.24 : 0.05, curl = pose === 'relax' ? 0.45 : 0.08;
+    const F = [[11, 1.1, 30], [3.5, 1.0, 34], [-4, 0.95, 32], [-11.5, 0.85, 25]];
+    F.forEach(([fx, , L], i) => finger(fx, 26, (1.5 - i) * spread * 0.9 + (pose === 'relax' ? 0 : 0), L, i === 3 ? 8.5 : 10, curl * (i === 3 ? 1.2 : 1)));
+    shape(g, [[-17, 0], [16, 0], [19, 16], [17, 32], [-15, 32], [-19, 16]], { fill: sk, t, seed: 63, lw: 4 });
+    stroke(g, [[-8, 14], [6, 22]], alpha(sd, 0.6), 2.2, { t, amp: 0.3 });
+    const ta = pose === 'relax' ? 0.55 : 0.9; tube(g, [[15, 8], [15 + Math.sin(ta) * 14, 8 + Math.cos(ta) * 14], [15 + Math.sin(ta + 0.25) * 26, 8 + Math.cos(ta + 0.25) * 26]], 10.5, sk, { ...fp, seed: 64 });
+  }
+  g.restore();
+  if (pose === 'thumb') { const ux = Math.cos(ang) * 20 * k, uy = Math.sin(ang) * 20 * k; const bx = x + ux, by = y + uy - 14 * k; tube(g, [[bx, by], [bx + 1 * k, by - 18 * k], [bx + 2 * k, by - 32 * k]], 11 * k, sk, { t, lw: 3.6 * k, amp: 0.5 }); }
+}
+
+// ---------- full figure, front view (young adult, ~4.6 heads tall) ----------
+// person(g, {x, y (feet), s, who, expr, arms:{l:[a1,a2], r:[a1,a2], lh, rh}, legs:'stand'|'sit'|'none', t, blink, talk, look, lean, bob, prop})
+// arm angles in radians: a1 = shoulder (0 = straight down, + = outward/up), a2 = elbow bend (+ = forearm swings inward/up); lh/rh = hand pose
 export const ARMS = {
-  down: { l: [0.18, 0.1], r: [0.18, 0.1] }, hips: { l: [0.75, 1.9], r: [0.75, 1.9] }, thumbs: { l: [0.18, 0.1], r: [0.5, 2.5] },
-  cheer: { l: [2.5, 0.3], r: [2.5, 0.3] }, wave: { l: [0.18, 0.1], r: [2.2, -0.6] }, front: { l: [0.35, 1.5], r: [0.35, 1.5] },
-  phone: { l: [0.3, 1.7], r: [0.3, 1.9] }, shrug: { l: [0.9, -1.6], r: [0.9, -1.6] }, hug: { l: [0.2, 1.9], r: [0.2, 1.9] },
-  point: { l: [0.18, 0.1], r: [1.45, 0.05] }, ten: { l: [2.0, -0.3], r: [2.0, -0.3] }, write: { l: [0.45, 1.6], r: [0.4, 1.3] },
+  down: { l: [0.14, 0.12], r: [0.14, 0.12] }, hips: { l: [0.75, 1.9], r: [0.75, 1.9], lh: 'fist', rh: 'fist' }, thumbs: { l: [0.14, 0.12], r: [0.5, 2.5], rh: 'thumb' },
+  cheer: { l: [2.5, 0.3], r: [2.5, 0.3], lh: 'fist', rh: 'fist' }, wave: { l: [0.14, 0.12], r: [2.4, 0.55], rh: 'wave' }, front: { l: [0.35, 1.5], r: [0.35, 1.5], lh: 'open', rh: 'open' },
+  phone: { l: [0.3, 1.7], r: [0.3, 1.9], lh: 'grip', rh: 'grip' }, shrug: { l: [0.9, -1.6], r: [0.9, -1.6], lh: 'open', rh: 'open' }, hug: { l: [0.2, 1.9], r: [0.2, 1.9], lh: 'open', rh: 'open' },
+  point: { l: [0.14, 0.12], r: [1.45, 0.05], rh: 'point' }, ten: { l: [2.0, -0.3], r: [2.0, -0.3], lh: 'wave', rh: 'wave' }, write: { l: [0.45, 1.6], r: [0.4, 1.3], lh: 'open', rh: 'grip' },
 };
+export const RIG = { HEAD_R: 58, SH: -372, HIP: -215, LIFT: 66 };   // LIFT: sit/none figures are lowered so the shoulders stay where scenes framed them
 export function person(g, o) {
   const { x, y, s = 1, who = HERO, t = 0, legs = 'stand', arms = ARMS.down, lean = 0, bob = true, prop = null, hood = true } = o;
   const by = bob ? Math.sin(t * 2.1 + (o.seed || 0)) * 3 : 0; // breathing
   g.save(); g.translate(x, y); g.scale(s, s); g.rotate(lean);
-  const lw = 4.5;
-  // legs + shoes
+  const lw = 4.5, up = legs === 'stand' ? 0 : RIG.LIFT, HIP = RIG.HIP + up;
+  // legs + sneakers (knee joint, trouser crease)
+  const shoe = (sx, cx, cy) => { shape(g, [[cx - sx * 30, cy - 22], [cx + sx * 14, cy - 26], [cx + sx * 40, cy - 14], [cx + sx * 44, cy + 2], [cx - sx * 34, cy + 4], [cx - sx * 38, cy - 10]], { fill: who.shoes, t, seed: 12 + sx, lw });
+    stroke(g, [[cx - sx * 36, cy], [cx + sx * 42, cy - 1]], who.shoeAccent, 5, { t }); stroke(g, [[cx - sx * 8, cy - 22], [cx + sx * 4, cy - 15]], alpha(LINE, 0.6), 2.5, { t }); stroke(g, [[cx - sx * 14, cy - 18], [cx - sx * 2, cy - 11]], alpha(LINE, 0.6), 2.5, { t }); };
   if (legs === 'stand') {
-    for (const sx of [-1, 1]) { tube(g, [[sx * 32, -150], [sx * 34, -80], [sx * 36, -22]], 46, who.legs, { t, seed: 10 + sx }); ell(g, sx * 44, -12, 34, 16, who.shoes, { t, seed: 12 + sx, lw }); stroke(g, [[sx * 30, -14], [sx * 58, -14]], who.shoeAccent, 4, { t }); }
+    for (const sx of [-1, 1]) { tube(g, [[sx * 36, -218], [sx * 40, -118], [sx * 42, -34]], 50, who.legs, { t, seed: 10 + sx }); stroke(g, [[sx * 44, -190], [sx * 44, -120]], alpha('#000', 0.18), 3, { t }); shoe(sx, sx * 46, -14); }
   } else if (legs === 'sit') {
-    for (const sx of [-1, 1]) { tube(g, [[sx * 32, -150], [sx * 40, -120], [sx * 44, -60], [sx * 46, -20]], 46, who.legs, { t, seed: 10 + sx }); ell(g, sx * 54, -12, 34, 16, who.shoes, { t, seed: 12 + sx, lw }); }
+    for (const sx of [-1, 1]) { tube(g, [[sx * 36, HIP], [sx * 48, HIP + 36], [sx * 50, -100], [sx * 50, -34]], 50, who.legs, { t, seed: 10 + sx }); shoe(sx, sx * 54, -14); }
   }
-  // arms behind torso? no: draw torso first, arms after
-  const sh = -312 + by;
-  // arms
-  const armPts = (sx, [a1, a2]) => { const ox = sx * 76, oy = sh + 24; const L1 = 92, L2 = 86; const e = [ox + Math.sin(a1) * L1 * sx, oy + Math.cos(a1) * L1]; const a = a1 + a2; const h = [e[0] + Math.sin(a) * L2 * sx, e[1] + Math.cos(a) * L2]; return [[ox, oy], e, h]; };
+  const sh = RIG.SH + up + by;
+  // arms: upper arm + forearm (sleeve with cuff), then the hand with fingers
+  const armPts = (sx, [a1, a2]) => { const ox = sx * 86, oy = sh + 26; const L1 = 108, L2 = 98; const e = [ox + Math.sin(a1) * L1 * sx, oy + Math.cos(a1) * L1]; const a = a1 + a2; const h = [e[0] + Math.sin(a) * L2 * sx, e[1] + Math.cos(a) * L2]; return [[ox, oy], e, h, Math.atan2(h[1] - e[1], h[0] - e[0])]; };
   const L = armPts(-1, arms.l), R = armPts(1, arms.r);
-  const drawArms = () => { for (const [sx, P] of [[-1, L], [1, R]]) { tube(g, P, 40, who.topColor, { t, seed: 20 + sx }); ell(g, P[2][0], P[2][1], 19, 19, who.skin, { t, seed: 22 + sx, lw }); } };
+  const hp = { l: arms.lh || 'relax', r: o.thumb ? 'thumb' : (arms.rh || 'relax') };
+  const drawArms = () => { for (const [sx, P, pose] of [[-1, L, hp.l], [1, R, hp.r]]) {
+    const [S, El, H, ang] = P; const cuff = [H[0] - Math.cos(ang) * 14, H[1] - Math.sin(ang) * 14];
+    if (who.top === 'tee') { const mid = [lerp(S[0], El[0], 0.5), lerp(S[1], El[1], 0.5)]; tube(g, [mid, El, H], 30, who.skin, { t, seed: 20 + sx }); tube(g, [S, mid], 44, who.topColor, { t, seed: 24 + sx }); }
+    else { tube(g, [S, El, cuff], 38, who.topColor, { t, seed: 20 + sx }); tube(g, [[cuff[0] - Math.cos(ang) * 6, cuff[1] - Math.sin(ang) * 6], cuff], 40, who.topShade, { t, seed: 26 + sx, amp: 0.5 }); }
+    drawHand(g, H[0] - Math.cos(ang) * 4, H[1] - Math.sin(ang) * 4, ang, pose, sx, who, t, 1.15);
+  } };
   if (o.back) drawArms();
-  const torso = [[-78, sh + 8], [-88, -200], [-92, -150], [-70, -140], [0, -136], [70, -140], [92, -150], [88, -200], [78, sh + 8], [40, sh - 4], [0, sh - 2], [-40, sh - 4]];
-  if (who.top === 'hoodie' && hood) shape(g, [[-70, sh - 4], [-60, sh - 40], [0, sh - 50], [60, sh - 40], [70, sh - 4]], { fill: who.topShade, t, seed: 13, lw });
+  const hem = legs === 'none' ? HIP + 200 : HIP + 14, pk = HIP + 14;
+  const torso = [[-84, sh + 10], [-96, sh + 64], [-92, pk - 70], [-86, hem], [0, hem + 4], [86, hem], [92, pk - 70], [96, sh + 64], [84, sh + 10], [44, sh - 6], [0, sh - 2], [-44, sh - 6]];
+  if (who.top === 'hoodie' && hood) shape(g, [[-74, sh - 2], [-64, sh - 40], [0, sh - 52], [64, sh - 40], [74, sh - 2]], { fill: who.topShade, t, seed: 13, lw });
   shape(g, torso, { fill: who.topColor, t, seed: 14, lw });
-  if (who.top === 'hoodie' && !o.back) { stroke(g, [[-50, -175], [50, -175]], who.topShade, 4, { t }); stroke(g, [[-14, sh + 6], [-16, sh + 60]], LINE, 3, { t }); stroke(g, [[14, sh + 6], [16, sh + 60]], LINE, 3, { t }); ell(g, -16, sh + 64, 4, 4, who.shoes, { lw: 2, t }); ell(g, 16, sh + 64, 4, 4, who.shoes, { lw: 2, t }); }
-  if (who.top === 'tee') { stroke(g, [[-24, sh + 4], [0, sh + 24], [24, sh + 4]], LINE, 4, { t }); }
+  if (who.top === 'hoodie' && !o.back) {
+    if (legs !== 'none') shape(g, [[-86, hem - 22], [86, hem - 22], [86, hem], [0, hem + 4], [-86, hem]], { fill: who.topShade, t, seed: 15, lw: 3.5 });                       // ribbed hem
+    shape(g, [[-56, pk - 24], [-44, pk - 86], [44, pk - 86], [56, pk - 24]], { fill: null, line: who.topShade, lw: 5, t, seed: 16 });              // kangaroo pocket
+    stroke(g, [[-16, sh + 6], [-18, sh + 70]], LINE, 3, { t }); stroke(g, [[16, sh + 6], [18, sh + 70]], LINE, 3, { t }); ell(g, -18, sh + 74, 4.5, 4.5, who.shoes, { lw: 2, t }); ell(g, 18, sh + 74, 4.5, 4.5, who.shoes, { lw: 2, t });
+    stroke(g, [[-60, sh + 40], [-66, sh + 120]], alpha(who.topShade, 0.8), 4, { t }); stroke(g, [[62, sh + 44], [68, sh + 118]], alpha(who.topShade, 0.8), 4, { t });   // fabric folds
+  }
+  if (who.top === 'tee' && !o.back) { stroke(g, [[-26, sh + 2], [0, sh + 26], [26, sh + 2]], LINE, 4, { t }); stroke(g, [[-60, hem - 4], [60, hem - 4]], alpha(who.topShade, 0.9), 4, { t }); }
   if (!o.back) drawArms();
-  if (o.thumb) { const h = R[2]; tube(g, [[h[0] - 2, h[1] - 8], [h[0] - 2, h[1] - 34]], 13, who.skin, { t }); }
   if (prop) prop(g, L[2], R[2]);
   // neck + head
-  shape(g, [[-18, sh - 10], [-16, sh - 34], [16, sh - 34], [18, sh - 10]], { fill: who.skinShade, t, seed: 30, lw: 3 });
-  head(g, 0, sh - 100, 70, { ...o, who, t });
+  shape(g, [[-19, sh - 4], [-17, sh - 36], [17, sh - 36], [19, sh - 4]], { fill: who.skinShade, t, seed: 30, lw: 3 });
+  const hy = sh - 30 - RIG.HEAD_R * 0.86; head(g, 0, hy, RIG.HEAD_R, { ...o, who, t });
   g.restore();
-  return { hands: [L[2], R[2]].map(([hx, hy]) => [x + hx * s, y + hy * s]), head: [x, y + (sh - 100) * s, 70 * s] };
+  return { hands: [L[2], R[2]].map(([hx, hy2]) => [x + hx * s, y + hy2 * s]), head: [x, y + hy * s, RIG.HEAD_R * s] };
 }
 // head + shoulders only (close-ups): cx, cy = head centre, r = head radius
 export function bust(g, cx, cy, r, o = {}) {
-  const s = r / 70; return person(g, { ...o, x: cx, y: cy + (312 + 100) * s - (o.bobFix || 0), s, legs: 'none' });
+  const s = r / RIG.HEAD_R; const hy = RIG.SH + RIG.LIFT - 30 - RIG.HEAD_R * 0.86;
+  return person(g, { ...o, x: cx, y: cy - hy * s - (o.bobFix || 0), s, legs: 'none' });
 }
 
 // ---------- side view (push-ups, walking) ----------
@@ -161,12 +207,14 @@ export function pushup(g, x, y, s, k, o = {}) {   // k: 0 = arms straight (up), 
   const elbow = [hx * 0.62 + lerp(0, -40, k), lerp(sh + 70, -30, k)];
   tube(g, [[hx * 0.6, sh + 10], elbow, [hx * 0.62, -10]], 36, who.topColor, { t, seed: 42 }); ell(g, hx * 0.64, -10, 18, 12, who.skin, { t, lw: 4 });
   // head in profile
-  const hcx = hx * 0.92, hcy = sh - 18; ell(g, hcx, hcy, 58, 56, who.skin, { t, lw: 4.5, seed: 43 });
+  const hcx = hx * 0.86, hcy = sh - 14; g.save(); g.translate(hcx, hcy); g.scale(0.82, 0.86); g.translate(-hcx, -hcy); ell(g, hcx, hcy, 58, 60, who.skin, { t, lw: 4.5, seed: 43 });
   shape(g, [[hcx - 60, hcy + 8], [hcx - 56, hcy - 40], [hcx - 10, hcy - 64], [hcx + 40, hcy - 52], [hcx + 50, hcy - 30], [hcx + 10, hcy - 32], [hcx - 20, hcy - 20], [hcx - 34, hcy + 4]], { fill: who.hair, t, seed: 44, lw: 4.5 });
   ell(g, hcx + 26, hcy - 4, 5.5, 7, LINE, { line: null, t }); stroke(g, [[hcx + 16, hcy - 22], [hcx + 36, hcy - 18]], LINE, 4, { t });
   stroke(g, expr === 'big' ? [[hcx + 20, hcy + 24], [hcx + 34, hcy + 28], [hcx + 44, hcy + 20]] : [[hcx + 22, hcy + 26], [hcx + 42, hcy + 24]], LINE, 4, { t });
   g.save(); g.globalAlpha *= 0.5; ell(g, hcx + 14, hcy + 12, 10, 6, who.cheek, { line: null, t }); g.restore();
   if (sweat) { g.save(); g.globalAlpha *= sweat; ell(g, hcx - 20, hcy - 40, 6, 9, '#bfe6ff', { lw: 3, t }); ell(g, hcx + 50, hcy - 10, 5, 8, '#bfe6ff', { lw: 3, t, seed: 3 }); g.restore(); }
+  g.restore();
+  for (let i = 0; i < 4; i++) tube(g, [[hx * 0.64 + 8 + i * 2, -14 + i * 3], [hx * 0.64 + 30 + i * 3, -8 + i * 3]], 7, who.skin, { t, lw: 3, seed: 70 + i });
   g.restore();
 }
 
