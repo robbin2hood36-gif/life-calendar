@@ -228,6 +228,7 @@ export function pushup(g, x, y, s, k, o = {}) {   // k: 0 = arms straight (up), 
 // ---------- the Doubt: a human-shaped scribble shadow with glowing eyes (like the reference) ----------
 // doubt(g, x, y (feet / floor point), R (size: standing height ≈ 2.05 R), t, {eyes, blink, look:[x,y], moodE:'sly'|'smug'|'confused'|'squeak'|'surprised',
 //        reach:[tx,ty], pose:'stand'|'crouch'|'lurk', alpha, density, seed})
+const SH_CORE = '#2a2432', SH_A = 0.62;    // lighter, see-through shadow
 export function doubt(g, x, y, R, t, o = {}) {
   const { eyes = 1, alpha: A = 1, look = [0, 0], moodE = 'sly', reach = null, seed = 7, density = 1 } = o;
   const pose = o.pose || (R < 90 ? 'crouch' : 'stand'); const b = boil(t); const sway = Math.sin(t * 1.4 + seed) * R * 0.025;
@@ -242,44 +243,41 @@ export function doubt(g, x, y, R, t, o = {}) {
   const body = [[x + nx - hr * 0.7, hy + hr * 0.55], [x + nx * 0.5 - shw * 0.74, sh - R * 0.02], [x - shw, sh + R * 0.15], [x - shw * 0.94, sh + R * 0.5], [x - bw * 1.02, low - R * 0.12], [x - bw * 1.05, low + (hip ? R * 0.05 : 0)], [x + bw * 1.05, low + (hip ? R * 0.05 : 0)], [x + bw * 1.02, low - R * 0.12], [x + shw * 0.94, sh + R * 0.5], [x + shw, sh + R * 0.15], [x + nx * 0.5 + shw * 0.74, sh - R * 0.02], [x + nx + hr * 0.7, hy + hr * 0.55]];
   const step = Math.sin(t * 1.4 + seed) * R * 0.015;
   const legs = hip ? [-1, 1].map(sx => [[x + sx * R * 0.02, hip - R * 0.04], [x + sx * hw * 1.02, hip - R * 0.04], [x + sx * R * 0.18 + step * sx, y - R * 0.38], [x + sx * R * 0.165, y - R * 0.03], [x + sx * R * 0.075, y - R * 0.03], [x + sx * R * 0.055 + step * sx, y - R * 0.38]]) : [];
-  const poly = (pts) => { g.moveTo((pts[0][0] + pts[pts.length - 1][0]) / 2, (pts[0][1] + pts[pts.length - 1][1]) / 2); for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; g.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); } g.closePath(); };
+  const area = (P) => P.reduce((a, p, i) => { const q = P[(i + 1) % P.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0);
+  const orient = (P) => area(P) < 0 ? P.slice().reverse() : P;
+  const poly = (P0) => { const pts = orient(P0); g.moveTo((pts[0][0] + pts[pts.length - 1][0]) / 2, (pts[0][1] + pts[pts.length - 1][1]) / 2); for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; g.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); } g.closePath(); };
   const parts = [() => g.ellipse(hx, hy, hr * 1.02, hr * 1.12, 0, 0, Math.PI * 2), () => poly(body), ...legs.map(L => () => poly(L)),
     ...(hip ? [-1, 1].map(sx => () => g.ellipse(x + sx * R * 0.15, y - R * 0.035, R * 0.1, R * 0.045, 0, 0, Math.PI * 2)) : [])];
-  const sil = () => { for (const P of parts) { g.beginPath(); P(); g.fill(); } };
+  const sil = () => { g.beginPath(); for (const P of parts) P(); g.fill(); };
+  const clipSil = () => { g.beginPath(); for (const P of parts) P(); g.clip(); };
   const M = g.getTransform(); const inside = (px, py) => { const p = M.transformPoint({ x: px, y: py }); for (const P of parts) { g.beginPath(); P(); if (g.isPointInPath(p.x, p.y)) return true; } return false; };
   // --- arms (behind the body edge, long and thin, with claw fingers) ---
   const r = rng(seed * 101 + b * 7);
   const arm = (sx, target) => {
     const S = [x + sx * shw * 0.9, sh + R * 0.12]; const Hd = target || [x + sx * (shw + R * 0.07) + Math.sin(t * 1.3 + sx) * R * 0.03, y - R * (pose === 'crouch' ? 0.04 : 0.62)];
     const E2 = [lerp(S[0], Hd[0], 0.5) + sx * R * (target ? 0.16 : 0.1), lerp(S[1], Hd[1], 0.5) - (target ? R * 0.2 : 0)];
-    g.strokeStyle = DOUBT.ink; g.lineCap = 'round';
-    for (let i = 0; i < 14 * density; i++) { const j = () => (r() - 0.5) * R * 0.06; g.lineWidth = R * (0.014 + r() * 0.022); g.strokeStyle = i % 4 === 3 ? '#2e2636' : DOUBT.ink; g.beginPath(); g.moveTo(S[0] + j(), S[1] + j()); g.quadraticCurveTo(E2[0] + j(), E2[1] + j(), Hd[0] + j() * 0.5, Hd[1] + j() * 0.5); g.stroke(); }
+    const aw = R * 0.062; g.lineCap = 'round'; g.lineJoin = 'round';
+    g.strokeStyle = alpha(SH_CORE, SH_A); g.lineWidth = aw; g.beginPath(); g.moveTo(S[0], S[1]); g.quadraticCurveTo(E2[0], E2[1], Hd[0], Hd[1]); g.stroke();
+    for (let i = 0; i < 4; i++) { const j = () => (r() - 0.5) * aw * 0.4; g.strokeStyle = alpha(DOUBT.ink, 0.35 + r() * 0.25); g.lineWidth = Math.max(1, aw * 0.14); g.beginPath(); g.moveTo(S[0] + j(), S[1] + j()); g.quadraticCurveTo(E2[0] + j(), E2[1] + j(), Hd[0] + j(), Hd[1] + j()); g.stroke(); }
+    g.strokeStyle = alpha(SH_CORE, Math.min(1, SH_A + 0.15));
     const ang = Math.atan2(Hd[1] - E2[1], Hd[0] - E2[0]);
     for (let f = -2; f <= 2; f++) { const a = ang + f * 0.28 + (r() - 0.5) * 0.1, L = R * (0.16 + r() * 0.08) * (f === -2 || f === 2 ? 0.7 : 1); g.lineWidth = R * 0.016; g.beginPath(); g.moveTo(Hd[0], Hd[1]); g.quadraticCurveTo(Hd[0] + Math.cos(a) * L * 0.6, Hd[1] + Math.sin(a) * L * 0.6, Hd[0] + Math.cos(a + 0.25 * Math.sign(f || 1)) * L, Hd[1] + Math.sin(a + 0.25 * Math.sign(f || 1)) * L); g.stroke(); }
   };
   const reachL = reach && reach[0] < x, reachR = reach && reach[0] >= x;
   arm(-1, reachL ? reach : null); arm(1, reachR ? reach : null);
-  // --- dark core with soft edge ---
-  g.save(); g.shadowColor = alpha(DOUBT.ink, 0.9); g.shadowBlur = R * 0.16; g.fillStyle = alpha(DOUBT.ink, 0.82); sil(); g.restore();
-  // --- dense hatching (mostly vertical, like pencil scribbles), redrawn each boil frame ---
-  g.save(); g.beginPath(); g.rect(x - R * 4, y - R * 5, R * 8, R * 5 + R * 0.02); g.clip();
-  g.strokeStyle = DOUBT.ink; g.lineCap = 'round';
+  // --- light, slightly see-through core (all texture stays INSIDE the silhouette) ---
+  g.save(); g.fillStyle = alpha(SH_CORE, SH_A); sil();
+  clipSil();
+  // soft inner shading: darker toward the centre line, lighter at the edges
+  const gr0 = g.createLinearGradient(x - shw * 1.2, 0, x + shw * 1.2, 0); gr0.addColorStop(0, alpha(DOUBT.ink, 0)); gr0.addColorStop(0.5, alpha(DOUBT.ink, 0.22)); gr0.addColorStop(1, alpha(DOUBT.ink, 0)); g.fillStyle = gr0; g.fillRect(x - R * 2, y - R * 3, R * 4, R * 3.2);
+  // pencil hatching (mostly vertical), redrawn each boil frame, clipped to the body
+  g.lineCap = 'round';
   const N = Math.round((200 + R * 1.3) * density); const top = H - hr * 1.2;
   for (let i = 0, n = 0; i < N * 3 && n < N; i++) {
     const px = x + (r() - 0.5) * 2.3 * Math.max(shw, bw) * 1.15, py = top + r() * (y - top); if (!inside(px, py)) continue; n++;
-    const onLeg = hip && py > hip + R * 0.04; const a = -Math.PI / 2 + (r() - 0.5) * (onLeg ? 0.15 : 0.45) + (onLeg ? 0 : (px - x) / R * 0.5), L = R * (onLeg ? 0.05 + r() * 0.16 : 0.12 + r() * 0.45);
-    const lite = r() < 0.22; g.strokeStyle = lite ? '#3a3244' : DOUBT.ink; g.globalAlpha = A * (lite ? 0.45 : 0.6 + r() * 0.4); g.lineWidth = Math.max(1.2, R * (0.004 + r() * 0.01));
-    g.beginPath(); g.moveTo(px - Math.cos(a) * L * 0.5, py - Math.sin(a) * L * 0.5); g.lineTo(px + Math.cos(a) * L * 0.5 + (r() - 0.5) * R * 0.03, py + Math.sin(a) * L * 0.5); g.stroke();
-  }
-  g.strokeStyle = DOUBT.ink;
-  // --- ragged edge: hair-like strands flaring up and out from head and shoulders ---
-  const rf = rng(seed * 33 + b);
-  for (let i = 0; i < 110 * density; i++) {
-    let sx2, sy2, a;
-    let L = R * (0.12 + rf() * 0.4);
-    if (rf() < 0.5) { const th = -Math.PI * (0.08 + rf() * 0.84); sx2 = hx + Math.cos(th) * hr; sy2 = hy + Math.sin(th) * hr * 1.1; a = -Math.PI / 2 + Math.cos(th) * 0.7 + (rf() - 0.5) * 0.35; L *= 1.2; }
-    else { const side = rf() < 0.5 ? -1 : 1, k = rf() * rf(); sx2 = x + side * lerp(shw, bw, k) * 1.0; sy2 = lerp(sh, (hip ?? y) - R * 0.1, k); a = -Math.PI / 2 + side * (0.25 + rf() * 0.55); } g.globalAlpha = A * (0.35 + rf() * 0.5); g.lineWidth = Math.max(1, R * (0.004 + rf() * 0.008));
-    g.beginPath(); g.moveTo(sx2, sy2); g.quadraticCurveTo(sx2 + Math.cos(a) * L * 0.5 + (rf() - 0.5) * R * 0.05, sy2 + Math.sin(a) * L * 0.5, sx2 + Math.cos(a) * L, sy2 + Math.sin(a) * L); g.stroke();
+    const onLeg = hip && py > hip + R * 0.04; const a = -Math.PI / 2 + (r() - 0.5) * (onLeg ? 0.15 : 0.4) + (onLeg ? 0 : (px - x) / R * 0.4), L = R * (onLeg ? 0.05 + r() * 0.16 : 0.1 + r() * 0.35);
+    const lite = r() < 0.3; g.strokeStyle = lite ? '#6a6078' : DOUBT.ink; g.globalAlpha = A * (lite ? 0.3 : 0.28 + r() * 0.32); g.lineWidth = Math.max(1, R * (0.004 + r() * 0.008));
+    g.beginPath(); g.moveTo(px - Math.cos(a) * L * 0.5, py - Math.sin(a) * L * 0.5); g.lineTo(px + Math.cos(a) * L * 0.5 + (r() - 0.5) * R * 0.02, py + Math.sin(a) * L * 0.5); g.stroke();
   }
   g.restore(); g.globalAlpha = A;
   // --- eyes ---
