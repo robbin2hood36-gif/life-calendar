@@ -548,5 +548,128 @@
    }
   ],
   "en": "Das minute... ho jayega."
+ },
+ "d17": {
+  "who": "doubt",
+  "dur": 3.42,
+  "words": [
+   {
+    "word": "Aaj",
+    "dev": "आज",
+    "start": 0.05,
+    "end": 0.569
+   },
+   {
+    "word": "chhod",
+    "dev": "छोड़",
+    "start": 0.603,
+    "end": 1.122
+   },
+   {
+    "word": "do",
+    "dev": "दो",
+    "start": 1.155,
+    "end": 1.526
+   },
+   {
+    "word": "thand",
+    "dev": "ठंड",
+    "start": 2.05,
+    "end": 2.763
+   },
+   {
+    "word": "hai.",
+    "dev": "है।",
+    "start": 2.808,
+    "end": 3.317
+   }
+  ],
+  "en": "Aaj chhod do... thand hai."
+ },
+ "d18": {
+  "who": "hero",
+  "dur": 1.47,
+  "words": [
+   {
+    "word": "Bas",
+    "dev": "बस",
+    "start": 0.05,
+    "end": 0.337
+   },
+   {
+    "word": "aaya",
+    "dev": "आया",
+    "start": 0.355,
+    "end": 0.641
+   },
+   {
+    "word": "hoon.",
+    "dev": "हूँ।",
+    "start": 0.66,
+    "end": 0.864
+   },
+   {
+    "word": "Kaafi",
+    "dev": "काफ़ी",
+    "start": 0.877,
+    "end": 1.164
+   },
+   {
+    "word": "hai.",
+    "dev": "है।",
+    "start": 1.182,
+    "end": 1.387
+   }
+  ],
+  "en": "Bas aaya hoon. Kaafi hai."
+ },
+ "d19": {
+  "who": "hero",
+  "dur": 2.88,
+  "words": [
+   {
+    "word": "Aaj",
+    "dev": "आज",
+    "start": 0.05,
+    "end": 0.33
+   },
+   {
+    "word": "bahut",
+    "dev": "बहुत",
+    "start": 0.347,
+    "end": 0.707
+   },
+   {
+    "word": "thaka",
+    "dev": "थका",
+    "start": 0.73,
+    "end": 1.01
+   },
+   {
+    "word": "hoon",
+    "dev": "हूँ",
+    "start": 1.027,
+    "end": 1.227
+   },
+   {
+    "word": "bas",
+    "dev": "बस",
+    "start": 1.74,
+    "end": 2.046
+   },
+   {
+    "word": "paanch",
+    "dev": "पाँच",
+    "start": 2.066,
+    "end": 2.372
+   },
+   {
+    "word": "minute.",
+    "dev": "मिनट।",
+    "start": 2.391,
+    "end": 2.785
+   }
+  ],
+  "en": "Aaj bahut thaka hoon... bas paanch minute."
  }
 }

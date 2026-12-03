@@ -53,7 +53,7 @@ registerShot('h05', { draw(g, t, info) {
   room(g, t, c, { time: 'golden', notes: [], extra: (g) => {
     doubt(g, -40, GY, 48, t, { moodE: 'squeak', look: [1, -1] });
     const reach = ease.out(prog(t, 0.3, 1.0));
-    person(g, { x: 150, y: GY + 80, s: 0.8, t, lean: -0.1, expr: 'smile', talk: tk, arms: { l: [0.9 + 0.5 * reach, 0.5 - 0.3 * reach], r: [0.6, 1.5] }, legs: 'none', look: [-1, 0.7] });
+    person(g, { x: 150, y: GY + 80, s: 0.8, t, lean: -0.1, expr: 'smile', talk: tk, shortHem: true, arms: { l: [0.9 + 0.5 * reach, 0.5 - 0.3 * reach], r: [0.6, 1.5] }, legs: 'none', look: [-1, 0.7] });
     for (const sx of [1, -1]) { tube(g, [[150 + sx * 24, GY - 40], [150 + sx * 62, GY - 125], [150 + sx * 52, GY + 2]], 38, HERO.legs, { t, seed: 50 + sx }); ell(g, 150 + sx * 62, GY + 10, 36, 16, HERO.shoes, { t, seed: 52 + sx }); }
   } });
   paper(g);

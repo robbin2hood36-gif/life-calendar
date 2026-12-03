@@ -172,12 +172,12 @@ export function person(g, o) {
     drawHand(g, H[0] - Math.cos(ang) * 4, H[1] - Math.sin(ang) * 4, ang, pose, sx, who, t, 1.15);
   } };
   if (o.back) drawArms();
-  const hem = legs === 'none' ? HIP + 200 : HIP + 14, pk = HIP + 14;
+  const hem = legs === 'none' && !o.shortHem ? HIP + 200 : HIP + 14, pk = HIP + 14;
   const torso = [[-84, sh + 10], [-96, sh + 64], [-92, pk - 70], [-86, hem], [0, hem + 4], [86, hem], [92, pk - 70], [96, sh + 64], [84, sh + 10], [44, sh - 6], [0, sh - 2], [-44, sh - 6]];
   if (who.top === 'hoodie' && hood) shape(g, [[-74, sh - 2], [-64, sh - 40], [0, sh - 52], [64, sh - 40], [74, sh - 2]], { fill: who.topShade, t, seed: 13, lw });
   shape(g, torso, { fill: who.topColor, t, seed: 14, lw });
   if (who.top === 'hoodie' && !o.back) {
-    if (legs !== 'none') shape(g, [[-86, hem - 22], [86, hem - 22], [86, hem], [0, hem + 4], [-86, hem]], { fill: who.topShade, t, seed: 15, lw: 3.5 });                       // ribbed hem
+    if (legs !== 'none' || o.shortHem) shape(g, [[-86, hem - 22], [86, hem - 22], [86, hem], [0, hem + 4], [-86, hem]], { fill: who.topShade, t, seed: 15, lw: 3.5 });                       // ribbed hem
     shape(g, [[-56, pk - 24], [-44, pk - 86], [44, pk - 86], [56, pk - 24]], { fill: null, line: who.topShade, lw: 5, t, seed: 16 });              // kangaroo pocket
     stroke(g, [[-16, sh + 6], [-18, sh + 70]], LINE, 3, { t }); stroke(g, [[16, sh + 6], [18, sh + 70]], LINE, 3, { t }); ell(g, -18, sh + 74, 4.5, 4.5, who.shoes, { lw: 2, t }); ell(g, 18, sh + 74, 4.5, 4.5, who.shoes, { lw: 2, t });
     stroke(g, [[-60, sh + 40], [-66, sh + 120]], alpha(who.topShade, 0.8), 4, { t }); stroke(g, [[62, sh + 44], [68, sh + 118]], alpha(who.topShade, 0.8), 4, { t });   // fabric folds
@@ -218,42 +218,69 @@ export function pushup(g, x, y, s, k, o = {}) {   // k: 0 = arms straight (up), 
   g.restore();
 }
 
-// ---------- the Doubt: a scribble shadow with glowing eyes ----------
-// doubt(g, x, y (bottom centre), R, t, {eyes:1, blink, lookX, mood:'sly'|'smug'|'confused'|'squeak', reach:[tx,ty], wisps})
+// ---------- the Doubt: a human-shaped scribble shadow with glowing eyes (like the reference) ----------
+// doubt(g, x, y (feet / floor point), R (size: standing height ≈ 2.05 R), t, {eyes, blink, look:[x,y], moodE:'sly'|'smug'|'confused'|'squeak'|'surprised',
+//        reach:[tx,ty], pose:'stand'|'crouch'|'lurk', alpha, density, seed})
 export function doubt(g, x, y, R, t, o = {}) {
   const { eyes = 1, alpha: A = 1, look = [0, 0], moodE = 'sly', reach = null, seed = 7, density = 1 } = o;
-  g.save(); g.globalAlpha *= A;
-  const cy = y - R * 0.8, b = boil(t);
-  // soft dark body
-  g.save(); g.globalAlpha *= 0.7; ell(g, x, cy + R * 0.12, R * 0.98, R * 0.84, DOUBT.ink, { line: null, amp: R * 0.03, t, seed }); g.restore();
-  // scribble strokes (re-drawn every boil frame)
-  const N = Math.round((14 + R / 12) * density); const r = rng(seed * 101 + b * 7);
-  g.strokeStyle = DOUBT.ink; g.lineCap = 'round'; g.lineJoin = 'round';
-  for (let i = 0; i < N; i++) {
-    g.lineWidth = Math.max(1.5, R * (0.012 + r() * 0.018)); g.beginPath();
-    let a = r() * Math.PI * 2, rad = R * (0.3 + r() * 0.75); let px = x + Math.cos(a) * rad, py = cy + Math.sin(a) * rad * 0.86 + R * 0.1; g.moveTo(px, py);
-    const loops = 5 + Math.floor(r() * 6);
-    for (let j = 0; j < loops; j++) { a += (r() - 0.3) * 1.6; rad = clamp(rad + (r() - 0.5) * R * 0.35, R * 0.2, R * 1.08); const nx = x + Math.cos(a) * rad, ny = cy + Math.sin(a) * rad * 0.86 + R * 0.1; g.quadraticCurveTo((px + nx) / 2 + (r() - 0.5) * R * 0.5, (py + ny) / 2 + (r() - 0.5) * R * 0.5, nx, ny); px = nx; py = ny; }
-    g.stroke();
+  const pose = o.pose || (R < 90 ? 'crouch' : 'stand'); const b = boil(t); const sway = Math.sin(t * 1.4 + seed) * R * 0.025;
+  g.save(); g.globalAlpha *= A; g.translate(x, y); g.rotate((look[0] || 0) * 0.05 + Math.sin(t * 1.1 + seed) * 0.012); g.translate(-x, -y);
+  // --- skeleton (absolute coords) ---
+  let H, hr, sh, shw, bw;                                   // head centre y, head radius, shoulder y, shoulder half-width, bottom half-width
+  if (pose === 'crouch') { H = y - 1.0 * R; hr = 0.36 * R; sh = y - 0.72 * R; shw = 0.62 * R; bw = 0.78 * R; }
+  else if (pose === 'lurk') { H = y - 1.5 * R; hr = 0.29 * R; sh = y - 1.2 * R; shw = 0.5 * R; bw = 0.48 * R; }
+  else { H = y - 1.7 * R; hr = 0.27 * R; sh = y - 1.4 * R; shw = 0.42 * R; bw = 0.36 * R; }
+  const hx = x + sway + look[0] * R * 0.06, hy = H + Math.sin(t * 1.4 + seed + 1) * R * 0.012;
+  const nx = (hx - x) * 0.6, body = [[x + nx - hr * 0.72, hy + hr * 0.55], [x + nx * 0.5 - shw * 0.72, sh - R * 0.02], [x - shw, sh + R * 0.16], [x - shw * 0.98, sh + R * 0.55], [x - bw * 0.92, y - R * 0.3], [x - bw * 1.08, y], [x + bw * 1.08, y], [x + bw * 0.92, y - R * 0.3], [x + shw * 0.98, sh + R * 0.55], [x + shw, sh + R * 0.16], [x + nx * 0.5 + shw * 0.72, sh - R * 0.02], [x + nx + hr * 0.72, hy + hr * 0.55]];
+  const sil = () => { g.beginPath(); g.ellipse(hx, hy, hr * 1.02, hr * 1.12, 0, 0, Math.PI * 2); g.moveTo(body[0][0], body[0][1]); for (let i = 1; i < body.length; i++) { const p = body[i - 1], q = body[i]; g.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); } g.closePath(); };
+  const M = g.getTransform(); const inside = (px, py) => { const p = M.transformPoint({ x: px, y: py }); sil(); return g.isPointInPath(p.x, p.y); };
+  // --- arms (behind the body edge, long and thin, with claw fingers) ---
+  const r = rng(seed * 101 + b * 7);
+  const arm = (sx, target) => {
+    const S = [x + sx * shw * 0.9, sh + R * 0.12]; const Hd = target || [x + sx * (shw + R * 0.06) + Math.sin(t * 1.3 + sx) * R * 0.03, y - R * (pose === 'crouch' ? 0.04 : 0.5)];
+    const E2 = [lerp(S[0], Hd[0], 0.5) + sx * R * (target ? 0.16 : 0.1), lerp(S[1], Hd[1], 0.5) - (target ? R * 0.2 : 0)];
+    g.strokeStyle = DOUBT.ink; g.lineCap = 'round';
+    for (let i = 0; i < 16 * density; i++) { const j = () => (r() - 0.5) * R * 0.09; g.lineWidth = R * (0.018 + r() * 0.03); g.strokeStyle = i % 4 === 3 ? '#2e2636' : DOUBT.ink; g.beginPath(); g.moveTo(S[0] + j(), S[1] + j()); g.quadraticCurveTo(E2[0] + j(), E2[1] + j(), Hd[0] + j() * 0.5, Hd[1] + j() * 0.5); g.stroke(); }
+    const ang = Math.atan2(Hd[1] - E2[1], Hd[0] - E2[0]);
+    for (let f = -2; f <= 2; f++) { const a = ang + f * 0.28 + (r() - 0.5) * 0.1, L = R * (0.16 + r() * 0.08) * (f === -2 || f === 2 ? 0.7 : 1); g.lineWidth = R * 0.016; g.beginPath(); g.moveTo(Hd[0], Hd[1]); g.quadraticCurveTo(Hd[0] + Math.cos(a) * L * 0.6, Hd[1] + Math.sin(a) * L * 0.6, Hd[0] + Math.cos(a + 0.25 * Math.sign(f || 1)) * L, Hd[1] + Math.sin(a + 0.25 * Math.sign(f || 1)) * L); g.stroke(); }
+  };
+  const reachL = reach && reach[0] < x, reachR = reach && reach[0] >= x;
+  arm(-1, reachL ? reach : null); arm(1, reachR ? reach : null);
+  // --- dark core with soft edge ---
+  g.save(); g.shadowColor = alpha(DOUBT.ink, 0.9); g.shadowBlur = R * 0.16; g.fillStyle = alpha(DOUBT.ink, 0.82); sil(); g.fill(); g.restore();
+  // --- dense hatching (mostly vertical, like pencil scribbles), redrawn each boil frame ---
+  g.save(); g.beginPath(); g.rect(x - R * 4, y - R * 5, R * 8, R * 5 + R * 0.02); g.clip();
+  g.strokeStyle = DOUBT.ink; g.lineCap = 'round';
+  const N = Math.round((160 + R * 1.3) * density); const top = H - hr * 1.2;
+  for (let i = 0, n = 0; i < N * 3 && n < N; i++) {
+    const px = x + (r() - 0.5) * 2.3 * Math.max(shw, bw) * 1.15, py = top + r() * (y - top); if (!inside(px, py)) continue; n++;
+    const a = -Math.PI / 2 + (r() - 0.5) * 0.45 + (px - x) / R * 0.5, L = R * (0.12 + r() * 0.5);
+    const lite = r() < 0.22; g.strokeStyle = lite ? '#3a3244' : DOUBT.ink; g.globalAlpha = A * (lite ? 0.45 : 0.6 + r() * 0.4); g.lineWidth = Math.max(1.2, R * (0.004 + r() * 0.01));
+    g.beginPath(); g.moveTo(px - Math.cos(a) * L * 0.5, py - Math.sin(a) * L * 0.5); g.lineTo(px + Math.cos(a) * L * 0.5 + (r() - 0.5) * R * 0.03, py + Math.sin(a) * L * 0.5); g.stroke();
   }
-  // hairy fringe
-  const rf = rng(seed * 33 + b); g.lineWidth = Math.max(1.5, R * 0.012);
-  for (let i = 0; i < 40 * density; i++) { const a = rf() * Math.PI * 2; const r0 = R * 0.85; const sx = x + Math.cos(a) * r0, sy = cy + Math.sin(a) * r0 * 0.86 + R * 0.1; if (sy > y) continue; g.beginPath(); g.moveTo(sx, sy); g.lineTo(sx + Math.cos(a) * R * (0.08 + rf() * 0.16), sy + Math.sin(a) * R * (0.08 + rf() * 0.16)); g.stroke(); }
-  // reaching tendril
-  if (reach) { g.lineWidth = R * 0.07; g.beginPath(); g.moveTo(x + Math.sign(reach[0] - x) * R * 0.6, cy); g.quadraticCurveTo((x + reach[0]) / 2, cy - R * 0.4 + Math.sin(t * 3) * 10, reach[0], reach[1]); g.stroke();
-    const rr2 = rng(seed + b * 3); for (let i = 0; i < 5; i++) { g.lineWidth = R * 0.02; g.beginPath(); g.moveTo(reach[0], reach[1]); g.lineTo(reach[0] + (rr2() - 0.5) * R * 0.3, reach[1] + (rr2() - 0.5) * R * 0.3); g.stroke(); } }
-  // eyes
+  g.strokeStyle = DOUBT.ink;
+  // --- ragged edge: hair-like strands flaring up and out from head and shoulders ---
+  const rf = rng(seed * 33 + b);
+  for (let i = 0; i < 110 * density; i++) {
+    let sx2, sy2, a;
+    let L = R * (0.12 + rf() * 0.4);
+    if (rf() < 0.5) { const th = -Math.PI * (0.08 + rf() * 0.84); sx2 = hx + Math.cos(th) * hr; sy2 = hy + Math.sin(th) * hr * 1.1; a = -Math.PI / 2 + Math.cos(th) * 0.7 + (rf() - 0.5) * 0.35; L *= 1.2; }
+    else { const side = rf() < 0.5 ? -1 : 1, k = rf() * rf(); sx2 = x + side * lerp(shw, bw, k) * 1.0; sy2 = lerp(sh, y - R * 0.1, k); a = -Math.PI / 2 + side * (0.25 + rf() * 0.55); } g.globalAlpha = A * (0.35 + rf() * 0.5); g.lineWidth = Math.max(1, R * (0.004 + rf() * 0.008));
+    g.beginPath(); g.moveTo(sx2, sy2); g.quadraticCurveTo(sx2 + Math.cos(a) * L * 0.5 + (rf() - 0.5) * R * 0.05, sy2 + Math.sin(a) * L * 0.5, sx2 + Math.cos(a) * L, sy2 + Math.sin(a) * L); g.stroke();
+  }
+  g.restore(); g.globalAlpha = A;
+  // --- eyes ---
   if (eyes > 0) {
     const blink = o.blink ?? ((t % 3.4) > 3.28);
-    const ex = R * 0.26, ey = cy - R * 0.12, er = R * 0.11 * (moodE === 'squeak' ? 1.35 : 1), ox = look[0] * R * 0.06, oy = look[1] * R * 0.05;
+    const ex = hr * 0.44, ey = hy - hr * 0.02, er = hr * 0.19 * (moodE === 'squeak' ? 1.3 : 1), ox = look[0] * hr * 0.12, oy = look[1] * hr * 0.1;
     for (const sx of [-1, 1]) {
-      const cx = x + sx * ex + ox, yy = ey + oy;
-      g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(cx, yy, 0, cx, yy, er * 3.2); gr.addColorStop(0, alpha(DOUBT.eye, 0.55 * eyes)); gr.addColorStop(1, alpha(DOUBT.eye, 0)); g.fillStyle = gr; g.beginPath(); g.arc(cx, yy, er * 3.2, 0, 7); g.fill(); g.restore();
-      const hh = blink ? er * 0.12 : er * (moodE === 'sly' ? 0.62 : moodE === 'smug' ? 0.45 : 1);
-      g.fillStyle = alpha(DOUBT.eye, eyes); g.beginPath(); g.ellipse(cx, yy, er * 0.9, Math.max(1, hh), sx * (moodE === 'sly' || moodE === 'smug' ? -0.25 : 0), 0, 7); g.fill();
-      if (!blink && moodE !== 'smug') { g.fillStyle = alpha('#2a1a00', eyes * 0.8); g.beginPath(); g.arc(cx + ox * 0.5, yy + 1, er * 0.28, 0, 7); g.fill(); }
+      const cx = hx + sx * ex + ox, yy = ey + oy;
+      g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(cx, yy, 0, cx, yy, er * 4); gr.addColorStop(0, alpha(DOUBT.eye, 0.6 * eyes)); gr.addColorStop(1, alpha(DOUBT.eye, 0)); g.fillStyle = gr; g.beginPath(); g.arc(cx, yy, er * 4, 0, 7); g.fill(); g.restore();
+      const hh = blink ? er * 0.12 : er * (moodE === 'sly' ? 0.7 : moodE === 'smug' ? 0.5 : moodE === 'surprised' ? 1.15 : 0.95);
+      g.fillStyle = alpha('#fff6d0', eyes); g.beginPath(); g.ellipse(cx, yy, er * 0.9, Math.max(1, hh), sx * (moodE === 'sly' || moodE === 'smug' ? -0.22 : 0), 0, 7); g.fill();
+      g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = alpha(DOUBT.eye, 0.5 * eyes); g.beginPath(); g.ellipse(cx, yy, er * 1.1, Math.max(1, hh * 1.2), 0, 0, 7); g.fill(); g.restore();
     }
-    if (moodE === 'confused') { g.fillStyle = alpha(DOUBT.eye, eyes * 0.9); g.font = `700 ${R * 0.35}px "${FONTS.hand}"`; g.textAlign = 'center'; g.fillText('?', x + R * 0.55, cy - R * 0.6); }
+    if (moodE === 'confused') { g.fillStyle = alpha(DOUBT.eye, eyes * 0.9); g.font = `700 ${hr * 1.1}px "${FONTS.hand}"`; g.textAlign = 'center'; g.fillText('?', hx + hr * 1.5, hy - hr * 1.2); }
   }
   g.restore();
 }
