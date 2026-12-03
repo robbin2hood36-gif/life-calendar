@@ -87,7 +87,8 @@ registerShot('h07', { draw(g, t, info) {
 // z01 — the line, like the reference's "START ANYWAY."
 registerShot('z01', { draw(g, t, info) {
   g.fillStyle = '#141018'; g.fillRect(0, 0, E.W, E.H); const wk = prog(t, 0.3, 1.5);
-  g.save(); g.beginPath(); g.rect(0, 0, 360 + 1200 * wk, E.H); g.clip(); hand(g, 'ROZ SHOW UP KARO.', 960, 520, { size: 120, color: '#f3e7d3', t }); g.restore();
+  if (E.cfg.stage) { ['ROZ', 'SHOW UP', 'KARO.'].forEach((w, i) => { const k = ease.outBack(prog(t, 0.3 + i * 0.35, 0.75 + i * 0.35)); g.save(); g.translate(960, 380 + i * 140); g.scale(k, k); hand(g, w, 0, 0, { size: 122, color: i === 1 ? '#f2b33d' : '#f3e7d3', t }); g.restore(); }); }
+  else { g.save(); g.beginPath(); g.rect(0, 0, 360 + 1200 * wk, E.H); g.clip(); hand(g, 'ROZ SHOW UP KARO.', 960, 520, { size: 120, color: '#f3e7d3', t }); g.restore(); }
   sparkles(g, t, 960, 520, 500, { n: 14, a: 0.3 * prog(t, 1.4, 2.2) });
   paper(g, 0.18);
 }});

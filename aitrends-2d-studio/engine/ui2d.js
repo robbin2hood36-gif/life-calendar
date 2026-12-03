@@ -87,7 +87,12 @@ export function captions(g, globalT, o = {}) {
     for (const k in lines) { const L = lines[k], st = L[0].start - 0.12, en = L[L.length - 1].end + 0.55; if (globalT < st || globalT > en) continue;
       const a = Math.min(1, (globalT - st) / 0.15, (en - globalT) / 0.2); const str = L.map(w => w.word).join(' ');
       const size = o.size || V(46, 58), font = o.font || FONTS.hand; let sz = size; g.save(); g.font = `italic 700 ${sz}px "${font}"`; const w0 = g.measureText(str).width; sz = size * Math.min(1, (E.W * 0.86) / w0); g.restore();
-      text(g, str, E.W / 2, o.y ?? V(E.H - 70, E.H * 0.8), { size: sz, font, weight: 700, italic: true, color: o.color || '#ffffff', stroke: sz * 0.18, strokeColor: 'rgba(30,20,20,.9)', alpha: a }); return; }
+      const yy = o.y ?? V(E.H - 70, E.H * 0.8), opt = { size: sz, font, weight: 700, italic: true, color: o.color || '#ffffff', stroke: sz * 0.18, strokeColor: 'rgba(30,20,20,.9)', alpha: a };
+      if (E.vertical && sz < size * 0.92 && L.length > 2) {   // vertical: wrap long lines onto two rows instead of shrinking
+        const ws = L.map(w => w.word); let best = 1, bd = 1e9; for (let c = 1; c < ws.length; c++) { const d = Math.abs(ws.slice(0, c).join(' ').length - ws.slice(c).join(' ').length); if (d < bd) { bd = d; best = c; } }
+        const r1 = ws.slice(0, best).join(' '), r2 = ws.slice(best).join(' '); g.save(); g.font = `italic 700 ${size}px "${font}"`; const mw = Math.max(g.measureText(r1).width, g.measureText(r2).width); g.restore();
+        const s2 = size * Math.min(1, (E.W * 0.88) / mw); text(g, r1, E.W / 2, yy - s2 * 0.62, { ...opt, size: s2, stroke: s2 * 0.18 }); text(g, r2, E.W / 2, yy + s2 * 0.62, { ...opt, size: s2, stroke: s2 * 0.18 }); return; }
+      text(g, str, E.W / 2, yy, opt); return; }
     return;
   } const { y = V(E.H - 150, E.H * 0.79), size = V(58, 74), max = 4, color = '#ffffff', hi = S().ui.gold } = o;
   let i = -1; for (let k = words.length - 1; k >= 0; k--) if (globalT >= words[k].start - 0.05) { if (globalT <= words[k].end + 0.35) i = k; break; } if (i < 0) return;

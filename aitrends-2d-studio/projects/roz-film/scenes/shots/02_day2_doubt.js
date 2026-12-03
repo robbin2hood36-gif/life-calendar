@@ -156,7 +156,7 @@ registerShot('d07', { draw(g, t, info) {
   layer(g, c, 1, (g) => { g.fillStyle = shade3(T.wall); g.fillRect(-300, -300, 2600, 1800); g.fillStyle = T.floor; g.fillRect(-300, 900, 2600, 600);
     doubt(g, 960, 1150, lerp(350, 410, ease.out(prog(t, 0, 1.2))), t, { moodE: 'sly', density: 1.3 });
     person(g, { x: 960, y: 1060, s: 0.55, t, expr: 'worried', arms: ARMS.hug, look: [0, -1] }); });
-  const wk = prog(t, 0.35, 1.3); g.save(); g.beginPath(); g.rect(0, 0, E.W * wk, E.H); g.clip(); hand(g, 'TUMSE NAHI HOGA', 960, 150, { size: 140, color: '#f3e7d3', jitter: 7, t, glowC: alpha('#ffd54a', 0.5) }); g.restore();
+  const wk = prog(t, 0.35, 1.3); g.save(); g.beginPath(); g.rect(0, 0, E.W * wk, E.H); g.clip(); if (E.cfg.stage) { hand(g, 'TUMSE', 960, 110, { size: 118, color: '#f3e7d3', jitter: 6, t, glowC: alpha('#ffd54a', 0.5) }); hand(g, 'NAHI HOGA', 960, 225, { size: 118, color: '#f3e7d3', jitter: 6, t, glowC: alpha('#ffd54a', 0.5) }); } else hand(g, 'TUMSE NAHI HOGA', 960, 150, { size: 140, color: '#f3e7d3', jitter: 7, t, glowC: alpha('#ffd54a', 0.5) }); g.restore();
   veil(g, '#0c0a18', 0.15); paper(g);
 }});
 const shade3 = (c) => '#2e2650';

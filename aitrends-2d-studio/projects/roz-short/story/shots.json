@@ -1,0 +1,524 @@
+{
+ "title": "Roz Show Up Karo (Short)",
+ "duration": 57.66,
+ "shots": [
+  {
+   "id": "d07",
+   "set": "room",
+   "scene": "The Doubt fills the wall; jittery text 'TUMSE NAHI HOGA'",
+   "captions": false,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "say": "d08",
+   "start": 0.0,
+   "end": 3.0,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Tumse nahi hoga.",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "a03",
+   "set": "room",
+   "scene": "Medium: HERO leans back, determined little smile",
+   "say": "d01",
+   "start": 3.0,
+   "end": 6.4,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Kal se... sab badlega.",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "b02",
+   "set": "room",
+   "scene": "HERO jumps out of bed, fists up",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "say": "d02",
+   "start": 6.4,
+   "end": 9.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Chalo! Day one!",
+   "stage": {
+    "cx": [
+     720,
+     780
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "set": "terrace",
+   "scene": "Medium: sweaty, huge grin, thumbs up",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "say": "d03",
+   "start": 9.2,
+   "end": 12.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Ho gaya... pehla din!",
+   "stage": {
+    "cx": 980,
+    "z": 0.92
+   }
+  },
+  {
+   "id": "c01",
+   "set": "room",
+   "scene": "Window: rain on the glass, grey; label 'DAY 2'",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -18
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "thunder",
+     "gain": -18
+    }
+   ],
+   "start": 12.2,
+   "end": 13.8,
+   "bars": "none",
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "c05",
+   "set": "room",
+   "scene": "The Doubt leans over the bed, whispering",
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   },
+   "say": "d04",
+   "start": 13.8,
+   "end": 18.89,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Bahar baarish hai... aaj rehne do.",
+   "stage": {
+    "cx": [
+     560,
+     640
+    ],
+    "z": 0.92
+   }
+  },
+  {
+   "id": "c07",
+   "set": "room",
+   "scene": "Insert: a scribble hand crosses out '5 AM GYM' and writes 'KAL SE PAKKA'",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "say": "d06",
+   "start": 18.89,
+   "end": 21.75,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Kal se pakka.",
+   "stage": {
+    "cx": [
+     880,
+     800
+    ],
+    "z": 0.88
+   }
+  },
+  {
+   "id": "d08",
+   "set": "room",
+   "scene": "Low point: HERO hugging his knees on the floor, the giant Doubt around him",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "say": "d09",
+   "start": 21.75,
+   "end": 26.15,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Shayad... main bana hi nahi iske liye.",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "e04",
+   "set": "call",
+   "scene": "Rohan (left panel) leaning in, serious",
+   "say": "d12",
+   "start": 26.15,
+   "end": 30.35,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Motivation ka wait mat kar. Bas aa ja. Roz.",
+   "stage": {
+    "cx": [
+     1000,
+     1060
+    ],
+    "z": 1.12,
+    "cy": 570
+   }
+  },
+  {
+   "id": "e05",
+   "set": "call",
+   "scene": "Rohan holds up ten fingers",
+   "say": "d13",
+   "start": 30.35,
+   "end": 33.15,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Das minute. Bas das minute.",
+   "stage": {
+    "cx": 960,
+    "z": 1.12,
+    "cy": 570
+   }
+  },
+  {
+   "id": "f01",
+   "set": "room",
+   "scene": "Night: HERO looks at the dusty sneakers by the door; the Doubt behind",
+   "say": "d15",
+   "start": 33.15,
+   "end": 36.46,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Tumse nahi hoga.",
+   "stage": {
+    "cx": 840,
+    "z": 0.85
+   }
+  },
+  {
+   "id": "f02",
+   "set": "room",
+   "scene": "HERO picks up the sneakers, dust puff",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "say": "d16",
+   "start": 36.46,
+   "end": 39.66,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Das minute... ho jayega.",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "f04",
+   "set": "phone",
+   "scene": "Timer 10:00 starts",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "start": 39.66,
+   "end": 41.66,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "g02",
+   "set": "terrace",
+   "scene": "HERO panting but smiling",
+   "say": "d18",
+   "start": 41.66,
+   "end": 44.46,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Bas aaya hoon. Kaafi hai.",
+   "stage": {
+    "cx": 960,
+    "z": 0.88
+   }
+  },
+  {
+   "id": "g03",
+   "set": "room",
+   "scene": "Calendar: red ticks filling; label 'DAY 21'",
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 44.46,
+   "end": 46.66,
+   "bars": "none",
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 950,
+    "z": 0.72
+   }
+  },
+  {
+   "id": "h01",
+   "set": "room",
+   "scene": "Gold sticker 'DAY 100' slaps onto the calendar",
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.25,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 46.66,
+   "end": 49.06,
+   "bars": "none",
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 958,
+    "z": 0.72
+   }
+  },
+  {
+   "id": "h05",
+   "set": "room",
+   "scene": "HERO crouches and answers the tiny Doubt",
+   "say": "d21",
+   "start": 49.06,
+   "end": 51.86,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Ho raha hai. Roz.",
+   "stage": {
+    "cx": [
+     330,
+     360
+    ]
+   }
+  },
+  {
+   "id": "h06",
+   "set": "room",
+   "scene": "The Doubt unravels into pencil dust and sparkles",
+   "captions": false,
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "freeze",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "start": 51.86,
+   "end": 54.06,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 960
+   }
+  },
+  {
+   "id": "z01",
+   "set": "end",
+   "scene": "Black card: 'ROZ SHOW UP KARO.'",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "captions": false,
+   "start": 54.06,
+   "end": 57.66,
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "",
+   "stage": {
+    "cx": 960
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "dark",
+   "intensity": 0.5,
+   "end": 3.0
+  },
+  {
+   "start": 3.0,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 12.2
+  },
+  {
+   "start": 12.2,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 21.75
+  },
+  {
+   "start": 21.75,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 26.15
+  },
+  {
+   "start": 26.15,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 36.46
+  },
+  {
+   "start": 36.46,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 41.66
+  },
+  {
+   "start": 41.66,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 46.66
+  },
+  {
+   "start": 46.66,
+   "mood": "triumph",
+   "intensity": 0.8,
+   "end": 54.06
+  },
+  {
+   "start": 54.06,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 57.66
+  }
+ ],
+ "sfx": []
+}

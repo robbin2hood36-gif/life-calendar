@@ -118,8 +118,8 @@ export function blurLayer(g, amount, fn, cam = null, depth = 1) {
   if (c.b.width !== w || c.b.height !== h) { c.b.width = w; c.b.height = h; }
   const bx = c.b.getContext('2d'); bx.setTransform(1, 0, 0, 1, 0, 0); bx.clearRect(0, 0, w, h);
   bx.filter = `blur(${Math.max(0.4, amount * E.PX * k)}px)`; bx.drawImage(c, 0, 0); bx.filter = 'none';
-  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
-  g.drawImage(c.b, 0, 0, E.W * E.PX, E.H * E.PX); g.restore(); c.busy = false;
+  g.save(); if (E.BASE) g.setTransform(E.BASE); else g.setTransform(E.PX, 0, 0, E.PX, 0, 0); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+  g.drawImage(c.b, 0, 0, E.W, E.H); g.restore(); c.busy = false;
 }
 
 // ---------- shot registry ----------

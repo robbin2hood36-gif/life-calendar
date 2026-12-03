@@ -1,0 +1,485 @@
+{
+ "source": "roz-film",
+ "words": [
+  {
+   "word": "Tumse",
+   "dev": "तुमसे",
+   "start": 0.35,
+   "end": 1.005,
+   "lid": "d08",
+   "who": "doubt"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 1.047,
+   "end": 1.556,
+   "lid": "d08",
+   "who": "doubt"
+  },
+  {
+   "word": "hoga.",
+   "dev": "होगा।",
+   "start": 1.588,
+   "end": 2.097,
+   "lid": "d08",
+   "who": "doubt"
+  },
+  {
+   "word": "Kal",
+   "dev": "कल",
+   "start": 3.55,
+   "end": 3.786,
+   "lid": "d01",
+   "who": "hero"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 3.801,
+   "end": 3.969,
+   "lid": "d01",
+   "who": "hero"
+  },
+  {
+   "word": "sab",
+   "dev": "सब",
+   "start": 4.48,
+   "end": 4.761,
+   "lid": "d01",
+   "who": "hero"
+  },
+  {
+   "word": "badlega.",
+   "dev": "बदलेगा।",
+   "start": 4.779,
+   "end": 5.222,
+   "lid": "d01",
+   "who": "hero"
+  },
+  {
+   "word": "Chalo!",
+   "dev": "चलो!",
+   "start": 6.8,
+   "end": 7.24,
+   "lid": "d02",
+   "who": "hero"
+  },
+  {
+   "word": "Day",
+   "dev": "डे",
+   "start": 7.268,
+   "end": 7.582,
+   "lid": "d02",
+   "who": "hero"
+  },
+  {
+   "word": "one!",
+   "dev": "वन!",
+   "start": 7.602,
+   "end": 8.042,
+   "lid": "d02",
+   "who": "hero"
+  },
+  {
+   "word": "Ho",
+   "dev": "हो",
+   "start": 9.55,
+   "end": 9.718,
+   "lid": "d03",
+   "who": "hero"
+  },
+  {
+   "word": "gaya",
+   "dev": "गया",
+   "start": 9.729,
+   "end": 9.965,
+   "lid": "d03",
+   "who": "hero"
+  },
+  {
+   "word": "pehla",
+   "dev": "पहला",
+   "start": 10.48,
+   "end": 10.781,
+   "lid": "d03",
+   "who": "hero"
+  },
+  {
+   "word": "din!",
+   "dev": "दिन!",
+   "start": 10.801,
+   "end": 11.035,
+   "lid": "d03",
+   "who": "hero"
+  },
+  {
+   "word": "Bahar",
+   "dev": "बाहर",
+   "start": 14.15,
+   "end": 14.871,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "baarish",
+   "dev": "बारिश",
+   "start": 14.917,
+   "end": 15.638,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "hai",
+   "dev": "है",
+   "start": 15.684,
+   "end": 16.084,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "aaj",
+   "dev": "आज",
+   "start": 16.61,
+   "end": 17.161,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "rehne",
+   "dev": "रहने",
+   "start": 17.197,
+   "end": 17.906,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "do.",
+   "dev": "दो।",
+   "start": 17.951,
+   "end": 18.345,
+   "lid": "d04",
+   "who": "doubt"
+  },
+  {
+   "word": "Kal",
+   "dev": "कल",
+   "start": 19.29,
+   "end": 19.898,
+   "lid": "d06",
+   "who": "doubt"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 19.937,
+   "end": 20.371,
+   "lid": "d06",
+   "who": "doubt"
+  },
+  {
+   "word": "pakka.",
+   "dev": "पक्का।",
+   "start": 20.399,
+   "end": 21.18,
+   "lid": "d06",
+   "who": "doubt"
+  },
+  {
+   "word": "Shayad",
+   "dev": "शायद",
+   "start": 22.4,
+   "end": 22.879,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "main",
+   "dev": "मैं",
+   "start": 23.41,
+   "end": 23.576,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "bana",
+   "dev": "बना",
+   "start": 23.586,
+   "end": 23.818,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "hi",
+   "dev": "ही",
+   "start": 23.833,
+   "end": 23.999,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 24.009,
+   "end": 24.241,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "iske",
+   "dev": "इसके",
+   "start": 24.256,
+   "end": 24.554,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "liye.",
+   "dev": "लिए।",
+   "start": 24.573,
+   "end": 24.805,
+   "lid": "d09",
+   "who": "hero"
+  },
+  {
+   "word": "Motivation",
+   "dev": "मोटिवेशन",
+   "start": 26.4,
+   "end": 26.79,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 26.815,
+   "end": 26.965,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "wait",
+   "dev": "वेट",
+   "start": 26.974,
+   "end": 27.184,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "mat",
+   "dev": "मत",
+   "start": 27.198,
+   "end": 27.408,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "kar.",
+   "dev": "कर।",
+   "start": 27.421,
+   "end": 27.631,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 27.644,
+   "end": 27.854,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "aa",
+   "dev": "आ",
+   "start": 27.868,
+   "end": 28.018,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "ja.",
+   "dev": "जा।",
+   "start": 28.027,
+   "end": 28.177,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "Roz.",
+   "dev": "रोज़।",
+   "start": 28.187,
+   "end": 28.397,
+   "lid": "d12",
+   "who": "friend"
+  },
+  {
+   "word": "Das",
+   "dev": "दस",
+   "start": 30.6,
+   "end": 30.902,
+   "lid": "d13",
+   "who": "friend"
+  },
+  {
+   "word": "minute.",
+   "dev": "मिनट।",
+   "start": 30.921,
+   "end": 31.31,
+   "lid": "d13",
+   "who": "friend"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 31.334,
+   "end": 31.636,
+   "lid": "d13",
+   "who": "friend"
+  },
+  {
+   "word": "das",
+   "dev": "दस",
+   "start": 31.656,
+   "end": 31.958,
+   "lid": "d13",
+   "who": "friend"
+  },
+  {
+   "word": "minute.",
+   "dev": "मिनट।",
+   "start": 31.977,
+   "end": 32.365,
+   "lid": "d13",
+   "who": "friend"
+  },
+  {
+   "word": "Tumse",
+   "dev": "तुमसे",
+   "start": 33.9,
+   "end": 34.65,
+   "lid": "d15",
+   "who": "doubt"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 34.698,
+   "end": 35.282,
+   "lid": "d15",
+   "who": "doubt"
+  },
+  {
+   "word": "hoga.",
+   "dev": "होगा।",
+   "start": 35.319,
+   "end": 35.903,
+   "lid": "d15",
+   "who": "doubt"
+  },
+  {
+   "word": "Das",
+   "dev": "दस",
+   "start": 36.81,
+   "end": 37.077,
+   "lid": "d16",
+   "who": "hero"
+  },
+  {
+   "word": "minute",
+   "dev": "मिनट",
+   "start": 37.094,
+   "end": 37.438,
+   "lid": "d16",
+   "who": "hero"
+  },
+  {
+   "word": "ho",
+   "dev": "हो",
+   "start": 37.96,
+   "end": 38.165,
+   "lid": "d16",
+   "who": "hero"
+  },
+  {
+   "word": "jayega.",
+   "dev": "जाएगा।",
+   "start": 38.178,
+   "end": 38.546,
+   "lid": "d16",
+   "who": "hero"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 42.01,
+   "end": 42.297,
+   "lid": "d18",
+   "who": "hero"
+  },
+  {
+   "word": "aaya",
+   "dev": "आया",
+   "start": 42.315,
+   "end": 42.601,
+   "lid": "d18",
+   "who": "hero"
+  },
+  {
+   "word": "hoon.",
+   "dev": "हूँ।",
+   "start": 42.62,
+   "end": 42.824,
+   "lid": "d18",
+   "who": "hero"
+  },
+  {
+   "word": "Kaafi",
+   "dev": "काफ़ी",
+   "start": 42.837,
+   "end": 43.124,
+   "lid": "d18",
+   "who": "hero"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 43.142,
+   "end": 43.347,
+   "lid": "d18",
+   "who": "hero"
+  },
+  {
+   "word": "Ho",
+   "dev": "हो",
+   "start": 49.41,
+   "end": 49.616,
+   "lid": "d21",
+   "who": "hero"
+  },
+  {
+   "word": "raha",
+   "dev": "रहा",
+   "start": 49.629,
+   "end": 49.917,
+   "lid": "d21",
+   "who": "hero"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 49.935,
+   "end": 50.141,
+   "lid": "d21",
+   "who": "hero"
+  },
+  {
+   "word": "Roz.",
+   "dev": "रोज़।",
+   "start": 50.154,
+   "end": 50.442,
+   "lid": "d21",
+   "who": "hero"
+  }
+ ]
+}

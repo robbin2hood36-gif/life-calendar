@@ -72,14 +72,21 @@ function drawShot(buf, shot, lt) {
   g.fillStyle = '#000'; g.fillRect(0, 0, buf.width, buf.height); g.setTransform(E.PX, 0, 0, E.PX, 0, 0);
   const def = getShot(shot.id); const dur = shot.end - shot.start;
   const info = { ...(shot.params || {}), shot, dur, globalT: shot.start + lt, p: clamp(lt / dur), line: shot.line };
+  // stage mode (cfg.stage = {w, h}): shots drawn on a wide stage, framed by a per-shot virtual camera shot.stage = {cx | [cx0, cx1], cy, z}
+  const ST = E.cfg.stage; let unstage = () => {};
+  if (ST) { const sg = shot.stage || {}, kk = (E.H / ST.h) * (sg.z || 1), pp = ease.inOut(clamp(lt / dur));
+    const cx = Array.isArray(sg.cx) ? sg.cx[0] + (sg.cx[1] - sg.cx[0]) * pp : (sg.cx ?? ST.w / 2), cy = sg.cy ?? ST.h / 2;
+    g.setTransform(E.PX * kk, 0, 0, E.PX * kk, E.PX * (E.W / 2 - cx * kk), E.PX * (E.H / 2 - cy * kk));
+    const saved = [E.W, E.H, E.PX]; E.W = ST.w; E.H = ST.h; E.PX = saved[2] * kk; unstage = () => { [E.W, E.H, E.PX] = saved; }; }
+  E.BASE = g.getTransform();
   if (!def) { g.fillStyle = '#20141c'; g.fillRect(0, 0, E.W, E.H); text(g, `MISSING SHOT ${shot.id}`, E.W / 2, E.H / 2 - 30, { size: 60, color: '#ff6f61' }); text(g, (shot.line || '').slice(0, 80), E.W / 2, E.H / 2 + 50, { size: 30, color: '#fff', font: FONTS.ui, weight: 800 }); return; }
   try {
     if (def.kind === '3d') {
       const st = state3D(shot, def, info); def.draw(st, lt, info, three); (st.stage || st).render();
       g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(glCanvas, 0, 0, buf.width, buf.height); g.restore();
       if (def.overlay) { g.save(); def.overlay(g, lt, info, st); g.restore(); }
-    } else { g.save(); def.draw(g, lt, info); g.restore(); }
-  } catch (e) { const msg = `${shot.id}@${lt.toFixed(2)}: ${e.message}`; if (!errors.includes(msg) && errors.length < 200) errors.push(msg); console.log('SHOT ERROR', msg, e.stack?.split('\n')[1]);
+    } else { g.save(); try { def.draw(g, lt, info); } finally { unstage(); } g.restore(); }
+  } catch (e) { unstage(); const msg = `${shot.id}@${lt.toFixed(2)}: ${e.message}`; if (!errors.includes(msg) && errors.length < 200) errors.push(msg); console.log('SHOT ERROR', msg, e.stack?.split('\n')[1]);
     g.setTransform(E.PX, 0, 0, E.PX, 0, 0); text(g, 'ERROR ' + msg.slice(0, 90), E.W / 2, E.H / 2, { size: 34, color: '#ff4040', font: FONTS.ui, weight: 900 }); }
 }
 const BARS = () => ({ none: 0, wide: V(60, 0), scope: V(138, 170), thin: V(30, 60) });

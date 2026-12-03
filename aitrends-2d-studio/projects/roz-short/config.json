@@ -1,0 +1,32 @@
+{
+ "title": "Roz Show Up Karo Short",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": null,
+ "duration": 57.66,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0.0,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "mode": "line",
+  "size": 60,
+  "y": 1530
+ },
+ "stage": {
+  "w": 1920,
+  "h": 1080
+ }
+}
