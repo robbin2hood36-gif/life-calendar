@@ -1,0 +1,362 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.65,
+  "speechEnd": 5.373,
+  "text": "Subah ke paanch baje. Alarm baja. Aur aaj...",
+  "end": 6.316
+ },
+ {
+  "i": 1,
+  "start": 6.316,
+  "speechStart": 6.466,
+  "speechEnd": 11.684,
+  "text": "tumne thaan liya hai. Aaj se gym. Aaj se padhai.",
+  "end": 12.571
+ },
+ {
+  "i": 2,
+  "start": 12.571,
+  "speechStart": 12.721,
+  "speechEnd": 17.836,
+  "text": "Aaj se sab badlega. Pehla din... shaandaar gaya.",
+  "end": 18.306
+ },
+ {
+  "i": 3,
+  "start": 18.306,
+  "speechStart": 18.456,
+  "speechEnd": 21.143,
+  "text": "Paseena, josh, aur ek nayi diary.",
+  "end": 24.263
+ },
+ {
+  "i": 4,
+  "start": 24.263,
+  "speechStart": 24.413,
+  "speechEnd": 25.889,
+  "text": "Phir aaya doosra din.",
+  "end": 26.509
+ },
+ {
+  "i": 5,
+  "start": 26.509,
+  "speechStart": 26.659,
+  "speechEnd": 30.186,
+  "text": "Bahar baarish thi... bistar garam tha...",
+  "end": 30.756
+ },
+ {
+  "i": 6,
+  "start": 30.756,
+  "speechStart": 30.906,
+  "speechEnd": 36.633,
+  "text": "Aur kone mein koi baitha tha. Ek awaaz. Dheemi si.",
+  "end": 37.353
+ },
+ {
+  "i": 7,
+  "start": 37.353,
+  "speechStart": 37.503,
+  "speechEnd": 38.881,
+  "text": "Tumse nahi hoga.",
+  "end": 39.851
+ },
+ {
+  "i": 8,
+  "start": 39.851,
+  "speechStart": 40.001,
+  "speechEnd": 43.541,
+  "text": "Aaj rehne do... kal se pakka.",
+  "end": 44.511
+ },
+ {
+  "i": 9,
+  "start": 44.511,
+  "speechStart": 44.661,
+  "speechEnd": 51.219,
+  "text": "Aur tumne uski baat maan li. Kal... parson... agle hafte...",
+  "end": 51.839
+ },
+ {
+  "i": 10,
+  "start": 51.839,
+  "speechStart": 51.989,
+  "speechEnd": 55.726,
+  "text": "Har din jab tum nahi gaye, woh thoda aur bada ho gaya.",
+  "end": 56.546
+ },
+ {
+  "i": 11,
+  "start": 56.546,
+  "speechStart": 56.696,
+  "speechEnd": 58.903,
+  "text": "Phone par sab aage dikh rahe the.",
+  "end": 59.373
+ },
+ {
+  "i": 12,
+  "start": 59.373,
+  "speechStart": 59.523,
+  "speechEnd": 63.02,
+  "text": "Kisi ke abs, kisi ki rank, kisi ka sapna poora.",
+  "end": 63.64
+ },
+ {
+  "i": 13,
+  "start": 63.64,
+  "speechStart": 63.79,
+  "speechEnd": 65.333,
+  "text": "Aur tum sochte rahe...",
+  "end": 66.223
+ },
+ {
+  "i": 14,
+  "start": 66.223,
+  "speechStart": 66.373,
+  "speechEnd": 68.727,
+  "text": "shayad main bana hi nahi iske liye.",
+  "end": 70.047
+ },
+ {
+  "i": 15,
+  "start": 70.047,
+  "speechStart": 70.197,
+  "speechEnd": 72.83,
+  "text": "Lekin ek baat kisi ne nahi batayi.",
+  "end": 73.55
+ },
+ {
+  "i": 16,
+  "start": 73.55,
+  "speechStart": 73.7,
+  "speechEnd": 75.774,
+  "text": "Motivation ek mehmaan hai.",
+  "end": 77.051
+ },
+ {
+  "i": 17,
+  "start": 77.051,
+  "speechStart": 77.201,
+  "speechEnd": 80.524,
+  "text": "Aata hai, chala jaata hai. Par aadat...",
+  "end": 81.281
+ },
+ {
+  "i": 18,
+  "start": 81.281,
+  "speechStart": 81.431,
+  "speechEnd": 82.694,
+  "text": "ghar ki hoti hai.",
+  "end": 83.514
+ },
+ {
+  "i": 19,
+  "start": 83.514,
+  "speechStart": 83.664,
+  "speechEnd": 85.633,
+  "text": "Tumhe best nahi banna hai.",
+  "end": 86.975
+ },
+ {
+  "i": 20,
+  "start": 86.975,
+  "speechStart": 87.125,
+  "speechEnd": 89.667,
+  "text": "Tumhe bas aana hai. Roz.",
+  "end": 90.687
+ },
+ {
+  "i": 21,
+  "start": 90.687,
+  "speechStart": 90.837,
+  "speechEnd": 93.978,
+  "text": "Bas joote pehno. Sirf joote.",
+  "end": 94.498
+ },
+ {
+  "i": 22,
+  "start": 94.498,
+  "speechStart": 94.648,
+  "speechEnd": 95.978,
+  "text": "Bas kitaab kholo.",
+  "end": 96.829
+ },
+ {
+  "i": 23,
+  "start": 96.829,
+  "speechStart": 96.979,
+  "speechEnd": 103.882,
+  "text": "Sirf ek page. Das minute. Bas das minute. Pehla hafta...",
+  "end": 104.812
+ },
+ {
+  "i": 24,
+  "start": 104.812,
+  "speechStart": 104.962,
+  "speechEnd": 105.747,
+  "text": "mushkil tha.",
+  "end": 106.267
+ },
+ {
+  "i": 25,
+  "start": 106.267,
+  "speechStart": 106.417,
+  "speechEnd": 108.438,
+  "text": "Woh awaaz roz aati thi.",
+  "end": 108.908
+ },
+ {
+  "i": 26,
+  "start": 108.908,
+  "speechStart": 109.058,
+  "speechEnd": 114.825,
+  "text": "Par ab tum bhi roz aa rahe the. Din saat. Din ikkees.",
+  "end": 115.672
+ },
+ {
+  "i": 27,
+  "start": 115.672,
+  "speechStart": 115.822,
+  "speechEnd": 116.687,
+  "text": "Din pachaas.",
+  "end": 117.307
+ },
+ {
+  "i": 28,
+  "start": 117.307,
+  "speechStart": 117.457,
+  "speechEnd": 119.159,
+  "text": "Ek push-up se bees hue.",
+  "end": 120.089
+ },
+ {
+  "i": 29,
+  "start": 120.089,
+  "speechStart": 120.239,
+  "speechEnd": 122.154,
+  "text": "Ek page se poore chapter.",
+  "end": 122.774
+ },
+ {
+  "i": 30,
+  "start": 122.774,
+  "speechStart": 122.924,
+  "speechEnd": 126.355,
+  "text": "Aur har baar jab tum aaye, woh thoda chhota ho gaya.",
+  "end": 127.275
+ },
+ {
+  "i": 31,
+  "start": 127.275,
+  "speechStart": 127.425,
+  "speechEnd": 128.874,
+  "text": "Kuch din bure bhi the.",
+  "end": 129.818
+ },
+ {
+  "i": 32,
+  "start": 129.818,
+  "speechStart": 129.968,
+  "speechEnd": 131.457,
+  "text": "Thake hue, toote hue.",
+  "end": 132.027
+ },
+ {
+  "i": 33,
+  "start": 132.027,
+  "speechStart": 132.177,
+  "speechEnd": 134.677,
+  "text": "Un dinon tumne bas paanch minute diye.",
+  "end": 135.247
+ },
+ {
+  "i": 34,
+  "start": 135.247,
+  "speechStart": 135.397,
+  "speechEnd": 137.059,
+  "text": "Kyunki niyam ek hi tha.",
+  "end": 138.03
+ },
+ {
+  "i": 35,
+  "start": 138.03,
+  "speechStart": 138.18,
+  "speechEnd": 143.323,
+  "text": "Zero mat hone do. Aur phir... din sau.",
+  "end": 144.243
+ },
+ {
+  "i": 36,
+  "start": 144.243,
+  "speechStart": 144.393,
+  "speechEnd": 145.829,
+  "text": "Aaine mein wahi ladka.",
+  "end": 146.773
+ },
+ {
+  "i": 37,
+  "start": 146.773,
+  "speechStart": 146.923,
+  "speechEnd": 148.944,
+  "text": "Par ab woh pehle jaisa nahi.",
+  "end": 149.664
+ },
+ {
+  "i": 38,
+  "start": 149.664,
+  "speechStart": 149.814,
+  "speechEnd": 152.022,
+  "text": "Kone se phir wahi awaaz aayi...",
+  "end": 152.742
+ },
+ {
+  "i": 39,
+  "start": 152.742,
+  "speechStart": 152.892,
+  "speechEnd": 154.27,
+  "text": "Tumse nahi hoga.",
+  "end": 155.54
+ },
+ {
+  "i": 40,
+  "start": 155.54,
+  "speechStart": 155.69,
+  "speechEnd": 160.973,
+  "text": "Aur is baar tum muskuraaye. Ho raha hai. Roz.",
+  "end": 162.293
+ },
+ {
+  "i": 41,
+  "start": 162.293,
+  "speechStart": 162.443,
+  "speechEnd": 165.853,
+  "text": "Jeetne waale alag nahi hote. Woh bas...",
+  "end": 166.703
+ },
+ {
+  "i": 42,
+  "start": 166.703,
+  "speechStart": 166.853,
+  "speechEnd": 173.877,
+  "text": "roz aate hain. Toh kal nahi. Aaj. Comment mein likho...",
+  "end": 174.807
+ },
+ {
+  "i": 43,
+  "start": 174.807,
+  "speechStart": 174.957,
+  "speechEnd": 175.582,
+  "text": "Din ek.",
+  "end": 176.456
+ },
+ {
+  "i": 44,
+  "start": 176.456,
+  "speechStart": 176.606,
+  "speechEnd": 177.883,
+  "text": "Aur kal phir aana.",
+  "end": 179.383
+ }
+]

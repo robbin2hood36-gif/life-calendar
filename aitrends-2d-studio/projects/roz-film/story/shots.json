@@ -1,0 +1,1090 @@
+{
+ "title": "Roz Show Up Karo",
+ "duration": 145.92,
+ "shots": [
+  {
+   "id": "a01",
+   "set": "room",
+   "scene": "Night bedroom wide (purple, fairy lights): HERO at the desk under the lamp, writing; label 'RAAT 11:48'",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "start": 0.0,
+   "end": 4.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "a02",
+   "set": "room",
+   "scene": "Insert: hand sticks notes on the wall: '5 AM GYM', 'PADHAI'",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 4.2,
+   "end": 6.8,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "a03",
+   "set": "room",
+   "scene": "Medium: HERO leans back, determined little smile",
+   "say": "d01",
+   "start": 6.8,
+   "end": 10.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Kal se... sab badlega."
+  },
+  {
+   "id": "a04",
+   "set": "room",
+   "scene": "Insert: phone alarm set to 5:00 AM, the lamp clicks off",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "start": 10.2,
+   "end": 12.4,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "b01",
+   "set": "room",
+   "scene": "Pre-dawn: phone on the nightstand ringing '5:00'; label 'DAY 1'",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "phonering",
+     "gain": -12
+    }
+   ],
+   "start": 12.4,
+   "end": 14.8,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "b02",
+   "set": "room",
+   "scene": "HERO jumps out of bed, fists up",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "say": "d02",
+   "start": 14.8,
+   "end": 17.6,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Chalo! Day one!"
+  },
+  {
+   "id": "b03",
+   "set": "terrace",
+   "scene": "Rooftop at sunrise: HERO doing push-ups",
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "start": 17.6,
+   "end": 21.6,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "b04",
+   "set": "terrace",
+   "scene": "Medium: sweaty, huge grin, thumbs up",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "say": "d03",
+   "start": 21.6,
+   "end": 24.6,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Ho gaya... pehla din!"
+  },
+  {
+   "id": "b05",
+   "set": "room",
+   "scene": "Insert: diary 'DAY 1' + big red tick",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "start": 24.6,
+   "end": 27.0,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "c01",
+   "set": "room",
+   "scene": "Window: rain on the glass, grey; label 'DAY 2'",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "rain",
+    "gain": -18
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "thunder",
+     "gain": -18
+    }
+   ],
+   "start": 27.0,
+   "end": 29.8,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "c02",
+   "set": "room",
+   "scene": "Phone ringing 5:00, a hand from the blanket hits snooze",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "phonering",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "start": 29.8,
+   "end": 32.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "c03",
+   "set": "room",
+   "scene": "HERO a blanket burrito, cosy, eyes closed",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "start": 32.2,
+   "end": 34.8,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "c04",
+   "set": "room",
+   "scene": "Dark corner: scribble shadow, two yellow eyes open",
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16
+    }
+   ],
+   "start": 34.8,
+   "end": 37.8,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "c05",
+   "set": "room",
+   "scene": "The Doubt leans over the bed, whispering",
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   },
+   "say": "d04",
+   "start": 37.8,
+   "end": 42.89,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Bahar baarish hai... aaj rehne do."
+  },
+  {
+   "id": "c06",
+   "set": "room",
+   "scene": "Close-up: HERO sleepy, mumbles",
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   },
+   "say": "d05",
+   "start": 42.89,
+   "end": 45.49,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Bas paanch minute aur..."
+  },
+  {
+   "id": "c07",
+   "set": "room",
+   "scene": "Insert: a scribble hand crosses out '5 AM GYM' and writes 'KAL SE PAKKA'",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "say": "d06",
+   "start": 45.49,
+   "end": 48.35,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Kal se pakka."
+  },
+  {
+   "id": "d01",
+   "set": "room",
+   "scene": "Calendar: empty boxes; label 'DAY 3… 5… 9'",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "start": 48.35,
+   "end": 50.95,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "d02",
+   "set": "room",
+   "scene": "Sneakers by the door gather dust and a cobweb",
+   "start": 50.95,
+   "end": 53.15,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "d03",
+   "set": "room",
+   "scene": "Night: HERO on the bed scrolling his phone; the Doubt on the wall, bigger",
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   },
+   "start": 53.15,
+   "end": 56.15,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "d04",
+   "set": "phone",
+   "scene": "Feed card: abs guy, likes ticking up",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 56.15,
+   "end": 57.75,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "d05",
+   "set": "phone",
+   "scene": "Feed card: 'AIR 47' rank card with confetti",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 57.75,
+   "end": 59.35,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "d06",
+   "set": "room",
+   "scene": "OTS: the Doubt whispers by his ear",
+   "say": "d07",
+   "start": 59.35,
+   "end": 62.47,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Dekha? Sab aage nikal gaye."
+  },
+  {
+   "id": "d07",
+   "set": "room",
+   "scene": "The Doubt fills the wall; jittery text 'TUMSE NAHI HOGA'",
+   "captions": false,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "say": "d08",
+   "start": 62.47,
+   "end": 65.47,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": "Tumse nahi hoga."
+  },
+  {
+   "id": "d08",
+   "set": "room",
+   "scene": "Low point: HERO hugging his knees on the floor, the giant Doubt around him",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "say": "d09",
+   "start": 65.47,
+   "end": 69.87,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Shayad... main bana hi nahi iske liye."
+  },
+  {
+   "id": "e01",
+   "set": "phone",
+   "scene": "Phone: video call 'ROHAN'",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "phonering",
+     "gain": -12
+    }
+   ],
+   "start": 69.87,
+   "end": 72.07,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "e02",
+   "set": "call",
+   "scene": "Split screen: Rohan left, HERO right",
+   "say": "d10",
+   "start": 72.07,
+   "end": 74.67,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": "Bhai, kitna hua?"
+  },
+  {
+   "id": "e03",
+   "set": "call",
+   "scene": "HERO (right panel) sad",
+   "say": "d11",
+   "start": 74.67,
+   "end": 78.07,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "e04",
+   "set": "call",
+   "scene": "Rohan (left panel) leaning in, serious",
+   "say": "d12",
+   "start": 78.07,
+   "end": 82.27,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "e05",
+   "set": "call",
+   "scene": "Rohan holds up ten fingers",
+   "say": "d13",
+   "start": 82.27,
+   "end": 85.07,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "e06",
+   "set": "room",
+   "scene": "Close-up: HERO, a tiny spark",
+   "say": "d14",
+   "start": 85.07,
+   "end": 87.52,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "f01",
+   "set": "room",
+   "scene": "Night: HERO looks at the dusty sneakers by the door; the Doubt behind",
+   "say": "d15",
+   "start": 87.52,
+   "end": 90.52,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "f02",
+   "set": "room",
+   "scene": "HERO picks up the sneakers, dust puff",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "say": "d16",
+   "start": 90.52,
+   "end": 93.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "f03",
+   "set": "room",
+   "scene": "Close-up: tying the laces",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "start": 93.72,
+   "end": 95.92,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "f04",
+   "set": "phone",
+   "scene": "Timer 10:00 starts",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "start": 95.92,
+   "end": 97.92,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g01",
+   "set": "terrace",
+   "scene": "Foggy cold dawn: HERO struggles through ONE push-up; the Doubt on the water tank; label 'DAY 10'",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "say": "d17",
+   "start": 97.92,
+   "end": 101.52,
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g02",
+   "set": "terrace",
+   "scene": "HERO panting but smiling",
+   "say": "d18",
+   "start": 101.52,
+   "end": 104.32,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g03",
+   "set": "room",
+   "scene": "Calendar: red ticks filling; label 'DAY 21'",
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 104.32,
+   "end": 106.52,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g04",
+   "set": "terrace",
+   "scene": "Golden morning: push-ups, counter 1 → 20; the Doubt smaller",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "start": 106.52,
+   "end": 109.32,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g05",
+   "set": "room",
+   "scene": "Desk: a stack of finished chapters grows; label 'DAY 50'",
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "start": 109.32,
+   "end": 111.52,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g06",
+   "set": "room",
+   "scene": "The Doubt shrinks to cat-size, confused '?'",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "start": 111.52,
+   "end": 113.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g07",
+   "set": "room",
+   "scene": "Rainy night: HERO exhausted at the desk, still starts a 5:00 timer",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "say": "d19",
+   "start": 113.72,
+   "end": 117.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g08",
+   "set": "room",
+   "scene": "Calendar: no empty box; handwritten 'ZERO MAT HONE DO'",
+   "captions": false,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "start": 117.72,
+   "end": 120.32,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h01",
+   "set": "room",
+   "scene": "Gold sticker 'DAY 100' slaps onto the calendar",
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.25,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 120.32,
+   "end": 122.72,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h02",
+   "set": "mirror",
+   "scene": "Mirror: HERO's reflection, calm and confident",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "start": 122.72,
+   "end": 125.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h03",
+   "set": "room",
+   "scene": "The corner: a TINY Doubt squeaks",
+   "say": "d20",
+   "start": 125.72,
+   "end": 128.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h04",
+   "set": "room",
+   "scene": "Close-up: HERO slowly smiles",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 128.72,
+   "end": 130.92,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h05",
+   "set": "room",
+   "scene": "HERO crouches and answers the tiny Doubt",
+   "say": "d21",
+   "start": 130.92,
+   "end": 133.72,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h06",
+   "set": "room",
+   "scene": "The Doubt unravels into pencil dust and sparkles",
+   "captions": false,
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "freeze",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "start": 133.72,
+   "end": 135.92,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "h07",
+   "set": "door",
+   "scene": "Sunrise through the open door: HERO walks out, sneakers on",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "start": 135.92,
+   "end": 139.12,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "z01",
+   "set": "end",
+   "scene": "Black card: 'ROZ SHOW UP KARO.'",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "captions": false,
+   "start": 139.12,
+   "end": 142.72,
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "z02",
+   "set": "end",
+   "scene": "Small: 'Comment mein likho: DAY 1'",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "captions": false,
+   "start": 142.72,
+   "end": 145.92,
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 12.4
+  },
+  {
+   "start": 12.4,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 27.0
+  },
+  {
+   "start": 27.0,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 53.15
+  },
+  {
+   "start": 53.15,
+   "mood": "dark",
+   "intensity": 0.45,
+   "end": 69.87
+  },
+  {
+   "start": 69.87,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 90.52
+  },
+  {
+   "start": 90.52,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 104.32
+  },
+  {
+   "start": 104.32,
+   "mood": "triumph",
+   "intensity": 0.6,
+   "end": 113.72
+  },
+  {
+   "start": 113.72,
+   "mood": "sad",
+   "intensity": 0.3,
+   "end": 120.32
+  },
+  {
+   "start": 120.32,
+   "mood": "triumph",
+   "intensity": 0.75,
+   "end": 139.12
+  },
+  {
+   "start": 139.12,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 145.92
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,1525 @@
+{
+ "title": "Roz Show Up Karo",
+ "duration": 179.383,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.95,
+   "line": "Subah ke paanch baje.",
+   "scene": "Insert pre-dawn: phone on nightstand, screen '5:00 AM' glowing in the blue dark room, slow push-in",
+   "set": "room",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.95,
+   "end": 4.558,
+   "line": "Alarm baja.",
+   "scene": "Phone buzzes and hops; HERO's hand slaps out from under the blanket to stop it",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.558,
+   "end": 6.316,
+   "line": "Aur aaj...",
+   "scene": "Medium: HERO sits up in bed, hair messy, blinks, lamp clicks on (warm pool), slow push",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 6.316,
+   "end": 8.472,
+   "line": "tumne thaan liya hai.",
+   "scene": "Big face close-up: HERO determined, brows down, a tiny spark in the eyes, rim from the lamp",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 8.472,
+   "end": 10.404,
+   "line": "Aaj se gym.",
+   "scene": "HERO slaps a sticky note on the wall: 'AAJ SE GYM' (pops in, wobbles)",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 10.404,
+   "end": 12.571,
+   "line": "Aaj se padhai.",
+   "scene": "Second sticky slapped beside it: 'AAJ SE PADHAI'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 12.571,
+   "end": 14.984,
+   "line": "Aaj se sab badlega.",
+   "scene": "Wide: the sticky-note wall fills, HERO hands on hips, proud; text 'AAJ SE SAB BADLEGA' handwritten",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 14.984,
+   "end": 16.702,
+   "line": "Pehla din...",
+   "scene": "Establishing wide: Indian rooftop at sunrise, water tank, clothesline; HERO doing push-ups; badge 'DAY 1'",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 16.702,
+   "end": 18.306,
+   "line": "shaandaar gaya.",
+   "scene": "Medium: HERO sweaty, big grin, thumbs-up to camera, sun glow behind",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 18.306,
+   "end": 19.543,
+   "line": "Paseena, josh,",
+   "scene": "Close: sweat drops fly as he shakes his head, panting (josh)",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 19.543,
+   "end": 21.443,
+   "line": "aur ek nayi diary.",
+   "scene": "Insert top-down: new diary opens on the desk, pen writes 'DAY 1' and a big red tick",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 21.443,
+   "end": 24.263,
+   "line": "",
+   "scene": "TITLE CARD: handwritten 'ROZ SHOW UP KARO' draws on paper grain, warm glow, tiny sneakers doodle",
+   "set": "notebook",
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 24.263,
+   "end": 26.509,
+   "line": "Phir aaya doosra din.",
+   "scene": "Wall calendar insert, grey morning light: '2' circled; badge 'DAY 2'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 26.509,
+   "end": 28.866,
+   "line": "Bahar baarish thi...",
+   "scene": "Window close: rain streaks, grey-blue city roofs, drops sliding",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "thunder",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -18
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 28.866,
+   "end": 30.756,
+   "line": "bistar garam tha...",
+   "scene": "Medium: HERO a blanket burrito, only the face out, sleepy cosy smile",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 30.756,
+   "end": 33.714,
+   "line": "Aur kone mein koi baitha tha.",
+   "scene": "Slow pan to the dark corner: scribble shadow, two yellow eyes open and blink",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 33.714,
+   "end": 35.659,
+   "line": "Ek awaaz.",
+   "scene": "Big face: HERO's eyes open, worried, listening",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 35.659,
+   "end": 37.353,
+   "line": "Dheemi si.",
+   "scene": "DOUBT close: the scribble mass leans in, eyes glowing, wisps curling toward him",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 37.353,
+   "end": 39.851,
+   "line": "Tumse nahi hoga.",
+   "scene": "DOUBT whispers at his ear; jittery scribble text 'TUMSE NAHI HOGA' writes itself, room darkens",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 39.851,
+   "end": 42.237,
+   "line": "Aaj rehne do...",
+   "scene": "DOUBT gently pulls the blanket over HERO's head, almost caring",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 42.237,
+   "end": 44.511,
+   "line": "kal se pakka.",
+   "scene": "Insert: a scribble hand crosses out 'AAJ SE GYM' and writes 'KAL SE PAKKA'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 44.511,
+   "end": 47.435,
+   "line": "Aur tumne uski baat maan li.",
+   "scene": "Wide: HERO rolls over and sleeps; DOUBT pats him, a little bigger now",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 47.435,
+   "end": 48.728,
+   "line": "Kal...",
+   "scene": "Calendar insert: an empty box labelled 'KAL'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 48.728,
+   "end": 50.204,
+   "line": "parson...",
+   "scene": "Calendar pages flip, empty boxes ('PARSON')",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 50.204,
+   "end": 51.839,
+   "line": "agle hafte...",
+   "scene": "Sneakers by the door gather dust and a cobweb ('AGLE HAFTE')",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 51.839,
+   "end": 53.74,
+   "line": "Har din jab tum nahi gaye,",
+   "scene": "Night wide (purple, fairy lights): HERO on bed with phone glow, DOUBT behind him on the wall",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 53.74,
+   "end": 56.546,
+   "line": "woh thoda aur bada ho gaya.",
+   "scene": "DOUBT swells to fill the whole wall, eyes huge; camera pulls back, slight shake",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 56.546,
+   "end": 59.373,
+   "line": "Phone par sab aage dikh rahe the.",
+   "scene": "OTS: phone screen, a generic feed scrolling under HERO's thumb, blue glow on his face",
+   "set": "phone",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 59.373,
+   "end": 60.477,
+   "line": "Kisi ke abs,",
+   "scene": "Feed card: abs guy flexing, like counter ticking up",
+   "set": "phone",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 60.477,
+   "end": 61.461,
+   "line": "kisi ki rank,",
+   "scene": "Feed card: rank card 'AIR 47' with confetti",
+   "set": "phone",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 61.461,
+   "end": 63.64,
+   "line": "kisi ka sapna poora.",
+   "scene": "Feed card: graduate in a cap holding a 'DREAM ✓' card",
+   "set": "phone",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 63.64,
+   "end": 66.223,
+   "line": "Aur tum sochte rahe...",
+   "scene": "Big face: HERO sad in the phone glow, the screen reflected in his eyes",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 66.223,
+   "end": 70.047,
+   "line": "shayad main bana hi nahi iske liye.",
+   "scene": "Low point wide: tiny HERO hugs his knees on the floor, giant DOUBT curled around the room, rain",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 70.047,
+   "end": 73.55,
+   "line": "Lekin ek baat kisi ne nahi batayi.",
+   "scene": "Dip to a notebook page; pencil writes 'EK BAAT...' ",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 73.55,
+   "end": 77.051,
+   "line": "Motivation ek mehmaan hai.",
+   "scene": "Doodle: a little house; a sparkly guest 'MOTIVATION' with a suitcase knocks",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 77.051,
+   "end": 79.656,
+   "line": "Aata hai, chala jaata hai.",
+   "scene": "The guest waves, walks in, walks straight out again; the door swings",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 79.656,
+   "end": 81.281,
+   "line": "Par aadat...",
+   "scene": "Inside the house: calm doodle guy 'AADAT' sits with chai",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 81.281,
+   "end": 83.514,
+   "line": "ghar ki hoti hai.",
+   "scene": "The house windows light up warm; text 'AADAT = GHAR'",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 83.514,
+   "end": 86.975,
+   "line": "Tumhe best nahi banna hai.",
+   "scene": "A trophy/podium doodle gets crossed out with red pen ('BEST' ✗)",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 86.975,
+   "end": 89.105,
+   "line": "Tumhe bas aana hai.",
+   "scene": "A doorway with a welcome mat; little footprints walk in",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 89.105,
+   "end": 90.687,
+   "line": "Roz.",
+   "scene": "Big red stamp 'ROZ.' slams onto the page",
+   "set": "notebook",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 90.687,
+   "end": 92.951,
+   "line": "Bas joote pehno.",
+   "scene": "Insert: dusty sneakers by the door; HERO's hands pick them up, a puff of dust",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 92.951,
+   "end": 94.498,
+   "line": "Sirf joote.",
+   "scene": "Close: tying the laces, double knot",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 94.498,
+   "end": 96.829,
+   "line": "Bas kitaab kholo.",
+   "scene": "Insert: the book opens on the desk under the lamp",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 96.829,
+   "end": 98.709,
+   "line": "Sirf ek page.",
+   "scene": "One page turns; sticky '1 PAGE' pops on the corner",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 98.709,
+   "end": 100.441,
+   "line": "Das minute.",
+   "scene": "Phone timer '10:00' starts, big digits",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 100.441,
+   "end": 102.841,
+   "line": "Bas das minute.",
+   "scene": "Medium: HERO reading under the timer; DOUBT peeks from the shelf, annoyed",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "clock",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 102.841,
+   "end": 106.267,
+   "line": "Pehla hafta... mushkil tha.",
+   "scene": "Cold foggy blue morning on the terrace: HERO shivers, struggles through ONE push-up; badge 'DAY 3'",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 106.267,
+   "end": 108.908,
+   "line": "Woh awaaz roz aati thi.",
+   "scene": "DOUBT sits on the water tank whispering; scribble letters drift toward HERO",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 108.908,
+   "end": 111.959,
+   "line": "Par ab tum bhi roz aa rahe the.",
+   "scene": "Split screen: DOUBT arrives on the left, HERO arrives on the right; both every morning",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 111.959,
+   "end": 113.664,
+   "line": "Din saat.",
+   "scene": "Calendar fills with red ticks; badge 'DAY 7'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 113.664,
+   "end": 115.672,
+   "line": "Din ikkees.",
+   "scene": "Ticks keep filling; 'DAY 21'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 115.672,
+   "end": 117.307,
+   "line": "Din pachaas.",
+   "scene": "Page full of ticks; 'DAY 50'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 117.307,
+   "end": 120.089,
+   "line": "Ek push-up se bees hue.",
+   "scene": "Golden terrace: HERO doing push-ups, counter 1 → 20",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 120.089,
+   "end": 122.774,
+   "line": "Ek page se poore chapter.",
+   "scene": "Desk: a stack of finished chapters grows with coloured tabs",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 122.774,
+   "end": 124.649,
+   "line": "Aur har baar jab tum aaye,",
+   "scene": "Montage: HERO walks in the door with shoes on, three quick mornings",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 124.649,
+   "end": 127.275,
+   "line": "woh thoda chhota ho gaya.",
+   "scene": "DOUBT shrinks to cat-size, eyes confused",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 127.275,
+   "end": 129.818,
+   "line": "Kuch din bure bhi the.",
+   "scene": "Night, rain: HERO slumped at the desk, big face tired and sad",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 129.818,
+   "end": 132.027,
+   "line": "Thake hue, toote hue.",
+   "scene": "Face down on the desk next to a broken pencil",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 132.027,
+   "end": 135.247,
+   "line": "Un dinon tumne bas paanch minute diye.",
+   "scene": "He still sets the timer '5:00' and reads, half asleep",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 135.247,
+   "end": 138.03,
+   "line": "Kyunki niyam ek hi tha.",
+   "scene": "Notebook: 'NIYAM #1' underlined",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 138.03,
+   "end": 140.883,
+   "line": "Zero mat hone do.",
+   "scene": "Big handwritten 'ZERO MAT HONE DO', the 0 struck out; calendar with no empty box",
+   "set": "notebook",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 140.883,
+   "end": 142.508,
+   "line": "Aur phir...",
+   "scene": "Calendar pages fly in slow motion",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 142.508,
+   "end": 144.243,
+   "line": "din sau.",
+   "scene": "Gold sticker 'DAY 100' slaps onto the calendar",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 144.243,
+   "end": 146.773,
+   "line": "Aaine mein wahi ladka.",
+   "scene": "Mirror: HERO's reflection, calmer, fitter, same mustard hoodie",
+   "set": "mirror",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 146.773,
+   "end": 149.664,
+   "line": "Par ab woh pehle jaisa nahi.",
+   "scene": "Split mirror: 'DAY 1' sleepy slouched vs 'DAY 100' standing tall",
+   "set": "mirror",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 149.664,
+   "end": 152.742,
+   "line": "Kone se phir wahi awaaz aayi...",
+   "scene": "The same corner: a TINY mouse-sized DOUBT, yellow eyes blink",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 152.742,
+   "end": 155.54,
+   "line": "Tumse nahi hoga.",
+   "scene": "Tiny DOUBT squeaks; tiny comic text 'tumse nahi hoga...'",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 155.54,
+   "end": 158.165,
+   "line": "Aur is baar tum muskuraaye.",
+   "scene": "Big face: HERO slowly smiles",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 158.165,
+   "end": 160.42,
+   "line": "Ho raha hai.",
+   "scene": "HERO crouches to the tiny DOUBT and talks to it ('Ho raha hai.')",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 160.42,
+   "end": 162.293,
+   "line": "Roz.",
+   "scene": "'Roz.' — DOUBT unravels into pencil dust and sparkles",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "freeze",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 162.293,
+   "end": 165.078,
+   "line": "Jeetne waale alag nahi hote.",
+   "scene": "Sunrise wide: neighbouring rooftops, other people also showing up (walking, studying, stretching)",
+   "set": "terrace",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 165.078,
+   "end": 169.396,
+   "line": "Woh bas... roz aate hain.",
+   "scene": "HERO ties his shoes at the open door, sunlight beam; text 'ROZ AATE HAIN'",
+   "set": "door",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 169.396,
+   "end": 171.34,
+   "line": "Toh kal nahi.",
+   "scene": "The 'KAL SE PAKKA' sticky is ripped off the wall",
+   "set": "room",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 171.34,
+   "end": 172.729,
+   "line": "Aaj.",
+   "scene": "Under it: a stamp 'AAJ.'",
+   "set": "room",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 172.729,
+   "end": 176.456,
+   "line": "Comment mein likho... Din ek.",
+   "scene": "End screen: notebook page 'Comment mein likho: DIN 1' bubble, subscribe pill, HERO waves",
+   "set": "notebook",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 176.456,
+   "end": 179.383,
+   "line": "Aur kal phir aana.",
+   "scene": "HERO walks out the door into the sunrise; 'KAL PHIR AANA' fades in",
+   "set": "door",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 21.443
+  },
+  {
+   "start": 21.443,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 30.756
+  },
+  {
+   "start": 30.756,
+   "mood": "dark",
+   "intensity": 0.45,
+   "end": 70.047
+  },
+  {
+   "start": 70.047,
+   "mood": "wonder",
+   "intensity": 0.45,
+   "end": 102.841
+  },
+  {
+   "start": 102.841,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 127.275
+  },
+  {
+   "start": 127.275,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 140.883
+  },
+  {
+   "start": 140.883,
+   "mood": "triumph",
+   "intensity": 0.75,
+   "end": 162.293
+  },
+  {
+   "start": 162.293,
+   "mood": "hopeful",
+   "intensity": 0.5,
+   "end": 179.383
+  }
+ ],
+ "sfx": []
+}

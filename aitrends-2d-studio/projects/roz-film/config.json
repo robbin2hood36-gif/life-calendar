@@ -1,0 +1,28 @@
+{
+ "title": "Roz Show Up Karo",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": null,
+ "duration": 145.92,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0.6,
+ "fadeOut": 1.0,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "mode": "line",
+  "size": 46,
+  "y": 1010
+ }
+}

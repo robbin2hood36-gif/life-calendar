@@ -1,0 +1,10 @@
+voice-samples/
+aitrends-2d-studio/node_modules/
+aitrends-2d-studio/build_vo/
+aitrends-2d-studio/projects/*/build/
+aitrends-2d-studio/projects/*/input/voiceover.wav
+aitrends-2d-studio/examples/*/build/
+__pycache__/
+aitrends-2d-studio/projects/*/audio/dialogue/cache/
+aitrends-2d-studio/projects/*/out/
+*.log

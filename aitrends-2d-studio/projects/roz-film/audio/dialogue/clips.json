@@ -1,0 +1,496 @@
+{
+ "d01": {
+  "who": "hero",
+  "dur": 1.82,
+  "words": [
+   {
+    "word": "Kal",
+    "dev": "कल",
+    "start": 0.05,
+    "end": 0.286
+   },
+   {
+    "word": "se",
+    "dev": "से",
+    "start": 0.301,
+    "end": 0.469
+   },
+   {
+    "word": "sab",
+    "dev": "सब",
+    "start": 0.98,
+    "end": 1.261
+   },
+   {
+    "word": "badlega.",
+    "dev": "बदलेगा।",
+    "start": 1.279,
+    "end": 1.722
+   }
+  ],
+  "en": "Kal se... sab badlega."
+ },
+ "d02": {
+  "who": "hero",
+  "dur": 1.39,
+  "words": [
+   {
+    "word": "Chalo!",
+    "dev": "चलो!",
+    "start": 0.05,
+    "end": 0.49
+   },
+   {
+    "word": "Day",
+    "dev": "डे",
+    "start": 0.518,
+    "end": 0.832
+   },
+   {
+    "word": "one!",
+    "dev": "वन!",
+    "start": 0.852,
+    "end": 1.292
+   }
+  ],
+  "en": "Chalo! Day one!"
+ },
+ "d03": {
+  "who": "hero",
+  "dur": 1.62,
+  "words": [
+   {
+    "word": "Ho",
+    "dev": "हो",
+    "start": 0.05,
+    "end": 0.218
+   },
+   {
+    "word": "gaya",
+    "dev": "गया",
+    "start": 0.229,
+    "end": 0.465
+   },
+   {
+    "word": "pehla",
+    "dev": "पहला",
+    "start": 0.98,
+    "end": 1.281
+   },
+   {
+    "word": "din!",
+    "dev": "दिन!",
+    "start": 1.301,
+    "end": 1.535
+   }
+  ],
+  "en": "Ho gaya... pehla din!"
+ },
+ "d04": {
+  "who": "doubt",
+  "dur": 4.34,
+  "words": [
+   {
+    "word": "Bahar",
+    "dev": "बाहर",
+    "start": 0.05,
+    "end": 0.771
+   },
+   {
+    "word": "baarish",
+    "dev": "बारिश",
+    "start": 0.817,
+    "end": 1.538
+   },
+   {
+    "word": "hai",
+    "dev": "है",
+    "start": 1.584,
+    "end": 1.984
+   },
+   {
+    "word": "aaj",
+    "dev": "आज",
+    "start": 2.51,
+    "end": 3.061
+   },
+   {
+    "word": "rehne",
+    "dev": "रहने",
+    "start": 3.097,
+    "end": 3.806
+   },
+   {
+    "word": "do.",
+    "dev": "दो।",
+    "start": 3.851,
+    "end": 4.245
+   }
+  ],
+  "en": "Bahar baarish hai... aaj rehne do."
+ },
+ "d05": {
+  "who": "hero",
+  "dur": 1.41,
+  "words": [
+   {
+    "word": "Bas",
+    "dev": "बस",
+    "start": 0.05,
+    "end": 0.333
+   },
+   {
+    "word": "paanch",
+    "dev": "पाँच",
+    "start": 0.351,
+    "end": 0.634
+   },
+   {
+    "word": "minute",
+    "dev": "मिनट",
+    "start": 0.652,
+    "end": 1.016
+   },
+   {
+    "word": "aur",
+    "dev": "और",
+    "start": 1.039,
+    "end": 1.322
+   }
+  ],
+  "en": "Bas paanch minute aur..."
+ },
+ "d06": {
+  "who": "doubt",
+  "dur": 2.06,
+  "words": [
+   {
+    "word": "Kal",
+    "dev": "कल",
+    "start": 0.05,
+    "end": 0.658
+   },
+   {
+    "word": "se",
+    "dev": "से",
+    "start": 0.697,
+    "end": 1.131
+   },
+   {
+    "word": "pakka.",
+    "dev": "पक्का।",
+    "start": 1.159,
+    "end": 1.94
+   }
+  ],
+  "en": "Kal se pakka."
+ },
+ "d07": {
+  "who": "doubt",
+  "dur": 2.42,
+  "words": [
+   {
+    "word": "Dekha?",
+    "dev": "देखा?",
+    "start": 0.05,
+    "end": 0.459
+   },
+   {
+    "word": "Sab",
+    "dev": "सब",
+    "start": 0.485,
+    "end": 0.894
+   },
+   {
+    "word": "aage",
+    "dev": "आगे",
+    "start": 0.92,
+    "end": 1.329
+   },
+   {
+    "word": "nikal",
+    "dev": "निकल",
+    "start": 1.355,
+    "end": 1.881
+   },
+   {
+    "word": "gaye.",
+    "dev": "गए।",
+    "start": 1.915,
+    "end": 2.324
+   }
+  ],
+  "en": "Dekha? Sab aage nikal gaye."
+ },
+ "d08": {
+  "who": "doubt",
+  "dur": 1.9,
+  "words": [
+   {
+    "word": "Tumse",
+    "dev": "तुमसे",
+    "start": 0.05,
+    "end": 0.705
+   },
+   {
+    "word": "nahi",
+    "dev": "नहीं",
+    "start": 0.747,
+    "end": 1.256
+   },
+   {
+    "word": "hoga.",
+    "dev": "होगा।",
+    "start": 1.288,
+    "end": 1.797
+   }
+  ],
+  "en": "Tumse nahi hoga."
+ },
+ "d09": {
+  "who": "hero",
+  "dur": 2.54,
+  "words": [
+   {
+    "word": "Shayad",
+    "dev": "शायद",
+    "start": 0.05,
+    "end": 0.529
+   },
+   {
+    "word": "main",
+    "dev": "मैं",
+    "start": 1.06,
+    "end": 1.226
+   },
+   {
+    "word": "bana",
+    "dev": "बना",
+    "start": 1.236,
+    "end": 1.468
+   },
+   {
+    "word": "hi",
+    "dev": "ही",
+    "start": 1.483,
+    "end": 1.649
+   },
+   {
+    "word": "nahi",
+    "dev": "नहीं",
+    "start": 1.659,
+    "end": 1.891
+   },
+   {
+    "word": "iske",
+    "dev": "इसके",
+    "start": 1.906,
+    "end": 2.204
+   },
+   {
+    "word": "liye.",
+    "dev": "लिए।",
+    "start": 2.223,
+    "end": 2.455
+   }
+  ],
+  "en": "Shayad... main bana hi nahi iske liye."
+ },
+ "d10": {
+  "who": "friend",
+  "dur": 1.37,
+  "words": [
+   {
+    "word": "Bhai,",
+    "dev": "भाई,",
+    "start": 0.05,
+    "end": 0.408
+   },
+   {
+    "word": "kitna",
+    "dev": "कितना",
+    "start": 0.43,
+    "end": 0.89
+   },
+   {
+    "word": "hua?",
+    "dev": "हुआ?",
+    "start": 0.92,
+    "end": 1.277
+   }
+  ],
+  "en": "Bhai, kitna hua?"
+ },
+ "d11": {
+  "who": "hero",
+  "dur": 2.72,
+  "words": [
+   {
+    "word": "Kuch",
+    "dev": "कुछ",
+    "start": 0.05,
+    "end": 0.291
+   },
+   {
+    "word": "nahi",
+    "dev": "नहीं",
+    "start": 0.307,
+    "end": 0.548
+   },
+   {
+    "word": "yaar",
+    "dev": "यार",
+    "start": 0.563,
+    "end": 0.805
+   },
+   {
+    "word": "motivation",
+    "dev": "मोटिवेशन",
+    "start": 1.32,
+    "end": 1.828
+   },
+   {
+    "word": "hi",
+    "dev": "ही",
+    "start": 1.86,
+    "end": 2.056
+   },
+   {
+    "word": "nahi",
+    "dev": "नहीं",
+    "start": 2.068,
+    "end": 2.342
+   },
+   {
+    "word": "aata.",
+    "dev": "आता।",
+    "start": 2.359,
+    "end": 2.633
+   }
+  ],
+  "en": "Kuch nahi yaar... motivation hi nahi aata."
+ },
+ "d12": {
+  "who": "friend",
+  "dur": 2.13,
+  "words": [
+   {
+    "word": "Motivation",
+    "dev": "मोटिवेशन",
+    "start": 0.05,
+    "end": 0.44
+   },
+   {
+    "word": "ka",
+    "dev": "का",
+    "start": 0.465,
+    "end": 0.615
+   },
+   {
+    "word": "wait",
+    "dev": "वेट",
+    "start": 0.624,
+    "end": 0.834
+   },
+   {
+    "word": "mat",
+    "dev": "मत",
+    "start": 0.848,
+    "end": 1.058
+   },
+   {
+    "word": "kar.",
+    "dev": "कर।",
+    "start": 1.071,
+    "end": 1.281
+   },
+   {
+    "word": "Bas",
+    "dev": "बस",
+    "start": 1.294,
+    "end": 1.504
+   },
+   {
+    "word": "aa",
+    "dev": "आ",
+    "start": 1.518,
+    "end": 1.668
+   },
+   {
+    "word": "ja.",
+    "dev": "जा।",
+    "start": 1.677,
+    "end": 1.827
+   },
+   {
+    "word": "Roz.",
+    "dev": "रोज़।",
+    "start": 1.837,
+    "end": 2.047
+   }
+  ],
+  "en": "Motivation ka wait mat kar. Bas aa ja. Roz."
+ },
+ "d13": {
+  "who": "friend",
+  "dur": 1.91,
+  "words": [
+   {
+    "word": "Das",
+    "dev": "दस",
+    "start": 0.05,
+    "end": 0.352
+   },
+   {
+    "word": "minute.",
+    "dev": "मिनट।",
+    "start": 0.371,
+    "end": 0.76
+   },
+   {
+    "word": "Bas",
+    "dev": "बस",
+    "start": 0.784,
+    "end": 1.086
+   },
+   {
+    "word": "das",
+    "dev": "दस",
+    "start": 1.106,
+    "end": 1.408
+   },
+   {
+    "word": "minute.",
+    "dev": "मिनट।",
+    "start": 1.427,
+    "end": 1.815
+   }
+  ],
+  "en": "Das minute. Bas das minute."
+ },
+ "d14": {
+  "who": "hero",
+  "dur": 0.91,
+  "words": [
+   {
+    "word": "Sirf",
+    "dev": "सिर्फ़",
+    "start": 0.05,
+    "end": 0.317
+   },
+   {
+    "word": "das",
+    "dev": "दस",
+    "start": 0.334,
+    "end": 0.542
+   },
+   {
+    "word": "minute?",
+    "dev": "मिनट?",
+    "start": 0.556,
+    "end": 0.823
+   }
+  ],
+  "en": "Sirf das minute?"
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "title": "Roz Show Up Karo",
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-6%",
+   "pitch": "-2Hz"
+  },
+  "monster": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-22%",
+   "pitch": "-28Hz",
+   "fx": "monster"
+  },
+  "hero": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-4%",
+   "pitch": "+6Hz"
+  }
+ },
+ "lead": 0.6,
+ "lines": [
+  {
+   "hi": "सुबह के पाँच बजे। अलार्म बजा।",
+   "en": "Subah ke paanch baje. Alarm baja.",
+   "pause": 0.5
+  },
+  {
+   "hi": "और आज... तुमने ठान लिया है।",
+   "en": "Aur aaj... tumne thaan liya hai.",
+   "pause": 0.45
+  },
+  {
+   "hi": "आज से जिम। आज से पढ़ाई। आज से सब बदलेगा।",
+   "en": "Aaj se gym. Aaj se padhai. Aaj se sab badlega.",
+   "pause": 0.6
+  },
+  {
+   "hi": "पहला दिन... शानदार गया।",
+   "en": "Pehla din... shaandaar gaya.",
+   "pause": 0.35
+  },
+  {
+   "hi": "पसीना, जोश, और एक नई डायरी।",
+   "en": "Paseena, josh, aur ek nayi diary.",
+   "pause": 3.0
+  },
+  {
+   "hi": "फिर आया दूसरा दिन।",
+   "en": "Phir aaya doosra din.",
+   "pause": 0.5
+  },
+  {
+   "hi": "बाहर बारिश थी... बिस्तर गरम था...",
+   "en": "Bahar baarish thi... bistar garam tha...",
+   "pause": 0.45
+  },
+  {
+   "hi": "और कोने में कोई बैठा था।",
+   "en": "Aur kone mein koi baitha tha.",
+   "pause": 0.8
+  },
+  {
+   "hi": "एक आवाज़। धीमी सी।",
+   "en": "Ek awaaz. Dheemi si.",
+   "pause": 0.6
+  },
+  {
+   "hi": "तुमसे नहीं होगा।",
+   "en": "Tumse nahi hoga.",
+   "voice": "monster",
+   "pause": 0.6
+  },
+  {
+   "hi": "आज रहने दो... कल से पक्का।",
+   "en": "Aaj rehne do... kal se pakka.",
+   "voice": "monster",
+   "pause": 0.6
+  },
+  {
+   "hi": "और तुमने उसकी बात मान ली।",
+   "en": "Aur tumne uski baat maan li.",
+   "pause": 0.5
+  },
+  {
+   "hi": "कल... परसों... अगले हफ़्ते...",
+   "en": "Kal... parson... agle hafte...",
+   "pause": 0.5
+  },
+  {
+   "hi": "हर दिन जब तुम नहीं गए, वो थोड़ा और बड़ा हो गया।",
+   "en": "Har din jab tum nahi gaye, woh thoda aur bada ho gaya.",
+   "pause": 0.7
+  },
+  {
+   "hi": "फ़ोन पर सब आगे दिख रहे थे।",
+   "en": "Phone par sab aage dikh rahe the.",
+   "pause": 0.35
+  },
+  {
+   "hi": "किसी के एब्स, किसी की रैंक, किसी का सपना पूरा।",
+   "en": "Kisi ke abs, kisi ki rank, kisi ka sapna poora.",
+   "pause": 0.5
+  },
+  {
+   "hi": "और तुम सोचते रहे... शायद मैं बना ही नहीं इसके लिए।",
+   "en": "Aur tum sochte rahe... shayad main bana hi nahi iske liye.",
+   "pause": 1.2
+  },
+  {
+   "hi": "लेकिन एक बात किसी ने नहीं बताई।",
+   "en": "Lekin ek baat kisi ne nahi batayi.",
+   "pause": 0.6
+  },
+  {
+   "hi": "मोटिवेशन एक मेहमान है। आता है, चला जाता है।",
+   "en": "Motivation ek mehmaan hai. Aata hai, chala jaata hai.",
+   "pause": 0.5
+  },
+  {
+   "hi": "पर आदत... घर की होती है।",
+   "en": "Par aadat... ghar ki hoti hai.",
+   "pause": 0.7
+  },
+  {
+   "hi": "तुम्हें बेस्ट नहीं बनना है। तुम्हें बस आना है।",
+   "en": "Tumhe best nahi banna hai. Tumhe bas aana hai.",
+   "pause": 0.45
+  },
+  {
+   "hi": "रोज़।",
+   "en": "Roz.",
+   "pause": 0.9
+  },
+  {
+   "hi": "बस जूते पहनो। सिर्फ़ जूते।",
+   "en": "Bas joote pehno. Sirf joote.",
+   "pause": 0.4
+  },
+  {
+   "hi": "बस किताब खोलो। सिर्फ़ एक पेज।",
+   "en": "Bas kitaab kholo. Sirf ek page.",
+   "pause": 0.4
+  },
+  {
+   "hi": "दस मिनट। बस दस मिनट।",
+   "en": "Das minute. Bas das minute.",
+   "pause": 1.0
+  },
+  {
+   "hi": "पहला हफ़्ता... मुश्किल था।",
+   "en": "Pehla hafta... mushkil tha.",
+   "pause": 0.4
+  },
+  {
+   "hi": "वो आवाज़ रोज़ आती थी।",
+   "en": "Woh awaaz roz aati thi.",
+   "pause": 0.35
+  },
+  {
+   "hi": "पर अब तुम भी रोज़ आ रहे थे।",
+   "en": "Par ab tum bhi roz aa rahe the.",
+   "pause": 0.6
+  },
+  {
+   "hi": "दिन सात। दिन इक्कीस। दिन पचास।",
+   "en": "Din saat. Din ikkees. Din pachaas.",
+   "pause": 0.5
+  },
+  {
+   "hi": "एक पुश-अप से बीस हुए। एक पेज से पूरे चैप्टर।",
+   "en": "Ek push-up se bees hue. Ek page se poore chapter.",
+   "pause": 0.5
+  },
+  {
+   "hi": "और हर बार जब तुम आए, वो थोड़ा छोटा हो गया।",
+   "en": "Aur har baar jab tum aaye, woh thoda chhota ho gaya.",
+   "pause": 0.8
+  },
+  {
+   "hi": "कुछ दिन बुरे भी थे। थके हुए, टूटे हुए।",
+   "en": "Kuch din bure bhi the. Thake hue, toote hue.",
+   "pause": 0.45
+  },
+  {
+   "hi": "उन दिनों तुमने बस पाँच मिनट दिए।",
+   "en": "Un dinon tumne bas paanch minute diye.",
+   "pause": 0.45
+  },
+  {
+   "hi": "क्योंकि नियम एक ही था। ज़ीरो मत होने दो।",
+   "en": "Kyunki niyam ek hi tha. Zero mat hone do.",
+   "pause": 1.2
+  },
+  {
+   "hi": "और फिर... दिन सौ।",
+   "en": "Aur phir... din sau.",
+   "pause": 0.8
+  },
+  {
+   "hi": "आईने में वही लड़का। पर अब वो पहले जैसा नहीं।",
+   "en": "Aaine mein wahi ladka. Par ab woh pehle jaisa nahi.",
+   "pause": 0.6
+  },
+  {
+   "hi": "कोने से फिर वही आवाज़ आई...",
+   "en": "Kone se phir wahi awaaz aayi...",
+   "pause": 0.6
+  },
+  {
+   "hi": "तुमसे नहीं होगा।",
+   "en": "Tumse nahi hoga.",
+   "voice": "monster",
+   "pause": 0.9
+  },
+  {
+   "hi": "और इस बार तुम मुस्कुराए।",
+   "en": "Aur is baar tum muskuraaye.",
+   "pause": 0.6
+  },
+  {
+   "hi": "हो रहा है। रोज़।",
+   "en": "Ho raha hai. Roz.",
+   "voice": "hero",
+   "pause": 1.2
+  },
+  {
+   "hi": "जीतने वाले अलग नहीं होते।",
+   "en": "Jeetne waale alag nahi hote.",
+   "pause": 0.4
+  },
+  {
+   "hi": "वो बस... रोज़ आते हैं।",
+   "en": "Woh bas... roz aate hain.",
+   "pause": 0.8
+  },
+  {
+   "hi": "तो कल नहीं। आज।",
+   "en": "Toh kal nahi. Aaj.",
+   "pause": 0.8
+  },
+  {
+   "hi": "कमेंट में लिखो... दिन एक। और कल फिर आना।",
+   "en": "Comment mein likho... Din ek. Aur kal phir aana.",
+   "pause": 0.2
+  }
+ ],
+ "vs_voices": {
+  "narrator": {
+   "instruct": "male, middle-aged, low pitch",
+   "seed": 7,
+   "speed": 0.9,
+   "ref_text": "हर सुबह एक नया मौका होता है। बस उठो, और अपना काम शुरू करो। धीरे धीरे, सब बदल जाएगा।"
+  },
+  "monster": {
+   "instruct": "male, elderly, very low pitch, whisper",
+   "seed": 3,
+   "speed": 0.82,
+   "fx": "monster",
+   "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।"
+  },
+  "hero": {
+   "instruct": "male, young adult, moderate pitch",
+   "seed": 5,
+   "speed": 0.95,
+   "ref_text": "मैं रोज़ आऊँगा। चाहे कुछ भी हो जाए, मैं रुकूँगा नहीं।"
+  }
+ }
+}
