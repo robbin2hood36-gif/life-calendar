@@ -1,6 +1,6 @@
 {
  "title": "thumb",
- "duration": 4,
+ "duration": 5,
  "shots": [
   {
    "id": "thumb",
@@ -50,6 +50,20 @@
    "scene": "thumbnail",
    "start": 3,
    "end": 4,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "avatar2",
+   "set": "room",
+   "scene": "thumbnail",
+   "start": 4,
+   "end": 5,
    "in": {
     "type": "cut"
    },
