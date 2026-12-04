@@ -88,43 +88,43 @@
  },
  "d04": {
   "who": "doubt",
-  "dur": 4.54,
+  "dur": 2.78,
   "words": [
    {
     "word": "Bahar",
     "dev": "बाहर",
     "start": 0.05,
-    "end": 0.815
+    "end": 0.484
    },
    {
     "word": "baarish",
     "dev": "बारिश",
-    "start": 0.864,
-    "end": 1.629
+    "start": 0.512,
+    "end": 0.946
    },
    {
     "word": "hai",
     "dev": "है",
-    "start": 1.678,
-    "end": 2.103
+    "start": 0.973,
+    "end": 1.215
    },
    {
     "word": "aaj",
     "dev": "आज",
-    "start": 2.63,
-    "end": 3.207
+    "start": 1.73,
+    "end": 2.037
    },
    {
     "word": "rehne",
     "dev": "रहने",
-    "start": 3.243,
-    "end": 3.985
+    "start": 2.057,
+    "end": 2.451
    },
    {
     "word": "do.",
     "dev": "दो।",
-    "start": 4.032,
-    "end": 4.444
+    "start": 2.477,
+    "end": 2.696
    }
   ],
   "en": "Bahar baarish hai... aaj rehne do."
@@ -162,87 +162,87 @@
  },
  "d06": {
   "who": "doubt",
-  "dur": 2.18,
+  "dur": 1.02,
   "words": [
    {
     "word": "Kal",
     "dev": "कल",
     "start": 0.05,
-    "end": 0.695
+    "end": 0.332
    },
    {
     "word": "se",
     "dev": "से",
-    "start": 0.737,
-    "end": 1.198
+    "start": 0.35,
+    "end": 0.551
    },
    {
     "word": "pakka.",
     "dev": "पक्का।",
-    "start": 1.227,
-    "end": 2.057
+    "start": 0.564,
+    "end": 0.927
    }
   ],
   "en": "Kal se pakka."
  },
  "d07": {
   "who": "doubt",
-  "dur": 2.62,
+  "dur": 2.08,
   "words": [
    {
     "word": "Dekha?",
     "dev": "देखा?",
     "start": 0.05,
-    "end": 0.495
+    "end": 0.399
    },
    {
     "word": "Sab",
     "dev": "सब",
-    "start": 0.523,
-    "end": 0.968
+    "start": 0.421,
+    "end": 0.769
    },
    {
     "word": "aage",
     "dev": "आगे",
-    "start": 0.996,
-    "end": 1.441
+    "start": 0.792,
+    "end": 1.14
    },
    {
     "word": "nikal",
     "dev": "निकल",
-    "start": 1.469,
-    "end": 2.041
+    "start": 1.162,
+    "end": 1.611
    },
    {
     "word": "gaye.",
     "dev": "गए।",
-    "start": 2.077,
-    "end": 2.522
+    "start": 1.639,
+    "end": 1.988
    }
   ],
   "en": "Dekha? Sab aage nikal gaye."
  },
  "d08": {
   "who": "doubt",
-  "dur": 2.0,
+  "dur": 1.14,
   "words": [
    {
     "word": "Tumse",
     "dev": "तुमसे",
     "start": 0.05,
-    "end": 0.742
+    "end": 0.425
    },
    {
     "word": "nahi",
     "dev": "नहीं",
-    "start": 0.786,
-    "end": 1.323
+    "start": 0.449,
+    "end": 0.741
    },
    {
     "word": "hoga.",
     "dev": "होगा।",
-    "start": 1.358,
-    "end": 1.896
+    "start": 0.76,
+    "end": 1.051
    }
   ],
   "en": "Tumse nahi hoga."
@@ -495,25 +495,25 @@
  },
  "d15": {
   "who": "doubt",
-  "dur": 2.28,
+  "dur": 1.0,
   "words": [
    {
     "word": "Tumse",
     "dev": "तुमसे",
     "start": 0.05,
-    "end": 0.845
+    "end": 0.374
    },
    {
     "word": "nahi",
     "dev": "नहीं",
-    "start": 0.895,
-    "end": 1.513
+    "start": 0.394,
+    "end": 0.646
    },
    {
     "word": "hoga.",
     "dev": "होगा।",
-    "start": 1.553,
-    "end": 2.171
+    "start": 0.662,
+    "end": 0.914
    }
   ],
   "en": "Tumse nahi hoga."
@@ -551,43 +551,43 @@
  },
  "d17": {
   "who": "doubt",
-  "dur": 4.38,
+  "dur": 2.88,
   "words": [
    {
     "word": "Aaj",
     "dev": "आज",
     "start": 0.05,
-    "end": 0.66
+    "end": 0.417
    },
    {
     "word": "chhod",
     "dev": "छोड़",
-    "start": 0.698,
-    "end": 1.308
+    "start": 0.441,
+    "end": 0.808
    },
    {
     "word": "do",
     "dev": "दो",
-    "start": 1.347,
-    "end": 1.782
+    "start": 0.831,
+    "end": 1.093
    },
    {
     "word": "bahut",
     "dev": "बहुत",
-    "start": 2.31,
-    "end": 3.046
+    "start": 1.61,
+    "end": 2.051
    },
    {
     "word": "sardi",
     "dev": "सर्दी",
-    "start": 3.093,
-    "end": 3.828
+    "start": 2.08,
+    "end": 2.521
    },
    {
     "word": "hai.",
     "dev": "है।",
-    "start": 3.875,
-    "end": 4.284
+    "start": 2.549,
+    "end": 2.794
    }
   ],
   "en": "Aaj chhod do... bahut sardi hai."
