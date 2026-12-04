@@ -1,6 +1,6 @@
 {
  "title": "Das Guna Nazar",
- "duration": 465.041,
+ "duration": 439.003,
  "shots": [
   {
    "id": "a01",
@@ -31,7 +31,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 1.805
+   "end": 1.733
   },
   {
    "id": "a02",
@@ -41,14 +41,14 @@
     "name": "wind",
     "gain": -30
    },
-   "start": 1.805,
+   "start": 1.733,
    "line": "Tum chhat pe khade ho.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 3.38
+   "end": 3.208
   },
   {
    "id": "a03",
@@ -65,13 +65,13 @@
      "gain": -14
     }
    ],
-   "start": 3.38,
+   "start": 3.208,
    "line": "Two kilometer door, mandir ki ghanti pe ek makdi baithi hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 4.39
+   "end": 4.253
   },
   {
    "id": "a04",
@@ -93,10 +93,10 @@
      "gain": -14
     }
    ],
-   "start": 4.39,
+   "start": 4.253,
    "line": "mandir ki ghanti pe ek makdi baithi hai.",
    "notes": "",
-   "end": 7.122
+   "end": 6.924
   },
   {
    "id": "a05",
@@ -119,13 +119,13 @@
      "gain": -16
     }
    ],
-   "start": 7.122,
+   "start": 6.924,
    "line": "Tum uske pair gin sakte ho... aath.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 10.216
+   "end": 9.823
   },
   {
    "id": "a06",
@@ -135,14 +135,14 @@
     "name": "city",
     "gain": -30
    },
-   "start": 10.216,
+   "start": 9.823,
    "line": "Saamne wali building mein uncle akhbaar padh rahe hain.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 13.772
+   "end": 13.377
   },
   {
    "id": "a07",
@@ -155,13 +155,13 @@
      "gain": -16
     }
    ],
-   "start": 13.772,
+   "start": 13.377,
    "line": "Tum bhi padh rahe ho... ulta.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 16.492
+   "end": 15.693
   },
   {
    "id": "a08",
@@ -171,14 +171,14 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 16.492,
+   "start": 15.693,
    "line": "Neeche se maa chillaati hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 18.33
+   "end": 17.581
   },
   {
    "id": "a09",
@@ -188,12 +188,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 18.33,
+   "start": 17.581,
    "line": "Arjun! Chai!",
    "params": {
     "say": [
-     18.45,
-     20.551
+     17.701,
+     19.802
     ],
     "who": "maa"
    },
@@ -202,7 +202,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 21.171
+   "end": 20.422
   },
   {
    "id": "a10",
@@ -219,13 +219,13 @@
      "gain": -14
     }
    ],
-   "start": 21.171,
+   "start": 20.422,
    "line": "Tum cup uthaate ho. Aur ruk jaate ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 24.457
+   "end": 23.145
   },
   {
    "id": "a11",
@@ -242,10 +242,10 @@
      "gain": -14
     }
    ],
-   "start": 24.457,
+   "start": 23.145,
    "line": "Chai mein ek chhoti si cheenti tair rahi hai.",
    "notes": "",
-   "end": 27.209
+   "end": 25.837
   },
   {
    "id": "a12",
@@ -255,14 +255,14 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 27.209,
+   "start": 25.837,
    "line": "Maa ko nahi dikhi.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 28.588
+   "end": 27.14
   },
   {
    "id": "a13",
@@ -275,13 +275,13 @@
      "gain": -14
     }
    ],
-   "start": 28.588,
+   "start": 27.14,
    "line": "Tumhe... sab dikhta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 31.203
+   "end": 29.554
   },
   {
    "id": "a14",
@@ -294,13 +294,13 @@
      "gain": -12
     }
    ],
-   "start": 31.203,
+   "start": 29.554,
    "line": "Tumhara naam Arjun hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 32.947
+   "end": 31.255
   },
   {
    "id": "a15",
@@ -322,10 +322,10 @@
      "gain": -6
     }
    ],
-   "start": 32.947,
+   "start": 31.255,
    "line": "Aur tumhari aankhein... das guna tez hain.",
    "notes": "",
-   "end": 37.002
+   "end": 35.165
   },
   {
    "id": "b01",
@@ -339,11 +339,11 @@
     "name": "hum",
     "gain": -34
    },
-   "start": 37.002,
+   "start": 35.165,
    "line": "Eye doctor ka chart yaad hai?",
    "sfx": [],
    "notes": "",
-   "end": 39.005
+   "end": 37.082
   },
   {
    "id": "b02",
@@ -356,13 +356,13 @@
      "gain": -12
     }
    ],
-   "start": 39.005,
+   "start": 37.082,
    "line": "Normal nazar ko kehte hain six by six.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 41.738
+   "end": 39.785
   },
   {
    "id": "b03",
@@ -380,7 +380,7 @@
      "gain": -14
     }
    ],
-   "start": 41.738,
+   "start": 39.785,
    "line": "Matlab six meter se woh line padhna, jo ek aam insaan six meter se padhta hai.",
    "in": {
     "type": "cut"
@@ -389,7 +389,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 47.145
+   "end": 45.192
   },
   {
    "id": "b04",
@@ -402,13 +402,13 @@
      "gain": -16
     }
    ],
-   "start": 47.145,
+   "start": 45.192,
    "line": "Tum?",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 47.743
+   "end": 45.796
   },
   {
    "id": "b05",
@@ -426,7 +426,7 @@
      "gain": -12
     }
    ],
-   "start": 47.743,
+   "start": 45.796,
    "line": "Six meter se woh padhte ho... jo baaki log sixty centimeter se padhte hain.",
    "in": {
     "type": "cut"
@@ -435,7 +435,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 53.776
+   "end": 51.56
   },
   {
    "id": "b06",
@@ -445,7 +445,7 @@
     "name": "hum",
     "gain": -34
    },
-   "start": 53.776,
+   "start": 51.56,
    "line": "Doctor chart pe ungli rakhta hai.",
    "in": {
     "type": "cut"
@@ -455,7 +455,7 @@
    "stage": {
     "cy": 470
    },
-   "end": 56.041
+   "end": 53.89
   },
   {
    "id": "b07",
@@ -465,12 +465,12 @@
     "name": "hum",
     "gain": -34
    },
-   "start": 56.041,
+   "start": 53.89,
    "line": "Beta, aakhri line?",
    "params": {
     "say": [
-     56.161,
-     57.255
+     54.01,
+     55.104
     ],
     "who": "doc"
    },
@@ -479,7 +479,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 57.605
+   "end": 55.454
   },
   {
    "id": "b08",
@@ -502,13 +502,13 @@
      "gain": -18
     }
    ],
-   "start": 57.605,
+   "start": 55.454,
    "line": "Tum padhte ho. Aur uske neeche chhapa printer ka naam.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 59.149
+   "end": 57.052
   },
   {
    "id": "b09",
@@ -521,13 +521,13 @@
      "gain": -12
     }
    ],
-   "start": 59.149,
+   "start": 57.052,
    "line": "Aur uske neeche chhapa printer ka naam.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 61.598
+   "end": 59.57
   },
   {
    "id": "b10",
@@ -540,12 +540,12 @@
      "gain": -12
     }
    ],
-   "start": 61.598,
+   "start": 59.57,
    "line": "Ye... ye kaise?",
    "params": {
     "say": [
-     61.718,
-     63.568
+     59.69,
+     61.54
     ],
     "who": "doc"
    },
@@ -553,7 +553,7 @@
     "type": "cut"
    },
    "notes": "",
-   "end": 64.058
+   "end": 62.03
   },
   {
    "id": "c01",
@@ -570,10 +570,10 @@
      "gain": -10
     }
    ],
-   "start": 64.058,
+   "start": 62.03,
    "line": "Lekin ek rule hai.",
    "notes": "",
-   "end": 65.706
+   "end": 63.58
   },
   {
    "id": "c02",
@@ -591,13 +591,13 @@
      "gain": -18
     }
    ],
-   "start": 65.706,
+   "start": 63.58,
    "line": "Aankhein das guna tez ho gayin. Dimaag nahi.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 69.305
+   "end": 66.54
   },
   {
    "id": "c03",
@@ -615,13 +615,13 @@
      "gain": -18
     }
    ],
-   "start": 69.305,
+   "start": 66.54,
    "line": "Jitna zyada dikhta hai, dimaag utna jaldi thakta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 72.85
+   "end": 70.083
   },
   {
    "id": "c04",
@@ -634,13 +634,13 @@
      "gain": -10
     }
    ],
-   "start": 72.85,
+   "start": 70.083,
    "line": "Aur tum dekhna band nahi kar sakte.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 75.327
+   "end": 72.627
   },
   {
    "id": "c05",
@@ -663,10 +663,10 @@
     }
    ],
    "title": false,
-   "start": 75.327,
+   "start": 72.627,
    "line": "Toh kya ho agar tumhari aankhein das guna tez hon?",
    "notes": "",
-   "end": 78.749
+   "end": 76.135
   },
   {
    "id": "d01",
@@ -688,10 +688,10 @@
      "gain": -14
     }
    ],
-   "start": 78.749,
+   "start": 76.135,
    "line": "School. Tum last bench pe ho.",
    "notes": "",
-   "end": 81.494
+   "end": 78.309
   },
   {
    "id": "d02",
@@ -704,13 +704,13 @@
      "gain": -14
     }
    ],
-   "start": 81.494,
+   "start": 78.309,
    "line": "Board ki likhaawat tumhare liye newspaper ki headline hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 85.049
+   "end": 81.831
   },
   {
    "id": "d03",
@@ -723,7 +723,7 @@
      "gain": -14
     }
    ],
-   "start": 85.049,
+   "start": 81.831,
    "line": "Plus: chashma kabhi nahi lagega.",
    "in": {
     "type": "cut"
@@ -732,7 +732,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 87.124
+   "end": 83.822
   },
   {
    "id": "d04",
@@ -750,13 +750,13 @@
      "gain": -16
     }
    ],
-   "start": 87.124,
+   "start": 83.822,
    "line": "Minus: teacher ki naak ke baal bhi dikhte hain. Roz.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 90.803
+   "end": 87.129
   },
   {
    "id": "d05",
@@ -769,13 +769,13 @@
      "gain": -14
     }
    ],
-   "start": 90.803,
+   "start": 87.129,
    "line": "Roz.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 91.736
+   "end": 88.073
   },
   {
    "id": "e01",
@@ -797,10 +797,10 @@
      "gain": -14
     }
    ],
-   "start": 91.736,
+   "start": 88.073,
    "line": "Cricket ground.",
    "notes": "",
-   "end": 92.845
+   "end": 89.116
   },
   {
    "id": "e02",
@@ -827,13 +827,13 @@
      "gain": -10
     }
    ],
-   "start": 92.845,
+   "start": 89.116,
    "line": "Bowler ball chhodta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 94.516
+   "end": 90.742
   },
   {
    "id": "e03",
@@ -846,13 +846,13 @@
      "gain": -10
     }
    ],
-   "start": 94.516,
+   "start": 90.742,
    "line": "Baaki sab ko ek laal dhabba dikhta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 97.311
+   "end": 93.509
   },
   {
    "id": "e04",
@@ -874,13 +874,13 @@
      "gain": -14
     }
    ],
-   "start": 97.311,
+   "start": 93.509,
    "line": "Tumhe? Seam. Silaai.",
    "notes": "",
    "stage": {
     "z": 0.769
    },
-   "end": 100.474
+   "end": 95.672
   },
   {
    "id": "e05",
@@ -893,13 +893,13 @@
      "gain": -16
     }
    ],
-   "start": 100.474,
+   "start": 95.672,
    "line": "Ball kis taraf ghoomegi... tum pehle hi jaante ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 102.674
+   "end": 97.634
   },
   {
    "id": "e06",
@@ -922,13 +922,13 @@
      "gain": -16
     }
    ],
-   "start": 102.674,
+   "start": 97.634,
    "line": "tum pehle hi jaante ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 104.395
+   "end": 99.259
   },
   {
    "id": "e07",
@@ -938,14 +938,14 @@
     "name": "murmur",
     "gain": -24
    },
-   "start": 104.395,
+   "start": 99.259,
    "line": "Tumhara dost Kabir sar pakad leta hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 106.962
+   "end": 101.902
   },
   {
    "id": "e08",
@@ -962,12 +962,12 @@
      "gain": -14
     }
    ],
-   "start": 106.962,
+   "start": 101.902,
    "line": "Bhai. Tu insaan hai ya CCTV camera?",
    "params": {
     "say": [
-     107.082,
-     110.134
+     102.022,
+     105.073
     ],
     "who": "kabir"
    },
@@ -975,7 +975,7 @@
     "type": "cut"
    },
    "notes": "",
-   "end": 110.624
+   "end": 105.563
   },
   {
    "id": "f01",
@@ -989,11 +989,11 @@
     "name": "wind",
     "gain": -32
    },
-   "start": 110.624,
+   "start": 105.563,
    "line": "Raat ko tum chaand dekhte ho. Bina telescope.",
    "sfx": [],
    "notes": "",
-   "end": 114.338
+   "end": 108.75
   },
   {
    "id": "f02",
@@ -1006,13 +1006,13 @@
      "gain": -16
     }
    ],
-   "start": 114.338,
+   "start": 108.75,
    "line": "Aur craters... gin lete ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 117.26
+   "end": 111.501
   },
   {
    "id": "g01",
@@ -1034,10 +1034,10 @@
      "gain": -14
     }
    ],
-   "start": 117.26,
+   "start": 111.501,
    "line": "Phir aata hai archery.",
    "notes": "",
-   "end": 118.941
+   "end": 113.115
   },
   {
    "id": "g02",
@@ -1047,14 +1047,14 @@
     "name": "wind",
     "gain": -30
    },
-   "start": 118.941,
+   "start": 113.115,
    "line": "Coach Mehra tumhe seventy meter door khada karte hain.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 122.592
+   "end": 116.788
   },
   {
    "id": "g03",
@@ -1067,13 +1067,13 @@
      "gain": -12
     }
    ],
-   "start": 122.592,
+   "start": 116.788,
    "line": "Olympic distance.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 124.0
+   "end": 118.09
   },
   {
    "id": "g04",
@@ -1086,13 +1086,13 @@
      "gain": -14
     }
    ],
-   "start": 124.0,
+   "start": 118.09,
    "line": "Target ke beech ka gola, ten ring, sirf twelve centimeter ka hota hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 128.515
+   "end": 122.746
   },
   {
    "id": "g05",
@@ -1102,14 +1102,14 @@
     "name": "wind",
     "gain": -30
    },
-   "start": 128.515,
+   "start": 122.746,
    "line": "Aam tirandaaz ko woh ek bindu lagta hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 131.331
+   "end": 125.535
   },
   {
    "id": "g06",
@@ -1126,10 +1126,10 @@
      "gain": -12
     }
    ],
-   "start": 131.331,
+   "start": 125.535,
    "line": "Tumhe? Ek poori thaali.",
    "notes": "",
-   "end": 133.957
+   "end": 127.461
   },
   {
    "id": "g07",
@@ -1142,7 +1142,7 @@
      "gain": -10
     }
    ],
-   "start": 133.957,
+   "start": 127.461,
    "line": "Pehla teer. Ten.",
    "in": {
     "type": "cut"
@@ -1151,7 +1151,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 135.355
+   "end": 128.342
   },
   {
    "id": "g08",
@@ -1169,7 +1169,7 @@
      "gain": -12
     }
    ],
-   "start": 135.355,
+   "start": 128.342,
    "line": "Ten.",
    "in": {
     "type": "cut"
@@ -1178,7 +1178,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 136.033
+   "end": 128.858
   },
   {
    "id": "g09",
@@ -1196,13 +1196,13 @@
      "gain": -12
     }
    ],
-   "start": 136.033,
+   "start": 128.858,
    "line": "Doosra. Ten.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 137.943
+   "end": 130.296
   },
   {
    "id": "g10",
@@ -1224,13 +1224,13 @@
      "gain": -4
     }
    ],
-   "start": 137.943,
+   "start": 130.296,
    "line": "Teesra... pichhle teer ko cheer deta hai.",
    "notes": "",
    "stage": {
     "z": 0.769
    },
-   "end": 141.349
+   "end": 133.247
   },
   {
    "id": "g11",
@@ -1243,13 +1243,13 @@
      "gain": -18
     }
    ],
-   "start": 141.349,
+   "start": 133.247,
    "line": "Coach Mehra der tak chup rehte hain.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 144.191
+   "end": 136.168
   },
   {
    "id": "g12",
@@ -1262,12 +1262,12 @@
      "gain": -12
     }
    ],
-   "start": 144.191,
+   "start": 136.168,
    "line": "National trials. Agle hafte.",
    "params": {
     "say": [
-     144.311,
-     147.271
+     136.288,
+     139.248
     ],
     "who": "coach"
    },
@@ -1275,7 +1275,7 @@
     "type": "cut"
    },
    "notes": "",
-   "end": 147.871
+   "end": 139.848
   },
   {
    "id": "h01",
@@ -1296,10 +1296,10 @@
      "gain": -20
     }
    ],
-   "start": 147.871,
+   "start": 139.848,
    "line": "Lekin asli problem... yahin se shuru hoti hai.",
    "notes": "",
-   "end": 151.667
+   "end": 143.349
   },
   {
    "id": "h02",
@@ -1309,14 +1309,14 @@
     "name": "city",
     "gain": -30
    },
-   "start": 151.667,
+   "start": 143.349,
    "line": "Kabir tumse baat karta hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 153.588
+   "end": 145.233
   },
   {
    "id": "h03",
@@ -1329,7 +1329,7 @@
      "gain": -14
     }
    ],
-   "start": 153.588,
+   "start": 145.233,
    "line": "Tum uske chehre ka har pore dekh rahe ho. Har paseene ki boond.",
    "in": {
     "type": "cut"
@@ -1338,7 +1338,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 158.052
+   "end": 149.284
   },
   {
    "id": "h04",
@@ -1348,12 +1348,12 @@
     "name": "city",
     "gain": -30
    },
-   "start": 158.052,
+   "start": 149.284,
    "line": "Bhai... aise ghoor mat. Darr lagta hai.",
    "params": {
     "say": [
-     158.172,
-     161.643
+     149.404,
+     152.874
     ],
     "who": "kabir"
    },
@@ -1362,7 +1362,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 162.013
+   "end": 153.244
   },
   {
    "id": "h05",
@@ -1389,10 +1389,10 @@
      "gain": -22
     }
    ],
-   "start": 162.013,
+   "start": 153.244,
    "line": "Railway station pe tum ruk jaate ho.",
    "notes": "",
-   "end": 164.35
+   "end": 155.538
   },
   {
    "id": "h06",
@@ -1415,13 +1415,13 @@
      "gain": -14
     }
    ],
-   "start": 164.35,
+   "start": 155.538,
    "line": "Hazaaron chehre. Sab ke sab crystal clear. Ek saath.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 169.147
+   "end": 159.304
   },
   {
    "id": "h07",
@@ -1439,7 +1439,7 @@
      "gain": -12
     }
    ],
-   "start": 169.147,
+   "start": 159.304,
    "line": "Sar mein jaise drill chal rahi ho.",
    "in": {
     "type": "cut"
@@ -1448,7 +1448,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 171.263
+   "end": 161.307
   },
   {
    "id": "h08",
@@ -1458,14 +1458,14 @@
     "name": "murmur",
     "gain": -24
    },
-   "start": 171.263,
+   "start": 161.307,
    "line": "Aur iski ek keemat hai, jo koi nahi batata.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 174.514
+   "end": 164.654
   },
   {
    "id": "i01",
@@ -1482,13 +1482,13 @@
      "gain": -12
     }
    ],
-   "start": 174.514,
+   "start": 164.654,
    "line": "Aam insaan ki aankh mein sirf beech ka ek chhota hissa sharp hota hai.",
    "notes": "",
    "stage": {
     "z": 0.769
    },
-   "end": 178.975
+   "end": 169.113
   },
   {
    "id": "i02",
@@ -1501,13 +1501,13 @@
      "gain": -14
     }
    ],
-   "start": 178.975,
+   "start": 169.113,
    "line": "Haath failaao. Angoothe jitna.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 181.794
+   "end": 171.416
   },
   {
    "id": "i03",
@@ -1520,13 +1520,13 @@
      "gain": -18
     }
    ],
-   "start": 181.794,
+   "start": 171.416,
    "line": "Baaki sab thoda dhundhla.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 183.649
+   "end": 173.149
   },
   {
    "id": "i04",
@@ -1544,13 +1544,13 @@
      "gain": -14
     }
    ],
-   "start": 183.649,
+   "start": 173.149,
    "line": "Aur ye dhundhlapan ek tohfa hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 185.987
+   "end": 175.554
   },
   {
    "id": "i05",
@@ -1563,13 +1563,13 @@
      "gain": -16
     }
    ],
-   "start": 185.987,
+   "start": 175.554,
    "line": "Dimaag ko aaraam milta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 188.03
+   "end": 177.481
   },
   {
    "id": "i06",
@@ -1587,7 +1587,7 @@
      "gain": -16
     }
    ],
-   "start": 188.03,
+   "start": 177.481,
    "line": "Dimaag sharir ka sirf two percent wazan hai... par lagbhag twenty percent energy kha jaata hai.",
    "in": {
     "type": "cut"
@@ -1596,7 +1596,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 194.512
+   "end": 183.417
   },
   {
    "id": "i07",
@@ -1617,13 +1617,13 @@
      "gain": -18
     }
    ],
-   "start": 194.512,
+   "start": 183.417,
    "line": "Tumhare dimaag ko aaraam kabhi nahi milta.",
    "notes": "",
    "stage": {
     "z": 0.769
    },
-   "end": 197.152
+   "end": 186.045
   },
   {
    "id": "i08",
@@ -1636,13 +1636,13 @@
      "gain": -12
     }
    ],
-   "start": 197.152,
+   "start": 186.045,
    "line": "Roz sar dard.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 198.404
+   "end": 187.323
   },
   {
    "id": "i09",
@@ -1669,7 +1669,7 @@
      "gain": -18
     }
    ],
-   "start": 198.404,
+   "start": 187.323,
    "line": "Tum kaala chashma pehen ke ghoomte ho.",
    "in": {
     "type": "cut"
@@ -1678,7 +1678,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 200.7
+   "end": 189.595
   },
   {
    "id": "i10",
@@ -1688,14 +1688,14 @@
     "name": "city",
     "gain": -30
    },
-   "start": 200.7,
+   "start": 189.595,
    "line": "Logon ki aankhon mein nahi dekhte.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 202.84
+   "end": 191.705
   },
   {
    "id": "i11",
@@ -1712,13 +1712,13 @@
      "gain": -14
     }
    ],
-   "start": 202.84,
+   "start": 191.705,
    "line": "Log tumhe ghamandi samajhte hain.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 205.476
+   "end": 194.247
   },
   {
    "id": "i12",
@@ -1735,13 +1735,13 @@
     "name": "murmur",
     "gain": -22
    },
-   "start": 205.476,
+   "start": 194.247,
    "line": "Aur sabse bada dushman? Bheed.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 208.261
+   "end": 196.558
   },
   {
    "id": "i13",
@@ -1759,13 +1759,13 @@
      "gain": -16
     }
    ],
-   "start": 208.261,
+   "start": 196.558,
    "line": "Agle hafte Dussehra ka mela hai. Fifty thousand log.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 212.853
+   "end": 201.289
   },
   {
    "id": "j01",
@@ -1791,10 +1791,10 @@
      "gain": -18
     }
    ],
-   "start": 212.853,
+   "start": 201.289,
    "line": "Bas ek insaan hai jo tumhe ajeeb nahi samajhta.",
    "notes": "",
-   "end": 216.169
+   "end": 204.596
   },
   {
    "id": "j02",
@@ -1807,13 +1807,13 @@
      "gain": -12
     }
    ],
-   "start": 216.169,
+   "start": 204.596,
    "line": "Chhutki. Tumhari saat saal ki behen.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 219.342
+   "end": 207.179
   },
   {
    "id": "j03",
@@ -1836,7 +1836,7 @@
      "gain": -16
     }
    ],
-   "start": 219.342,
+   "start": 207.179,
    "line": "Har subah woh blue pen se apne haath pe ek smiley banaati hai.",
    "in": {
     "type": "cut"
@@ -1845,7 +1845,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 223.315
+   "end": 211.276
   },
   {
    "id": "j04",
@@ -1855,12 +1855,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 223.315,
+   "start": 211.276,
    "line": "Ye lucky hai, bhaiya.",
    "params": {
     "say": [
-     223.435,
-     224.945
+     211.396,
+     212.905
     ],
     "who": "chhutki"
    },
@@ -1869,7 +1869,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 225.545
+   "end": 213.505
   },
   {
    "id": "j05",
@@ -1879,14 +1879,14 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 225.545,
+   "start": 213.505,
    "line": "Ek din woh poochhti hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 227.278
+   "end": 215.285
   },
   {
    "id": "j06",
@@ -1896,12 +1896,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 227.278,
+   "start": 215.285,
    "line": "Bhaiya, tum meri aankhon mein kya dekhte ho?",
    "params": {
     "say": [
-     227.398,
-     230.172
+     215.405,
+     218.179
     ],
     "who": "chhutki"
    },
@@ -1910,7 +1910,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 230.772
+   "end": 218.779
   },
   {
    "id": "j07",
@@ -1923,13 +1923,13 @@
      "gain": -18
     }
    ],
-   "start": 230.772,
+   "start": 218.779,
    "line": "Tum muskuraate ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 232.12
+   "end": 220.16
   },
   {
    "id": "j08",
@@ -1939,12 +1939,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 232.12,
+   "start": 220.16,
    "line": "Ek bahut chhota sa... chor.",
    "params": {
     "say": [
-     232.24,
-     234.784
+     220.28,
+     222.824
     ],
     "who": "arjun"
    },
@@ -1953,7 +1953,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 235.134
+   "end": 223.174
   },
   {
    "id": "j09",
@@ -1963,14 +1963,14 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 235.134,
+   "start": 223.174,
    "line": "Aur tum use ek cheez sikhaate ho.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 237.638
+   "end": 225.751
   },
   {
    "id": "j10",
@@ -1980,12 +1980,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 237.638,
+   "start": 225.751,
    "line": "Kabhi bheed mein kho jaao, toh bhaagna mat.",
    "params": {
     "say": [
-     237.758,
-     240.339
+     225.871,
+     228.452
     ],
     "who": "arjun"
    },
@@ -1994,7 +1994,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 240.609
+   "end": 228.722
   },
   {
    "id": "j11",
@@ -2011,12 +2011,12 @@
      "gain": -16
     }
    ],
-   "start": 240.609,
+   "start": 228.722,
    "line": "Wahin ruk jaana. Haath upar. Do baar hilaana.",
    "params": {
     "say": [
-     240.729,
-     245.107
+     228.842,
+     233.22
     ],
     "who": "arjun"
    },
@@ -2027,7 +2027,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 245.427
+   "end": 233.54
   },
   {
    "id": "j12",
@@ -2037,14 +2037,14 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 245.427,
+   "start": 233.54,
    "line": "Woh hasti hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 246.703
+   "end": 234.846
   },
   {
    "id": "j13",
@@ -2054,12 +2054,12 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 246.703,
+   "start": 234.846,
    "line": "Main kabhi nahi khoungi.",
    "params": {
     "say": [
-     246.823,
-     248.345
+     234.966,
+     236.488
     ],
     "who": "chhutki"
    },
@@ -2068,7 +2068,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 248.945
+   "end": 237.088
   },
   {
    "id": "j14",
@@ -2082,11 +2082,11 @@
     "name": "roomtone",
     "gain": -30
    },
-   "start": 248.945,
+   "start": 237.088,
    "line": "Phir tum use dadi wali kahani sunaate ho.",
    "sfx": [],
    "notes": "",
-   "end": 251.718
+   "end": 239.942
   },
   {
    "id": "j15",
@@ -2103,17 +2103,17 @@
      "gain": -18
     }
    ],
-   "start": 251.718,
+   "start": 239.942,
    "line": "Guru Drona ne Arjun se poochha, kya dikh raha hai?",
    "params": {
     "say": [
-     251.838,
-     254.951
+     240.062,
+     243.174
     ],
     "who": "arjun"
    },
    "notes": "",
-   "end": 255.271
+   "end": 243.494
   },
   {
    "id": "j16",
@@ -2126,12 +2126,12 @@
      "gain": -14
     }
    ],
-   "start": 255.271,
+   "start": 243.494,
    "line": "Arjun bola, sirf chidiya ki aankh.",
    "params": {
     "say": [
-     255.391,
-     257.972
+     243.614,
+     246.195
     ],
     "who": "arjun"
    },
@@ -2139,7 +2139,7 @@
     "type": "cut"
    },
    "notes": "",
-   "end": 258.322
+   "end": 246.545
   },
   {
    "id": "j17",
@@ -2149,18 +2149,18 @@
     "type": "fade",
     "dur": 0.5
    },
-   "start": 258.322,
+   "start": 246.545,
    "line": "Sab kuch mat dekho, Chhutki. Bas ek cheez dekho.",
    "params": {
     "say": [
-     258.442,
-     262.984
+     246.665,
+     251.208
     ],
     "who": "arjun"
    },
    "sfx": [],
    "notes": "",
-   "end": 261.321
+   "end": 249.544
   },
   {
    "id": "j18",
@@ -2173,12 +2173,12 @@
      "gain": -18
     }
    ],
-   "start": 261.321,
+   "start": 249.544,
    "line": "Bas ek cheez dekho.",
    "params": {
     "say": [
-     258.442,
-     262.984
+     246.665,
+     251.208
     ],
     "who": "arjun"
    },
@@ -2186,7 +2186,7 @@
     "type": "cut"
    },
    "notes": "",
-   "end": 263.544
+   "end": 251.768
   },
   {
    "id": "k01",
@@ -2207,10 +2207,10 @@
      "gain": -14
     }
    ],
-   "start": 263.544,
+   "start": 251.768,
    "line": "Dussehra. Shaam ke chhe bajkar twenty minute.",
    "notes": "",
-   "end": 267.102
+   "end": 254.771
   },
   {
    "id": "k02",
@@ -2220,14 +2220,14 @@
     "name": "murmur",
     "gain": -20
    },
-   "start": 267.102,
+   "start": 254.771,
    "line": "Mela ground ke us paar stadium hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 269.555
+   "end": 257.205
   },
   {
    "id": "k03",
@@ -2250,13 +2250,13 @@
      "gain": -14
     }
    ],
-   "start": 269.555,
+   "start": 257.205,
    "line": "Saat baje tumhara trial final hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 272.057
+   "end": 259.638
   },
   {
    "id": "k04",
@@ -2266,14 +2266,14 @@
     "name": "murmur",
     "gain": -20
    },
-   "start": 272.057,
+   "start": 259.638,
    "line": "Chhutki tumhara haath pakde chal rahi hai.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 274.601
+   "end": 262.255
   },
   {
    "id": "k05",
@@ -2295,13 +2295,13 @@
      "gain": -16
     }
    ],
-   "start": 274.601,
+   "start": 262.255,
    "line": "Raavan ke putle mein aag lagti hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 276.866
+   "end": 264.495
   },
   {
    "id": "k06",
@@ -2329,13 +2329,13 @@
      "gain": -14
     }
    ],
-   "start": 276.866,
+   "start": 264.495,
    "line": "Pataakhe. Shor.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 278.81
+   "end": 265.881
   },
   {
    "id": "k07",
@@ -2352,13 +2352,13 @@
     "name": "murmur",
     "gain": -14
    },
-   "start": 278.81,
+   "start": 265.881,
    "line": "Bheed ek lehar ki tarah aage badhti hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 281.541
+   "end": 268.552
   },
   {
    "id": "k08",
@@ -2376,7 +2376,7 @@
      "gain": -8
     }
    ],
-   "start": 281.541,
+   "start": 268.552,
    "line": "Aur tumhara haath... khaali ho jaata hai.",
    "in": {
     "type": "cut"
@@ -2385,7 +2385,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 284.846
+   "end": 271.639
   },
   {
    "id": "k09",
@@ -2395,12 +2395,12 @@
     "name": "murmur",
     "gain": -16
    },
-   "start": 284.846,
+   "start": 271.639,
    "line": "Chhutki? Chhutki!",
    "params": {
     "say": [
-     284.966,
-     287.314
+     271.759,
+     274.108
     ],
     "who": "arjun"
    },
@@ -2409,7 +2409,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 287.664
+   "end": 274.458
   },
   {
    "id": "k10",
@@ -2431,13 +2431,13 @@
      "gain": -12
     }
    ],
-   "start": 287.664,
+   "start": 274.458,
    "line": "Tum chaaron taraf dekhte ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 289.471
+   "end": 276.223
   },
   {
    "id": "k11",
@@ -2460,13 +2460,13 @@
      "gain": -10
     }
    ],
-   "start": 289.471,
+   "start": 276.223,
    "line": "Fifty thousand chehre. Har chehra sharp.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 292.884
+   "end": 279.119
   },
   {
    "id": "k12",
@@ -2494,13 +2494,13 @@
      "gain": -8
     }
    ],
-   "start": 292.884,
+   "start": 279.119,
    "line": "Har pore. Har jhumka. Har aansu. Sab ek saath.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 298.399
+   "end": 282.97
   },
   {
    "id": "k13",
@@ -2518,13 +2518,13 @@
      "gain": -10
     }
    ],
-   "start": 298.399,
+   "start": 282.97,
    "line": "Dimaag jaise jal raha ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 300.216
+   "end": 284.836
   },
   {
    "id": "k14",
@@ -2537,13 +2537,13 @@
      "gain": -6
     }
    ],
-   "start": 300.216,
+   "start": 284.836,
    "line": "Aankhon ke aage safedi chhaa jaati hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 302.729
+   "end": 287.269
   },
   {
    "id": "k15",
@@ -2561,13 +2561,13 @@
      "gain": -10
     }
    ],
-   "start": 302.729,
+   "start": 287.269,
    "line": "Ye power kaafi nahi hai. Ye power... hi problem hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 308.164
+   "end": 291.639
   },
   {
    "id": "k16",
@@ -2589,10 +2589,10 @@
      "gain": -8
     }
    ],
-   "start": 308.164,
+   "start": 291.639,
    "line": "Phone bajta hai. Coach Mehra.",
    "notes": "",
-   "end": 311.285
+   "end": 294.856
   },
   {
    "id": "k17",
@@ -2605,12 +2605,12 @@
      "gain": -14
     }
    ],
-   "start": 311.285,
+   "start": 294.856,
    "line": "Arjun! Forty minute! Ye mauka zindagi mein ek baar aata hai!",
    "params": {
     "say": [
-     311.405,
-     316.992
+     294.976,
+     300.563
     ],
     "who": "coachph"
    },
@@ -2621,7 +2621,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 317.612
+   "end": 301.183
   },
   {
    "id": "k18",
@@ -2644,7 +2644,7 @@
      "gain": -12
     }
    ],
-   "start": 317.612,
+   "start": 301.183,
    "line": "Teen saal ki mehnat. Ek trial. Ek sapna.",
    "in": {
     "type": "cut"
@@ -2653,7 +2653,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 321.981
+   "end": 304.486
   },
   {
    "id": "k19",
@@ -2666,13 +2666,13 @@
      "gain": -12
     }
    ],
-   "start": 321.981,
+   "start": 304.486,
    "line": "Aur kahin is bheed mein, ek chhota sa haath.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 324.867
+   "end": 307.265
   },
   {
    "id": "k20",
@@ -2685,13 +2685,13 @@
      "gain": -14
     }
    ],
-   "start": 324.867,
+   "start": 307.265,
    "line": "Gold... ya Chhutki?",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 327.339
+   "end": 309.483
   },
   {
    "id": "k21",
@@ -2704,13 +2704,13 @@
      "gain": -8
     }
    ],
-   "start": 327.339,
+   "start": 309.483,
    "line": "Tum phone kaat dete ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 329.01
+   "end": 311.087
   },
   {
    "id": "k22",
@@ -2723,13 +2723,13 @@
      "gain": -14
     }
    ],
-   "start": 329.01,
+   "start": 311.087,
    "line": "Aankhein band karte ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 330.595
+   "end": 312.572
   },
   {
    "id": "k23",
@@ -2742,13 +2742,13 @@
      "gain": -12
     }
    ],
-   "start": 330.595,
+   "start": 312.572,
    "line": "Saans. Ek. Do.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 333.7
+   "end": 314.638
   },
   {
    "id": "k24",
@@ -2765,10 +2765,10 @@
      "gain": -12
     }
    ],
-   "start": 333.7,
+   "start": 314.638,
    "line": "Sab kuch mat dekho. Bas ek cheez dekho.",
    "notes": "",
-   "end": 338.704
+   "end": 319.642
   },
   {
    "id": "k25",
@@ -2785,10 +2785,10 @@
      "gain": -8
     }
    ],
-   "start": 338.704,
+   "start": 319.642,
    "line": "Aankhein kholte ho.",
    "notes": "",
-   "end": 340.133
+   "end": 320.966
   },
   {
    "id": "k26",
@@ -2801,13 +2801,13 @@
      "gain": -12
     }
    ],
-   "start": 340.133,
+   "start": 320.966,
    "line": "Ab tum chehre nahi dekh rahe. Sirf haath.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 343.535
+   "end": 323.797
   },
   {
    "id": "k27",
@@ -2825,13 +2825,13 @@
      "gain": -12
     }
    ],
-   "start": 343.535,
+   "start": 323.797,
    "line": "Chhote haath. Upar uthe hue. Do baar hilte hue.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 348.227
+   "end": 327.412
   },
   {
    "id": "k28",
@@ -2849,13 +2849,13 @@
      "gain": -10
     }
    ],
-   "start": 348.227,
+   "start": 327.412,
    "line": "Three hundred meter door. Jhoole ke paas.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 351.597
+   "end": 330.245
   },
   {
    "id": "k29",
@@ -2872,10 +2872,10 @@
      "gain": -8
     }
    ],
-   "start": 351.597,
+   "start": 330.245,
    "line": "Ek haath. Us pe... ek blue smiley.",
    "notes": "",
-   "end": 355.579
+   "end": 333.27
   },
   {
    "id": "k30",
@@ -2908,13 +2908,13 @@
      "gain": -12
     }
    ],
-   "start": 355.579,
+   "start": 333.27,
    "line": "Tum bhaagte ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 356.873
+   "end": 334.453
   },
   {
    "id": "k31",
@@ -2924,7 +2924,7 @@
     "name": "murmur",
     "gain": -22
    },
-   "start": 356.873,
+   "start": 334.453,
    "line": "Woh wahin khadi hai. Gubbaare wale chacha ka kurta pakde.",
    "in": {
     "type": "cut"
@@ -2934,7 +2934,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 361.4
+   "end": 338.213
   },
   {
    "id": "k32",
@@ -2944,12 +2944,12 @@
     "name": "murmur",
     "gain": -22
    },
-   "start": 361.4,
+   "start": 338.213,
    "line": "Bhaiya! Main ruki rahi! Do baar hilaaya!",
    "params": {
     "say": [
-     361.52,
-     365.778
+     338.333,
+     342.592
     ],
     "who": "chhutki"
    },
@@ -2958,7 +2958,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 366.378
+   "end": 343.192
   },
   {
    "id": "k33",
@@ -2976,13 +2976,13 @@
      "gain": -14
     }
    ],
-   "start": 366.378,
+   "start": 343.192,
    "line": "Tum use utha lete ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 368.112
+   "end": 344.882
   },
   {
    "id": "k34",
@@ -2995,7 +2995,7 @@
      "gain": -12
     }
    ],
-   "start": 368.112,
+   "start": 344.882,
    "line": "Aas paas log taali bajaate hain.",
    "in": {
     "type": "cut"
@@ -3004,7 +3004,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 370.742
+   "end": 347.499
   },
   {
    "id": "k35",
@@ -3017,13 +3017,13 @@
      "gain": -16
     }
    ],
-   "start": 370.742,
+   "start": 347.499,
    "line": "Chacha ek gubbaara free mein de dete hain.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 373.802
+   "end": 350.396
   },
   {
    "id": "k36",
@@ -3040,7 +3040,7 @@
     "name": "wind",
     "gain": -28
    },
-   "start": 373.802,
+   "start": 350.396,
    "line": "Saat bajkar paanch minute. Trial... nikal gaya.",
    "in": {
     "type": "cut"
@@ -3049,7 +3049,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 378.323
+   "end": 354.274
   },
   {
    "id": "k37",
@@ -3067,13 +3067,13 @@
      "gain": -8
     }
    ],
-   "start": 378.323,
+   "start": 354.274,
    "line": "Phone phir bajta hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 379.9
+   "end": 355.891
   },
   {
    "id": "k38",
@@ -3083,12 +3083,12 @@
     "name": "wind",
     "gain": -28
    },
-   "start": 379.9,
+   "start": 355.891,
    "line": "Trial miss kar diya?",
    "params": {
     "say": [
-     380.02,
-     381.086
+     356.011,
+     357.077
     ],
     "who": "coachph"
    },
@@ -3100,7 +3100,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 381.706
+   "end": 357.697
   },
   {
    "id": "k39",
@@ -3110,12 +3110,12 @@
     "name": "murmur",
     "gain": -26
    },
-   "start": 381.706,
+   "start": 357.697,
    "line": "Haan, sir.",
    "params": {
     "say": [
-     381.826,
-     382.901
+     357.817,
+     358.892
     ],
     "who": "arjun"
    },
@@ -3124,7 +3124,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 383.271
+   "end": 359.262
   },
   {
    "id": "k40",
@@ -3141,13 +3141,13 @@
      "gain": -24
     }
    ],
-   "start": 383.271,
+   "start": 359.262,
    "line": "Lambi khamoshi.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 385.118
+   "end": 361.14
   },
   {
    "id": "k41",
@@ -3157,12 +3157,12 @@
     "name": "wind",
     "gain": -28
    },
-   "start": 385.118,
+   "start": 361.14,
    "line": "Trials har saal aate hain, Arjun. Behen... ek hi hai.",
    "params": {
     "say": [
-     385.238,
-     390.739
+     361.26,
+     366.761
     ],
     "who": "coachph"
    },
@@ -3171,7 +3171,7 @@
    },
    "sfx": [],
    "notes": "",
-   "end": 391.479
+   "end": 367.501
   },
   {
    "id": "k42",
@@ -3181,14 +3181,14 @@
     "name": "murmur",
     "gain": -26
    },
-   "start": 391.479,
+   "start": 367.501,
    "line": "Tum Chhutki ki taraf dekhte ho.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 393.472
+   "end": 369.439
   },
   {
    "id": "k43",
@@ -3201,13 +3201,13 @@
      "gain": -16
     }
    ],
-   "start": 393.472,
+   "start": 369.439,
    "line": "Aur pehli baar... tumhe koi pore nahi dikhta.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 396.947
+   "end": 372.617
   },
   {
    "id": "k44",
@@ -3217,14 +3217,14 @@
     "name": "murmur",
     "gain": -26
    },
-   "start": 396.947,
+   "start": 372.617,
    "line": "Koi daag nahi. Bas uski muskaan.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 400.139
+   "end": 375.211
   },
   {
    "id": "k45",
@@ -3234,14 +3234,14 @@
     "name": "murmur",
     "gain": -26
    },
-   "start": 400.139,
+   "start": 375.211,
    "line": "Kyunki tumne seekh liya.",
    "in": {
     "type": "cut"
    },
    "sfx": [],
    "notes": "",
-   "end": 401.819
+   "end": 376.933
   },
   {
    "id": "k46",
@@ -3259,13 +3259,13 @@
      "gain": -20
     }
    ],
-   "start": 401.819,
+   "start": 376.933,
    "line": "Sab kuch mat dekho. Bas ek cheez.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 405.484
+   "end": 380.698
   },
   {
    "id": "l01",
@@ -3282,10 +3282,10 @@
      "gain": -12
     }
    ],
-   "start": 405.484,
+   "start": 380.698,
    "line": "Par kya ye sach ho sakta hai?",
    "notes": "",
-   "end": 407.432
+   "end": 382.506
   },
   {
    "id": "l02",
@@ -3303,13 +3303,13 @@
      "gain": -12
     }
    ],
-   "start": 407.432,
+   "start": 382.506,
    "line": "Eagle ki nazar insaan se lagbhag do se teen guna tez maani jaati hai.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 411.78
+   "end": 386.88
   },
   {
    "id": "l03",
@@ -3327,7 +3327,7 @@
      "gain": -12
     }
    ],
-   "start": 411.78,
+   "start": 386.88,
    "line": "Uski har aankh mein ek nahi, do fovea hote hain.",
    "in": {
     "type": "cut"
@@ -3336,7 +3336,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 415.514
+   "end": 390.639
   },
   {
    "id": "l04",
@@ -3349,13 +3349,13 @@
      "gain": -14
     }
    ],
-   "start": 415.514,
+   "start": 390.639,
    "line": "Wahi sabse sharp hissa.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 417.4
+   "end": 392.574
   },
   {
    "id": "l05",
@@ -3368,13 +3368,13 @@
      "gain": -12
     }
    ],
-   "start": 417.4,
+   "start": 392.574,
    "line": "Lekin das guna?",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 418.767
+   "end": 393.833
   },
   {
    "id": "l06",
@@ -3392,7 +3392,7 @@
      "gain": -12
     }
    ],
-   "start": 418.767,
+   "start": 393.833,
    "line": "Physics kehti hai, itni sharp nazar ke liye aankh aur pupil kaafi bade hone chahiye.",
    "in": {
     "type": "cut"
@@ -3401,7 +3401,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 423.882
+   "end": 398.918
   },
   {
    "id": "l07",
@@ -3414,7 +3414,7 @@
      "gain": -14
     }
    ],
-   "start": 423.882,
+   "start": 398.918,
    "line": "Aur dimaag ka filter? Woh bilkul real hai.",
    "in": {
     "type": "cut"
@@ -3423,7 +3423,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 427.397
+   "end": 401.856
   },
   {
    "id": "l08",
@@ -3436,13 +3436,13 @@
      "gain": -12
     }
    ],
-   "start": 427.397,
+   "start": 401.856,
    "line": "1999 mein Simons aur Chabris ne ek experiment kiya.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 431.599
+   "end": 406.188
   },
   {
    "id": "l09",
@@ -3465,7 +3465,7 @@
      "gain": -16
     }
    ],
-   "start": 431.599,
+   "start": 406.188,
    "line": "Log basketball passes gin rahe the.",
    "in": {
     "type": "cut"
@@ -3474,7 +3474,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 434.145
+   "end": 408.719
   },
   {
    "id": "l10",
@@ -3492,13 +3492,13 @@
      "gain": -14
     }
    ],
-   "start": 434.145,
+   "start": 408.719,
    "line": "Beech mein ek insaan gorilla suit pehen ke nikla.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 437.295
+   "end": 411.853
   },
   {
    "id": "l11",
@@ -3511,7 +3511,7 @@
      "gain": -16
     }
    ],
-   "start": 437.295,
+   "start": 411.853,
    "line": "Lagbhag aadhe logon ne... use dekha hi nahi.",
    "in": {
     "type": "cut"
@@ -3520,7 +3520,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 440.986
+   "end": 415.149
   },
   {
    "id": "l12",
@@ -3533,13 +3533,13 @@
      "gain": -14
     }
    ],
-   "start": 440.986,
+   "start": 415.149,
    "line": "Dimaag wahi dekhta hai, jis pe dhyaan ho.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 443.893
+   "end": 418.141
   },
   {
    "id": "l13",
@@ -3552,13 +3552,13 @@
      "gain": -16
     }
    ],
-   "start": 443.893,
+   "start": 418.141,
    "line": "Toh kya hamara dimaag kabhi itni nazar sambhaal paayega?",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 447.415
+   "end": 421.76
   },
   {
    "id": "m01",
@@ -3572,11 +3572,11 @@
     "name": "wind",
     "gain": -30
    },
-   "start": 447.415,
+   "start": 421.76,
    "line": "Us raat tum chhat pe chaand dekh rahe the.",
    "sfx": [],
    "notes": "",
-   "end": 449.94
+   "end": 424.247
   },
   {
    "id": "m02",
@@ -3594,13 +3594,13 @@
      "gain": -10
     }
    ],
-   "start": 449.94,
+   "start": 424.247,
    "line": "Aur ek crater ke kinaare... kuch hila.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 453.131
+   "end": 427.037
   },
   {
    "id": "m03",
@@ -3613,13 +3613,13 @@
      "gain": -6
     }
    ],
-   "start": 453.131,
+   "start": 427.037,
    "line": "Jo hilna nahi chahiye tha.",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 455.328
+   "end": 429.283
   },
   {
    "id": "m04",
@@ -3636,10 +3636,10 @@
      "gain": -14
     }
    ],
-   "start": 455.328,
+   "start": 429.283,
    "line": "Tum kya sochte ho?",
    "notes": "",
-   "end": 456.727
+   "end": 430.607
   },
   {
    "id": "m05",
@@ -3657,7 +3657,7 @@
      "gain": -14
     }
    ],
-   "start": 456.727,
+   "start": 430.607,
    "line": "Comments mein batao, aur batao agla superpower kaunsa ho.",
    "in": {
     "type": "cut"
@@ -3666,7 +3666,7 @@
    "stage": {
     "z": 0.769
    },
-   "end": 460.46
+   "end": 434.344
   },
   {
    "id": "m06",
@@ -3684,13 +3684,13 @@
      "gain": -12
     }
    ],
-   "start": 460.46,
+   "start": 434.344,
    "line": "Like karo, aur follow karo Part Two ke liye",
    "in": {
     "type": "cut"
    },
    "notes": "",
-   "end": 465.041
+   "end": 439.003
   }
  ],
  "music": [
@@ -3698,163 +3698,163 @@
    "start": 0.0,
    "mood": "wonder",
    "intensity": 0.35,
-   "end": 37.002
+   "end": 35.165
   },
   {
-   "start": 37.002,
+   "start": 35.165,
    "mood": "playful",
    "intensity": 0.35,
-   "end": 64.058
+   "end": 62.03
   },
   {
-   "start": 64.058,
+   "start": 62.03,
    "mood": "mystery",
    "intensity": 0.45,
-   "end": 78.749
+   "end": 76.135
   },
   {
-   "start": 78.749,
+   "start": 76.135,
    "mood": "playful",
    "intensity": 0.5,
-   "end": 91.736
+   "end": 88.073
   },
   {
-   "start": 91.736,
+   "start": 88.073,
    "mood": "hopeful",
    "intensity": 0.6,
-   "end": 110.624
+   "end": 105.563
   },
   {
-   "start": 110.624,
+   "start": 105.563,
    "mood": "wonder",
    "intensity": 0.3,
-   "end": 117.26
+   "end": 111.501
   },
   {
-   "start": 117.26,
+   "start": 111.501,
    "mood": "triumph",
    "intensity": 0.55,
-   "end": 147.871
+   "end": 139.848
   },
   {
-   "start": 147.871,
+   "start": 139.848,
    "mood": "dark",
    "intensity": 0.4,
-   "end": 162.013
+   "end": 153.244
   },
   {
-   "start": 162.013,
+   "start": 153.244,
    "mood": "tension",
    "intensity": 0.6,
-   "end": 174.514
+   "end": 164.654
   },
   {
-   "start": 174.514,
+   "start": 164.654,
    "mood": "mystery",
    "intensity": 0.3,
-   "end": 194.512
+   "end": 183.417
   },
   {
-   "start": 194.512,
+   "start": 183.417,
    "mood": "sad",
    "intensity": 0.35,
-   "end": 205.476
+   "end": 194.247
   },
   {
-   "start": 205.476,
+   "start": 194.247,
    "mood": "dark",
    "intensity": 0.5,
-   "end": 212.853
+   "end": 201.289
   },
   {
-   "start": 212.853,
+   "start": 201.289,
    "mood": "calm",
    "intensity": 0.35,
-   "end": 248.945
+   "end": 237.088
   },
   {
-   "start": 248.945,
+   "start": 237.088,
    "mood": "wonder",
    "intensity": 0.3,
-   "end": 263.544
+   "end": 251.768
   },
   {
-   "start": 263.544,
+   "start": 251.768,
    "mood": "hopeful",
    "intensity": 0.45,
-   "end": 274.601
+   "end": 262.255
   },
   {
-   "start": 274.601,
+   "start": 262.255,
    "mood": "action",
    "intensity": 0.7,
-   "end": 281.541
+   "end": 268.552
   },
   {
-   "start": 281.541,
+   "start": 268.552,
    "mood": "tension",
    "intensity": 0.85,
-   "end": 302.729
+   "end": 287.269
   },
   {
-   "start": 302.729,
+   "start": 287.269,
    "mood": "dark",
    "intensity": 0.4,
-   "end": 308.164
+   "end": 291.639
   },
   {
-   "start": 308.164,
+   "start": 291.639,
    "mood": "tension",
    "intensity": 0.65,
-   "end": 329.01
+   "end": 311.087
   },
   {
-   "start": 329.01,
+   "start": 311.087,
    "mood": "calm",
    "intensity": 0.2,
-   "end": 338.704
+   "end": 319.642
   },
   {
-   "start": 338.704,
+   "start": 319.642,
    "mood": "epic",
    "intensity": 0.7,
-   "end": 356.873
+   "end": 334.453
   },
   {
-   "start": 356.873,
+   "start": 334.453,
    "mood": "triumph",
    "intensity": 0.5,
-   "end": 373.802
+   "end": 350.396
   },
   {
-   "start": 373.802,
+   "start": 350.396,
    "mood": "sad",
    "intensity": 0.35,
-   "end": 385.118
+   "end": 361.14
   },
   {
-   "start": 385.118,
+   "start": 361.14,
    "mood": "hopeful",
    "intensity": 0.45,
-   "end": 405.484
+   "end": 380.698
   },
   {
-   "start": 405.484,
+   "start": 380.698,
    "mood": "mystery",
    "intensity": 0.35,
-   "end": 447.415
+   "end": 421.76
   },
   {
-   "start": 447.415,
+   "start": 421.76,
    "mood": "dark",
    "intensity": 0.5,
-   "end": 455.328
+   "end": 429.283
   },
   {
-   "start": 455.328,
+   "start": 429.283,
    "mood": "mystery",
    "intensity": 0.35,
-   "end": 465.041
+   "end": 439.003
   }
  ],
  "sfx": []

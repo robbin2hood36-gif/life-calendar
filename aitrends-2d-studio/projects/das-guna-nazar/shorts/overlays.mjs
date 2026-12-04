@@ -16,6 +16,7 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;font-family
 const shots = [
   ['pill1', `<div class="pill">PART 1/3</div>`], ['pill2', `<div class="pill">PART 2/3</div>`], ['pill3', `<div class="pill">PART 3/3</div>`],
   ['end1', `<div class="dim"></div><div class="card"><div class="l1">AAGE KYA HUA?</div><div class="l2">PART 2/3 DEKHO</div><div class="btn">+ FOLLOW KARO</div></div>`],
+  ['endc', `<div class="dim"></div><div class="card"><div class="l1">POORI KAHANI DEKHO</div><div class="l2">PART 1 SE</div><div class="btn">+ FOLLOW KARO</div></div>`],
   ['end2', `<div class="dim"></div><div class="card"><div class="l1">AAGE KYA HUA?</div><div class="l2">PART 3/3 DEKHO</div><div class="btn">+ FOLLOW KARO</div></div>`],
 ];
 const b = await chromium.launch({ ...(require('fs').existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {}), args: ['--allow-file-access-from-files'] }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });

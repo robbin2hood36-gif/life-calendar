@@ -3,8 +3,9 @@
  "voices": {
   "nar": {
    "voice": "hi-IN-MadhurNeural",
-   "rate": "+20%",
-   "pitch": "+4Hz"
+   "rate": "+16%",
+   "pitch": "+2Hz",
+   "flow": true
   },
   "arjun": {
    "voice": "ur-IN-SalmanNeural",
@@ -1001,5 +1002,7 @@
    "en": "Like karo, aur follow karo Part Two ke liye",
    "pause": 0.17
   }
- ]
+ ],
+ "flowBreak": 0.3,
+ "flowMax": 4
 }
