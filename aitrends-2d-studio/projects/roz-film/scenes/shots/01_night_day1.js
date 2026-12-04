@@ -1,7 +1,7 @@
 // shots/01_night_day1.js — A: the night before (plan + "Kal se... sab badlega"), B: Day 1 high.
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, linGrad } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, hand, sticky, person, head, ARMS, pushup, dayLabel, paper, cam, blinkAt } from '../lib/toon.js';
+import { LINE, shape, ell, box, stroke, hand, sticky, person, head, ARMS, pushup, dayLabel, paper, cam, blinkAt, armsTo } from '../lib/toon.js';
 import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windowAt, notebook } from '../lib/sets.js';
 import { talkFor, insertArm, partial, birds, speedLines, dustPuff, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
@@ -36,8 +36,8 @@ registerShot('a02', { draw(g, t, info) {
 registerShot('a03', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.12, y0: 40, y1: -10, x0: 20, x1: -20 });
   const tk = talkFor(info.globalT, 'd01');
-  const fist = info.globalT > (E.words.find(w => w.lid === 'd01' && w.word.startsWith('badlega'))?.start ?? 1e9);
-  const arms = fist ? { l: [0.35, 1.5], r: [0.6, 2.6] } : ARMS.front;   // fist pump on 'badlega'
+  const tf = (E.words.find(w => w.lid === 'd01' && w.word.startsWith('badlega'))?.start ?? 1e9) - (info.globalT - t);
+  const arms = armsTo(t, tf - 0.1, ARMS.front, { l: [0.35, 1.5], r: [0.6, 2.6], lh: 'open', rh: 'fist' }, 0.28);   // fist pump on 'badlega'
   deskFront(g, t, c, { time: 'night', expr: tk > 0 ? 'determined' : (t > 2.2 ? 'smile' : 'determined'), talk: tk, arms, blink: blinkAt(t, 3.2, 1.1), lampOn: true,
     front: (g) => { box(g, 1180, 790, 300, 120, '#ece6dc', { r: 6, t, seed: 3 }); stroke(g, [[1200, 830], [1440, 828]], alpha(LINE, 0.5), 3, { t }); stroke(g, [[1200, 860], [1380, 858]], alpha(LINE, 0.5), 3, { t }); } });
   FX.dust(g, t, { count: 30, color: '#ffe7b8', a: 0.3 });
@@ -72,7 +72,7 @@ registerShot('b02', { draw(g, t, info) {
   const c = { ...cam(t, info.dur, { z0: 1.12, z1: 1.2, x0: -260, x1: -230, y0: 40, y1: 20 }), x: -250 + sh[0], y: 30 + sh[1] };
   room(g, t, c, { time: 'dawn', notes: [], extra: (g) => {
     if (t < 0.15) burrito(g, 170, 640, 1, t, { expr: 'surprised' });
-    else { const jy = -Math.sin(Math.PI * clamp(up)) * 160; person(g, { x: lerp(300, 560, ease.out(up)), y: GY + 20 + jy, s: 1.1, t, expr: tk > 0 ? 'big' : 'big', talk: tk, arms: ARMS.cheer, lean: (1 - clamp(up)) * -0.25 });
+    else { const jy = -Math.sin(Math.PI * clamp(up)) * 160; const sqz = t < 0.3 ? -Math.sin(Math.PI * clamp(up / 0.4)) * 0.9 : t > 0.55 ? Math.exp(-(t - 0.55) * 9) * Math.cos((t - 0.55) * 22) * 1.1 : 0; person(g, { x: lerp(300, 560, ease.out(up)), y: GY + 20 + jy, s: 1.1, t, squash: sqz, expr: tk > 0 ? 'big' : 'big', talk: tk, arms: ARMS.cheer, lean: (1 - clamp(up)) * -0.25 });
       shape(g, [[60, 640], [360, 600 - 60 * clamp(up)], [560, 660], [700, 720], [60, 720]], { fill: '#6f7bc9', t, seed: 9, lw: 5 }); }
   } });
   if (t > 0.2 && t < 0.9) speedLines(g, t, 900, 500, { a: 0.4 });
@@ -93,7 +93,7 @@ registerShot('b03', { draw(g, t, info) {
 registerShot('b04', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.05, z1: 1.15, y0: 60, y1: 20 }); const tk = talkFor(info.globalT, 'd03'); const th = t > 1.3;
   terrace(g, t, { ...c, x: c.x + 200 }, { time: 'sunrise', matX: -300 });
-  layer(g, c, 1, (g) => person(g, { x: 960, y: 1420, s: 1.7, t, expr: tk > 0 ? 'big' : th ? 'big' : 'smile', talk: tk, arms: th ? ARMS.thumbs : ARMS.hips, thumb: th, sweat: 1, blink: blinkAt(t, 2.8) }));
+  layer(g, c, 1, (g) => person(g, { x: 960, y: 1420, s: 1.7, t, expr: tk > 0 ? 'big' : th ? 'big' : 'smile', talk: tk, arms: armsTo(t, 1.25, ARMS.hips, ARMS.thumbs), thumb: t > 1.4, sweat: 1, blink: blinkAt(t, 2.8) }));
   if (th) sparkles(g, t, 1250, 330, 80, { n: 8, k: ease.out(prog(t, 1.3, 1.8)) });
   glow(g, 1500, 200, 500, '#fff1c0', 0.35);
   paper(g);

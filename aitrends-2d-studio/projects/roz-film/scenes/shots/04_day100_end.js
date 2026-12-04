@@ -1,7 +1,7 @@
 // shots/04_day100_end.js — H: Day 100 (mirror, tiny Doubt, "Ho raha hai. Roz."), Z: end cards.
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, rng } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, tube, hand, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil } from '../lib/toon.js';
+import { LINE, shape, ell, box, stroke, tube, hand, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil, armsTo } from '../lib/toon.js';
 import { room, deskFront, TIMES, GY, calendar, sneakers, notebook } from '../lib/sets.js';
 import { talkFor, speaking, partial, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
@@ -25,7 +25,7 @@ registerShot('h02', { draw(g, t, info) {
   layer(g, c, 1, (g) => {
     box(g, 520, 120, 880, 900, '#b0875f', { r: 60, t, seed: 3, lw: 6 });
     g.save(); g.beginPath(); g.roundRect(560, 160, 800, 820, 40); g.clip(); g.fillStyle = '#bcd6d8'; g.fillRect(500, 100, 900, 900);
-    person(g, { x: 960, y: 1500, s: 1.9, t, expr: t > 0.8 ? 'smirk' : 'neutral', arms: t > 1.2 ? ARMS.thumbs : ARMS.down, thumb: t > 1.2, blink: blinkAt(t, 3), legs: 'none' });
+    person(g, { x: 960, y: 1500, s: 1.9, t, expr: t > 0.8 ? 'smirk' : 'neutral', arms: armsTo(t, 1.15, ARMS.down, ARMS.thumbs), thumb: t > 1.3, blink: blinkAt(t, 3), legs: 'none' });
     g.globalAlpha = 0.25; g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(600, 160); g.lineTo(760, 160); g.lineTo(560, 520); g.lineTo(560, 300); g.fill(); g.restore();
     box(g, 520, 1000, 880, 120, '#f0ece4', { r: 12, t, seed: 4 });
   });

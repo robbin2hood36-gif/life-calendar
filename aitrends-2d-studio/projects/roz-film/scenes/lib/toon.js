@@ -155,8 +155,9 @@ export const RIG = { HEAD_R: 58, SH: -400, HIP: -243, LIFT: 94 };   // LIFT: sit
 export function person(g, o) {
   const { x, y, s = 1, who = HERO, t = 0, legs = 'stand', arms = ARMS.down, lean = 0, bob = true, prop = null, hood = true } = o;
   const by = bob ? Math.sin(t * 2.1 + (o.seed || 0)) * 3 : 0; // breathing
-  g.save(); g.translate(x, y); g.scale(s, s); g.rotate(lean);
+  const sq = o.squash || 0; g.save(); g.translate(x, y); g.scale(s * (1 + sq * 0.14), s * (1 - sq * 0.14)); g.rotate(lean);
   const lw = 4.5, up = legs === 'stand' ? 0 : RIG.LIFT, HIP = RIG.HIP + up;
+  const sd = (o.seed || 0) + (who.name === 'rohan' ? 1.7 : 0), tk = o.talk || 0, still = o.still ? 0 : 1;   // "life": idle weight shift + talk energy
   // legs + sneakers (knee joint, trouser crease)
   const shoe = (sx, cx, cy) => { shape(g, [[cx - sx * 30, cy - 22], [cx + sx * 14, cy - 26], [cx + sx * 40, cy - 14], [cx + sx * 44, cy + 2], [cx - sx * 34, cy + 4], [cx - sx * 38, cy - 10]], { fill: who.shoes, t, seed: 12 + sx, lw });
     stroke(g, [[cx - sx * 36, cy], [cx + sx * 42, cy - 1]], who.shoeAccent, 5, { t }); stroke(g, [[cx - sx * 8, cy - 22], [cx + sx * 4, cy - 15]], alpha(LINE, 0.6), 2.5, { t }); stroke(g, [[cx - sx * 14, cy - 18], [cx - sx * 2, cy - 11]], alpha(LINE, 0.6), 2.5, { t }); };
@@ -167,10 +168,13 @@ export function person(g, o) {
   } else if (legs === 'sit') {
     for (const sx of [-1, 1]) { tube(g, [[sx * 36, HIP], [sx * 48, HIP + 36], [sx * 50, -100], [sx * 50, -34]], 50, who.legs, { t, seed: 10 + sx }); shoe(sx, sx * 54, -14); }
   }
+  g.save(); const sway = still * (Math.sin(t * 1.15 + sd) * 0.016 + Math.sin(t * 0.43 + sd * 2) * 0.01 + tk * Math.sin(t * 5.2 + sd) * 0.022);
+  g.translate(0, HIP); g.rotate(sway); g.translate(0, -HIP);                                   // upper body sways over planted legs
   const sh = RIG.SH + up + by;
   // arms: upper arm + forearm (sleeve with cuff), then the hand with fingers
   const armPts = (sx, [a1, a2]) => { const ox = sx * 86, oy = sh + 26; const L1 = 108, L2 = 98; const e = [ox + Math.sin(a1) * L1 * sx, oy + Math.cos(a1) * L1]; const a = a1 + a2; const h = [e[0] + Math.sin(a) * L2 * sx, e[1] + Math.cos(a) * L2]; return [[ox, oy], e, h, Math.atan2(h[1] - e[1], h[0] - e[0])]; };
-  const L = armPts(-1, arms.l), R = armPts(1, arms.r);
+  const live = (sx, [a1, a2]) => [a1 + still * (Math.sin(t * 1.6 + sx + sd) * 0.035 + tk * Math.sin(t * 4.3 + sx * 1.3 + sd) * 0.09), a2 + still * (Math.sin(t * 1.9 + sx * 2 + sd) * 0.045 + tk * Math.sin(t * 3.7 + sx + sd) * 0.12)];   // overlapping action + beat gestures
+  const L = armPts(-1, live(-1, arms.l)), R = armPts(1, live(1, arms.r));
   const hp = { l: arms.lh || 'relax', r: o.thumb ? 'thumb' : (arms.rh || 'relax') };
   const drawArms = () => { for (const [sx, P, pose] of [[-1, L, hp.l], [1, R, hp.r]]) {
     const [S, El, H, ang] = P; const cuff = [H[0] - Math.cos(ang) * 14, H[1] - Math.sin(ang) * 14];
@@ -194,8 +198,9 @@ export function person(g, o) {
   if (prop) prop(g, L[2], R[2]);
   // neck + head
   shape(g, [[-19, sh - 4], [-17, sh - 36], [17, sh - 36], [19, sh - 4]], { fill: who.skinShade, t, seed: 30, lw: 3 });
-  const hy = sh - 30 - RIG.HEAD_R * 0.86; head(g, 0, hy, RIG.HEAD_R, { ...o, who, t });
-  g.restore();
+  const hy = sh - 30 - RIG.HEAD_R * 0.86, tilt = still * (Math.sin(t * 0.8 + sd) * 0.035 + tk * Math.sin(t * 6.1 + sd) * 0.05) + (o.tilt || 0), nod = still * tk * Math.sin(t * 7.3 + sd) * 5;
+  g.save(); g.translate(0, sh - 20); g.rotate(tilt); g.translate(0, -(sh - 20) + nod); head(g, 0, hy, RIG.HEAD_R, { ...o, who, t }); g.restore();
+  g.restore(); g.restore();
   return { hands: [L[2], R[2]].map(([hx, hy2]) => [x + hx * s, y + hy2 * s]), head: [x, y + hy * s, RIG.HEAD_R * s] };
 }
 // head + shoulders only (close-ups): cx, cy = head centre, r = head radius
@@ -332,5 +337,10 @@ export function paper(g, a = 0.13) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = a; g.globalCompositeOperation = 'overlay'; g.imageSmoothingEnabled = true; g.drawImage(_paper, 0, 0, g.canvas.width, g.canvas.height); g.restore();
 }
 // camera helper: slow push / drift  cam(t, dur, {z0, z1, x0, x1, y0, y1})
-export function cam(t, dur, o = {}) { const k = ease.inOut(clamp(t / dur)); return { z: lerp(o.z0 ?? 1, o.z1 ?? 1.05, k), x: lerp(o.x0 ?? 0, o.x1 ?? 0, k), y: lerp(o.y0 ?? 0, o.y1 ?? 0, k), r: o.r || 0 }; }
+export function cam(t, dur, o = {}) { const k = ease.inOut(clamp(t / dur)), hh = o.handheld ?? 1;
+  return { z: lerp(o.z0 ?? 1, o.z1 ?? 1.05, k), x: lerp(o.x0 ?? 0, o.x1 ?? 0, k) + hh * (Math.sin(t * 0.73 + 1.3) * 7 + Math.sin(t * 1.91) * 3), y: lerp(o.y0 ?? 0, o.y1 ?? 0, k) + hh * (Math.sin(t * 0.61) * 5 + Math.sin(t * 2.3 + 0.7) * 2), r: (o.r || 0) + hh * Math.sin(t * 0.47 + 0.4) * 0.004 }; }
+// tween between two arm poses at t0 with a little overshoot (follow-through); hand pose flips mid-move
+export function armsTo(t, t0, A, B, dur = 0.32) { const k = prog(t, t0, t0 + dur); if (k <= 0) return A; if (k >= 1 && t > t0 + dur + 0.25) return B;
+  const e = k >= 1 ? 1 + Math.sin((t - t0 - dur) * 25) * 0.06 * (1 - (t - t0 - dur) / 0.25) : ease.outBack(k);
+  const m = (a, b) => [lerp(a[0], b[0], e), lerp(a[1], b[1], e)]; return { l: m(A.l, B.l), r: m(A.r, B.r), lh: k > 0.45 ? B.lh : A.lh, rh: k > 0.45 ? B.rh : A.rh }; }
 export const blinkAt = (t, per = 3.1, off = 0) => ((t + off) % per) > per - 0.12;

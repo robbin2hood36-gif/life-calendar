@@ -1,7 +1,7 @@
 // shots/03_call_decide_show.js — E: video call with Rohan, F: the decision (shoes, laces, timer), G: showing up (Day 10 → 50, bad days).
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, rng } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, tube, hand, sticky, person, head, bust, ARMS, pushup, doubt, dayLabel, paper, cam, blinkAt, boil } from '../lib/toon.js';
+import { LINE, shape, ell, box, stroke, tube, hand, sticky, person, head, bust, ARMS, pushup, doubt, dayLabel, paper, cam, blinkAt, boil, armsTo } from '../lib/toon.js';
 import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windowAt, calendar, sneakers, callRoom } from '../lib/sets.js';
 import { talkFor, speaking, insertArm, partial, speedLines, sparkles, dustPuff } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
@@ -31,7 +31,7 @@ function call(g, t, info, o) {
 registerShot('e02', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd10');
   call(g, t, info, { layout: 'split', F: { expr: 'smile', talk: tk, arms: ARMS.wave, blink: blinkAt(t, 3) }, H: { expr: 'tired', blink: blinkAt(t, 2.7, 1) } }); paper(g); }});
 registerShot('e03', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd11');
-  call(g, t, info, { layout: 'hero', H: { expr: 'sad', talk: tk, arms: t > 0.6 ? ARMS.shrug : ARMS.down, look: [0, 0.5], blink: blinkAt(t, 3) }, F: { expr: 'worried' } }); emote(g, 'gloom', 946, 520, 1.4, t, 0.3); paper(g); }});
+  call(g, t, info, { layout: 'hero', H: { expr: 'sad', talk: tk, arms: armsTo(t, 0.6, ARMS.down, ARMS.shrug, 0.4), look: [0, 0.5], blink: blinkAt(t, 3) }, F: { expr: 'worried' } }); emote(g, 'gloom', 946, 520, 1.4, t, 0.3); paper(g); }});
 registerShot('e04', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd12');
   call(g, t, info, { layout: 'friend', F: { expr: tk > 0 ? 'determined' : 'smile', talk: tk, arms: ARMS.point, blink: blinkAt(t, 3.3) }, H: { expr: 'worried' } }); paper(g); }});
 registerShot('e05', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd13');
@@ -143,7 +143,7 @@ registerShot('g06', { draw(g, t, info) {
 // g07 — rainy night, exhausted, still sets a 5:00 timer — "Aaj bahut thaka hoon... bas paanch minute."
 registerShot('g07', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, x0: -40, x1: 30 }); const tk = talkFor(info.globalT, 'd19'); const set = t > info.dur - 1.3;
-  deskFront(g, t, c, { time: 'rain', heroS: 1.3, expr: set ? 'determined' : 'tired', talk: tk, arms: set ? ARMS.phone : ARMS.front, lampOn: true, notes: [['1 PAGE\nROZ', 560, 300, -0.07]],
+  deskFront(g, t, c, { time: 'rain', heroS: 1.3, expr: set ? 'determined' : 'tired', talk: tk, arms: armsTo(t, info.dur - 1.35, ARMS.front, ARMS.phone, 0.35), lampOn: true, notes: [['1 PAGE\nROZ', 560, 300, -0.07]],
     front: (g) => { phoneObj(g, set ? 960 : 1300, set ? 860 : 920, 120, t, { rot: set ? 0 : 1.4, glowC: '#ffd58a', content: (g, w, h) => hand(g, '5:00', 0, 0, { size: w * 0.32, color: '#fff' }) }); } });
   veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); if (!set) emote(g, 'gloom', 968, 470, 0.9, t, 0.4); else { emote(g, 'exclaim', 968, 420, 0.8, t, info.dur - 1.3); } paper(g);
 }});
