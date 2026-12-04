@@ -82,6 +82,22 @@ export function endScreen(g, t, o = {}) {
 // Word-level captions (great for 9:16). Shows a 3–4 word phrase, current word highlighted.
 export function captions(g, globalT, o = {}) {
   const words = E.words; if (!words.length) return;
+  if (o.mode === 'sentence') {   // reels style: one short sentence at a time, heavy white sans with a soft shadow, wraps to 2 rows
+    let grp = null, nextSt = 1e9;
+    for (let k = 0; k < words.length; k++) { const w = words[k]; if (w.start - 0.1 > globalT) { nextSt = w.start - 0.1; break; } if (!grp || grp.id !== w.cap) grp = { id: w.cap, ws: [] }; grp.ws.push(w); }
+    if (!grp) return; const L = grp.ws.length ? words.filter(w => w.cap === grp.id) : []; if (!L.length) return;
+    const st = L[0].start - 0.1, en = Math.min(L[L.length - 1].end + (o.hold ?? 0.6), nextSt); if (globalT < st || globalT > en) return;
+    const a = Math.min(1, (globalT - st) / 0.08, (en - globalT) / 0.12), pop = 1 + 0.05 * (1 - ease.out(prog(globalT, st, st + 0.18)));
+    const size = o.size || 50, font = o.font || FONTS.ui, maxW = E.W * (o.maxW || 0.86); const ws = L.map(w => w.word);
+    g.save(); g.font = `900 ${size}px "${font}"`; const full = ws.join(' ');
+    let rows = [full]; if (g.measureText(full).width > maxW && ws.length > 1) { let best = 1, bd = 1e9; for (let c = 1; c < ws.length; c++) { const d = Math.abs(g.measureText(ws.slice(0, c).join(' ')).width - g.measureText(ws.slice(c).join(' ')).width); if (d < bd) { bd = d; best = c; } } rows = [ws.slice(0, best).join(' '), ws.slice(best).join(' ')]; }
+    const mw = Math.max(...rows.map(r => g.measureText(r).width)), sz = size * Math.min(1, maxW / mw); g.restore();
+    const y = o.y ?? E.H * 0.82, lh = sz * 1.22, y0 = y - ((rows.length - 1) * lh) / 2;
+    g.save(); g.globalAlpha *= a; g.translate(E.W / 2, y); g.scale(pop, pop); g.translate(-E.W / 2, -y);
+    g.font = `900 ${sz}px "${font}"`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = sz * 0.28; g.shadowOffsetY = sz * 0.06;
+    rows.forEach((r, i) => { g.lineJoin = 'round'; g.lineWidth = sz * 0.12; g.strokeStyle = 'rgba(0,0,0,.55)'; g.strokeText(r, E.W / 2, y0 + i * lh); g.fillStyle = (L[0].who && o.who?.[L[0].who]) || o.color || '#ffffff'; g.fillText(r, E.W / 2, y0 + i * lh); });
+    g.restore(); return;
+  }
   if (o.mode === 'line') {   // subtitle mode: whole spoken line, handwritten italic, white with a dark outline (dialogue films)
     const lines = {}; for (const w of words) { const k = w.lid ?? w.line ?? 0; (lines[k] = lines[k] || []).push(w); }
     for (const k in lines) { const L = lines[k], st = L[0].start - 0.12, en = L[L.length - 1].end + 0.55; if (globalT < st || globalT > en) continue;

@@ -1,0 +1,3771 @@
+{
+ "title": "Das Guna Nazar",
+ "duration": 489.584,
+ "shots": [
+  {
+   "id": "a01",
+   "set": "rooftop",
+   "scene": "Dawn establishing: Indian city roofs, sun rising, far temple; clock 7:00",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "start": 0.0,
+   "line": "Subah ke saat baje.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 1.923
+  },
+  {
+   "id": "a02",
+   "set": "rooftop",
+   "scene": "Medium: Arjun (red hoodie) at the parapet, hands on the wall, looking out right",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "start": 1.923,
+   "line": "Tum chhat pe khade ho.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 3.628
+  },
+  {
+   "id": "a03",
+   "set": "rooftop",
+   "scene": "OTS wide: tiny temple on the horizon, dimension line 2 KM draws to it",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "start": 3.628,
+   "line": "Two kilometer door, mandir ki ghanti pe ek makdi baithi hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 4.692
+  },
+  {
+   "id": "a04",
+   "set": "temple",
+   "scene": "10x LENS zooms into the temple bell; a spider sits on the brass",
+   "in": {
+    "type": "zoom",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "powerup",
+     "gain": -12
+    },
+    {
+     "at": 0.35,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 4.692,
+   "line": "mandir ki ghanti pe ek makdi baithi hai.",
+   "notes": "",
+   "end": 7.614
+  },
+  {
+   "id": "a05",
+   "set": "temple",
+   "scene": "Macro: spider on the bell, legs counted 1..8 on 'aath'",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "start": 7.614,
+   "line": "Tum uske pair gin sakte ho... aath.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 10.964
+  },
+  {
+   "id": "a06",
+   "set": "rooftop",
+   "scene": "Opposite balcony: uncle in a vest reads a big newspaper; Arjun blurred OTS",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "start": 10.964,
+   "line": "Saamne wali building mein uncle akhbaar padh rahe hain.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 14.746
+  },
+  {
+   "id": "a07",
+   "set": "rooftop",
+   "scene": "LENS on the newspaper's back page: the headline is mirrored (ULTA), eyes track",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "start": 14.746,
+   "line": "Tum bhi padh rahe ho... ulta.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 17.694
+  },
+  {
+   "id": "a08",
+   "set": "courtyard",
+   "scene": "Courtyard below: Maa looks up, hands cupped to her mouth",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 17.694,
+   "line": "Neeche se maa chillaati hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 19.638
+  },
+  {
+   "id": "a09",
+   "set": "courtyard",
+   "scene": "Maa big face calling up, steaming cup in hand",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 19.638,
+   "line": "Arjun! Chai!",
+   "params": {
+    "say": [
+     19.758,
+     21.78
+    ],
+    "who": "maa"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 22.5
+  },
+  {
+   "id": "a10",
+   "set": "rooftop",
+   "scene": "Side medium: Arjun lifts the chai cup... and freezes",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "freeze",
+     "gain": -14
+    }
+   ],
+   "start": 22.5,
+   "line": "Tum cup uthaate ho. Aur ruk jaate ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 26.008
+  },
+  {
+   "id": "a11",
+   "set": "cup",
+   "scene": "Top-down macro LENS into the cup: a tiny ant floating, ripples",
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "slowmo",
+     "gain": -14
+    }
+   ],
+   "start": 26.008,
+   "line": "Chai mein ek chhoti si cheenti tair rahi hai.",
+   "notes": "",
+   "end": 28.952
+  },
+  {
+   "id": "a12",
+   "set": "courtyard",
+   "scene": "Maa downstairs, smiling, oblivious, back to the kitchen",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 28.952,
+   "line": "Maa ko nahi dikhi.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 30.442
+  },
+  {
+   "id": "a13",
+   "set": "rooftop",
+   "scene": "Giant face: Arjun, eyes glint teal, slow push",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 30.442,
+   "line": "Tumhe... sab dikhta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 33.288
+  },
+  {
+   "id": "a14",
+   "set": "rooftop",
+   "scene": "Hero medium at dawn, name tag ARJUN pops",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 33.288,
+   "line": "Tumhara naam Arjun hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 35.143
+  },
+  {
+   "id": "a15",
+   "set": "eye",
+   "scene": "Extreme close-up of the eye: iris glows teal, '10x' slams in",
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "riser",
+     "gain": -14
+    },
+    {
+     "at": 1.25,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "start": 35.143,
+   "line": "Aur tumhari aankhein... das guna tez hain.",
+   "notes": "",
+   "end": 39.567
+  },
+  {
+   "id": "b01",
+   "set": "clinic",
+   "scene": "Eye clinic establishing: lit Snellen chart, doctor with pointer, Arjun seated",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -34
+   },
+   "start": 39.567,
+   "line": "Eye doctor ka chart yaad hai?",
+   "sfx": [],
+   "notes": "",
+   "end": 41.722
+  },
+  {
+   "id": "b02",
+   "set": "clinic",
+   "scene": "Chart insert: '6/6' badge on the chart",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 41.722,
+   "line": "Normal nazar ko kehte hain six by six.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 44.637
+  },
+  {
+   "id": "b03",
+   "set": "blueprint",
+   "scene": "Diagram: normal figure 6 m from the chart reads the 6/6 line",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "start": 44.637,
+   "line": "Matlab six meter se woh line padhna, jo ek aam insaan six meter se padhta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 50.384
+  },
+  {
+   "id": "b04",
+   "set": "clinic",
+   "scene": "Giant face: Arjun smirks",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "start": 50.384,
+   "line": "Tum?",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 51.051
+  },
+  {
+   "id": "b05",
+   "set": "blueprint",
+   "scene": "Diagram: Arjun at 6 m reads what others read at 60 cm (ghost walks up)",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 51.051,
+   "line": "Six meter se woh padhte ho... jo baaki log sixty centimeter se padhte hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 57.48
+  },
+  {
+   "id": "b06",
+   "set": "clinic",
+   "scene": "Insert: the doctor's finger on the bottom line",
+   "amb": {
+    "name": "hum",
+    "gain": -34
+   },
+   "start": 57.48,
+   "line": "Doctor chart pe ungli rakhta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 59.883
+  },
+  {
+   "id": "b07",
+   "set": "clinic",
+   "scene": "Doctor medium-close, glasses, raised brows: 'Beta, aakhri line?'",
+   "amb": {
+    "name": "hum",
+    "gain": -34
+   },
+   "start": 59.883,
+   "line": "Beta, aakhri line?",
+   "params": {
+    "say": [
+     60.003,
+     61.698
+    ],
+    "who": "doc"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 62.128
+  },
+  {
+   "id": "b08",
+   "set": "clinic",
+   "scene": "Arjun relaxed in the chair, reading; the bottom row lights letter by letter",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -18
+    },
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -18
+    },
+    {
+     "at": 0.7,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "start": 62.128,
+   "line": "Tum padhte ho. Aur uske neeche chhapa printer ka naam.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 63.756
+  },
+  {
+   "id": "b09",
+   "set": "clinic",
+   "scene": "LENS on the tiny footer: 'SHARMA PRINTERS, MEERUT'",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 63.756,
+   "line": "Aur uske neeche chhapa printer ka naam.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 66.389
+  },
+  {
+   "id": "b10",
+   "set": "clinic",
+   "scene": "Doctor giant face: shocked, glasses slip",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "start": 66.389,
+   "line": "Ye... ye kaise?",
+   "params": {
+    "say": [
+     66.509,
+     67.879
+    ],
+    "who": "doc"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 68.509
+  },
+  {
+   "id": "c01",
+   "set": "void",
+   "scene": "Dark void, Arjun under one spotlight; '1 RULE' card",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "start": 68.509,
+   "line": "Lekin ek rule hai.",
+   "notes": "",
+   "end": 70.291
+  },
+  {
+   "id": "c02",
+   "set": "blueprint",
+   "scene": "Split: EYE 10x (gold) vs BRAIN 1x (coral)",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "buzz",
+     "gain": -18
+    }
+   ],
+   "start": 70.291,
+   "line": "Aankhein das guna tez ho gayin. Dimaag nahi.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 74.128
+  },
+  {
+   "id": "c03",
+   "set": "blueprint",
+   "scene": "Brain battery drains as images pour in through the eye",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "start": 74.128,
+   "line": "Jitna zyada dikhta hai, dimaag utna jaldi thakta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 77.898
+  },
+  {
+   "id": "c04",
+   "set": "void",
+   "scene": "Arjun giant face, wide eyes, images flicker around him",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "start": 77.898,
+   "line": "Aur tum dekhna band nahi kar sakte.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 80.597
+  },
+  {
+   "id": "c05",
+   "set": "title",
+   "scene": "TITLE: 'DAS GUNA NAZAR' over the dawn roof, eye emblem",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "title": false,
+   "start": 80.597,
+   "line": "Toh kya ho agar tumhari aankhein das guna tez hon?",
+   "notes": "",
+   "end": 84.411
+  },
+  {
+   "id": "d01",
+   "set": "classroom",
+   "scene": "Classroom wide: Arjun on the last bench, board far left",
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "start": 84.411,
+   "line": "School. Tum last bench pe ho.",
+   "notes": "",
+   "end": 87.342
+  },
+  {
+   "id": "d02",
+   "set": "classroom",
+   "scene": "LENS from the last bench: tiny chalk text becomes a headline",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 87.342,
+   "line": "Board ki likhaawat tumhare liye newspaper ki headline hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 91.131
+  },
+  {
+   "id": "d03",
+   "set": "classroom",
+   "scene": "Arjun smug; classmates in thick glasses squint; PLUS tag",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "start": 91.131,
+   "line": "Plus: chashma kabhi nahi lagega.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 93.362
+  },
+  {
+   "id": "d04",
+   "set": "classroom",
+   "scene": "Teacher talking; LENS on the nose: nose hairs; MINUS tag",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "glitch",
+     "gain": -16
+    }
+   ],
+   "start": 93.362,
+   "line": "Minus: teacher ki naak ke baal bhi dikhte hain. Roz.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 97.238
+  },
+  {
+   "id": "d05",
+   "set": "classroom",
+   "scene": "Arjun facepalm, 'ROZ.'",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "start": 97.238,
+   "line": "Roz.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 98.328
+  },
+  {
+   "id": "e01",
+   "set": "cricket",
+   "scene": "Cricket ground establishing at golden hour",
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "start": 98.328,
+   "line": "Cricket ground.",
+   "notes": "",
+   "end": 99.514
+  },
+  {
+   "id": "e02",
+   "set": "cricket",
+   "scene": "Bowler sprints in and releases; Arjun at the crease far right",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 0.8,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 1.1,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "start": 99.514,
+   "line": "Bowler ball chhodta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 101.293
+  },
+  {
+   "id": "e03",
+   "set": "cricket",
+   "scene": "Normal view: a red blur streaks across, 'NORMAL'",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "start": 101.293,
+   "line": "Baaki sab ko ek laal dhabba dikhta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 104.274
+  },
+  {
+   "id": "e04",
+   "set": "cricket",
+   "scene": "FREEZE: giant red ball, crisp seam rotating, manga lines, 'SEAM'",
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 104.274,
+   "line": "Tumhe? Seam. Silaai.",
+   "notes": "",
+   "end": 107.643
+  },
+  {
+   "id": "e05",
+   "set": "cricket",
+   "scene": "Top-down pitch: predicted swing curve glows, then the ball follows it",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16
+    }
+   ],
+   "start": 107.643,
+   "line": "Ball kis taraf ghoomegi... tum pehle hi jaante ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 109.962
+  },
+  {
+   "id": "e06",
+   "set": "cricket",
+   "scene": "Arjun swings, CRACK, the ball flies out",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "hit",
+     "gain": -4
+    },
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "cheer",
+     "gain": -16
+    }
+   ],
+   "start": 109.962,
+   "line": "tum pehle hi jaante ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 111.82
+  },
+  {
+   "id": "e07",
+   "set": "cricket",
+   "scene": "Kabir (yellow cap) holds his head in disbelief",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "start": 111.82,
+   "line": "Tumhara dost Kabir sar pakad leta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 114.542
+  },
+  {
+   "id": "e08",
+   "set": "cricket",
+   "scene": "Kabir giant face: 'Tu insaan hai ya CCTV camera?' + REC badge",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "start": 114.542,
+   "line": "Bhai. Tu insaan hai ya CCTV camera?",
+   "params": {
+    "say": [
+     114.662,
+     117.938
+    ],
+    "who": "kabir"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 118.568
+  },
+  {
+   "id": "f01",
+   "set": "rooftopNight",
+   "scene": "Night roof: Arjun sits looking at the big moon; a covered telescope beside him",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   },
+   "start": 118.568,
+   "line": "Raat ko tum chaand dekhte ho. Bina telescope.",
+   "sfx": [],
+   "notes": "",
+   "end": 122.518
+  },
+  {
+   "id": "f02",
+   "set": "moon",
+   "scene": "LENS on the moon: craters counted, counter climbs",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -16
+    }
+   ],
+   "start": 122.518,
+   "line": "Aur craters... gin lete ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 125.733
+  },
+  {
+   "id": "g01",
+   "set": "archery",
+   "scene": "Archery range at golden hour: Arjun with a bow, targets far right",
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "start": 125.733,
+   "line": "Phir aata hai archery.",
+   "notes": "",
+   "end": 127.54
+  },
+  {
+   "id": "g02",
+   "set": "archery",
+   "scene": "Coach Mehra (green cap) points Arjun back; '70 M' dimension",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "start": 127.54,
+   "line": "Coach Mehra tumhe seventy meter door khada karte hain.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 131.402
+  },
+  {
+   "id": "g03",
+   "set": "archery",
+   "scene": "Lateral pan along the range; 'OLYMPIC DISTANCE' card",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 131.402,
+   "line": "Olympic distance.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 132.932
+  },
+  {
+   "id": "g04",
+   "set": "target",
+   "scene": "Target face close: gold 10-ring highlighted, '12 cm'",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "start": 132.932,
+   "line": "Target ke beech ka gola, ten ring, sirf twelve centimeter ka hota hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 137.722
+  },
+  {
+   "id": "g05",
+   "set": "archery",
+   "scene": "POV from 70 m: target is a dot, 'NORMAL'",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "start": 137.722,
+   "line": "Aam tirandaaz ko woh ek bindu lagta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 140.725
+  },
+  {
+   "id": "g06",
+   "set": "target",
+   "scene": "LENS: the 10-ring fills the view like a plate (THAALI)",
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 140.725,
+   "line": "Tumhe? Ek poori thaali.",
+   "notes": "",
+   "end": 143.575
+  },
+  {
+   "id": "g07",
+   "set": "archery",
+   "scene": "Arjun draws and releases the first arrow",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "start": 143.575,
+   "line": "Pehla teer. Ten.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 145.049
+  },
+  {
+   "id": "g08",
+   "set": "target",
+   "scene": "THUNK: arrow in the centre, '10'",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "start": 145.049,
+   "line": "Ten.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 145.818
+  },
+  {
+   "id": "g09",
+   "set": "target",
+   "scene": "Second arrow lands beside it, '10'",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "start": 145.818,
+   "line": "Doosra. Ten.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 147.886
+  },
+  {
+   "id": "g10",
+   "set": "target",
+   "scene": "Slow motion: the third arrow splits the first, manga freeze",
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": 1.05,
+     "name": "impact",
+     "gain": -4
+    }
+   ],
+   "start": 147.886,
+   "line": "Teesra... pichhle teer ko cheer deta hai.",
+   "notes": "",
+   "end": 151.565
+  },
+  {
+   "id": "g11",
+   "set": "archery",
+   "scene": "Coach giant face, speechless; clipboard drops",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -18
+    }
+   ],
+   "start": 151.565,
+   "line": "Coach Mehra der tak chup rehte hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 154.647
+  },
+  {
+   "id": "g12",
+   "set": "archery",
+   "scene": "Coach points at Arjun: 'NATIONAL TRIALS • AGLE HAFTE'",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "start": 154.647,
+   "line": "National trials. Agle hafte.",
+   "params": {
+    "say": [
+     154.767,
+     157.291
+    ],
+    "who": "coach"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 158.081
+  },
+  {
+   "id": "h01",
+   "set": "street",
+   "scene": "Dusk street: Arjun alone, a streetlight flickers",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "buzz",
+     "gain": -20
+    }
+   ],
+   "start": 158.081,
+   "line": "Lekin asli problem... yahin se shuru hoti hai.",
+   "notes": "",
+   "end": 162.195
+  },
+  {
+   "id": "h02",
+   "set": "street",
+   "scene": "Two-shot: Kabir talks animatedly, Arjun stares",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "start": 162.195,
+   "line": "Kabir tumse baat karta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 164.237
+  },
+  {
+   "id": "h03",
+   "set": "kabirSkin",
+   "scene": "LENS on Kabir's face: every pore and bead of sweat",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 164.237,
+   "line": "Tum uske chehre ka har pore dekh rahe ho. Har paseene ki boond.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 168.977
+  },
+  {
+   "id": "h04",
+   "set": "street",
+   "scene": "Kabir giant face, nervous, leaning away",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "start": 168.977,
+   "line": "Bhai... aise ghoor mat. Darr lagta hai.",
+   "params": {
+    "say": [
+     169.097,
+     172.446
+    ],
+    "who": "kabir"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 172.996
+  },
+  {
+   "id": "h05",
+   "set": "station",
+   "scene": "Railway platform: the crowd streams past, Arjun stops still",
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "whistle",
+     "gain": -22
+    }
+   ],
+   "start": 172.996,
+   "line": "Railway station pe tum ruk jaate ho.",
+   "notes": "",
+   "end": 175.494
+  },
+  {
+   "id": "h06",
+   "set": "faces",
+   "scene": "Wall of faces, every one sharp, reticles everywhere",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "glitch",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "glitch",
+     "gain": -16
+    },
+    {
+     "at": 2.0,
+     "name": "glitch",
+     "gain": -14
+    }
+   ],
+   "start": 175.494,
+   "line": "Hazaaron chehre. Sab ke sab crystal clear. Ek saath.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 180.585
+  },
+  {
+   "id": "h07",
+   "set": "station",
+   "scene": "Arjun giant face in pain, hands on head, spiral drill lines",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "start": 180.585,
+   "line": "Sar mein jaise drill chal rahi ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 182.948
+  },
+  {
+   "id": "h08",
+   "set": "station",
+   "scene": "Arjun on a bench, head down, the crowd blurred around him",
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   },
+   "start": 182.948,
+   "line": "Aur iski ek keemat hai, jo koi nahi batata.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 186.505
+  },
+  {
+   "id": "i01",
+   "set": "blueprint",
+   "scene": "Blueprint eye: the fovea glows gold, label FOVEA",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "start": 186.505,
+   "line": "Aam insaan ki aankh mein sirf beech ka ek chhota hissa sharp hota hai.",
+   "notes": "",
+   "end": 191.248
+  },
+  {
+   "id": "i02",
+   "set": "blueprint",
+   "scene": "Line figure stretches an arm, thumb up: sharp zone = thumbnail",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "start": 191.248,
+   "line": "Haath failaao. Angoothe jitna.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 194.255
+  },
+  {
+   "id": "i03",
+   "set": "street",
+   "scene": "Demo: street view blurred except a thumb-sized sharp circle",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "start": 194.255,
+   "line": "Baaki sab thoda dhundhla.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 196.264
+  },
+  {
+   "id": "i04",
+   "set": "blueprint",
+   "scene": "A gift box opens: 'DHUNDHLAPAN = TOHFA'",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 196.264,
+   "line": "Aur ye dhundhlapan ek tohfa hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 198.744
+  },
+  {
+   "id": "i05",
+   "set": "blueprint",
+   "scene": "Brain icon calm, slow breathing waves",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "start": 198.744,
+   "line": "Dimaag ko aaraam milta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 200.95
+  },
+  {
+   "id": "i06",
+   "set": "blueprint",
+   "scene": "Data card: WAZAN 2% vs ENERGY 20% bars",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -16
+    },
+    {
+     "at": 3.2,
+     "name": "counter",
+     "gain": -16
+    }
+   ],
+   "start": 200.95,
+   "line": "Dimaag sharir ka sirf two percent wazan hai... par lagbhag twenty percent energy kha jaata hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 207.831
+  },
+  {
+   "id": "i07",
+   "set": "bedroomNight",
+   "scene": "3 AM: Arjun lies awake staring at the ceiling cracks",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -18
+    }
+   ],
+   "start": 207.831,
+   "line": "Tumhare dimaag ko aaraam kabhi nahi milta.",
+   "notes": "",
+   "end": 210.63
+  },
+  {
+   "id": "i08",
+   "set": "bedroomNight",
+   "scene": "Arjun sits on the bed edge holding his head; a tablet strip",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "start": 210.63,
+   "line": "Roz sar dard.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 212.002
+  },
+  {
+   "id": "i09",
+   "set": "street",
+   "scene": "Tracking: Arjun walks in black sunglasses",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "start": 212.002,
+   "line": "Tum kaala chashma pehen ke ghoomte ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 214.438
+  },
+  {
+   "id": "i10",
+   "set": "street",
+   "scene": "A neighbour waves; Arjun looks down and walks past",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "start": 214.438,
+   "line": "Logon ki aankhon mein nahi dekhte.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 216.711
+  },
+  {
+   "id": "i11",
+   "set": "street",
+   "scene": "Two aunties whisper and point: 'GHAMANDI?'",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 216.711,
+   "line": "Log tumhe ghamandi samajhte hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 219.621
+  },
+  {
+   "id": "i12",
+   "set": "void",
+   "scene": "Darkness: a sea of silhouettes fills the frame — 'BHEED'",
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   },
+   "start": 219.621,
+   "line": "Aur sabse bada dushman? Bheed.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 222.61
+  },
+  {
+   "id": "i13",
+   "set": "street",
+   "scene": "A Dussehra Mela poster on a wall; '50,000' counter",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.7,
+     "name": "counter",
+     "gain": -16
+    }
+   ],
+   "start": 222.61,
+   "line": "Agle hafte Dussehra ka mela hai. Fifty thousand log.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 227.656
+  },
+  {
+   "id": "j01",
+   "set": "home",
+   "scene": "Warm evening home: Chhutki runs in and hugs Arjun",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.7,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "start": 227.656,
+   "line": "Bas ek insaan hai jo tumhe ajeeb nahi samajhta.",
+   "notes": "",
+   "end": 231.185
+  },
+  {
+   "id": "j02",
+   "set": "home",
+   "scene": "Chhutki medium, name tag 'CHHUTKI • 7 SAAL'",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 231.185,
+   "line": "Chhutki. Tumhari saat saal ki behen.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 234.565
+  },
+  {
+   "id": "j03",
+   "set": "palm",
+   "scene": "Insert: a small palm, a blue pen draws a smiley",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -20
+    },
+    {
+     "at": 1.6,
+     "name": "swish",
+     "gain": -20
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "start": 234.565,
+   "line": "Har subah woh blue pen se apne haath pe ek smiley banaati hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 238.767
+  },
+  {
+   "id": "j04",
+   "set": "home",
+   "scene": "Chhutki shows her palm proudly: 'Ye lucky hai, bhaiya'",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 238.767,
+   "line": "Ye lucky hai, bhaiya.",
+   "params": {
+    "say": [
+     238.887,
+     240.357
+    ],
+    "who": "chhutki"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 241.117
+  },
+  {
+   "id": "j05",
+   "set": "home",
+   "scene": "Siblings sit together on the bed by the window",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 241.117,
+   "line": "Ek din woh poochhti hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 242.961
+  },
+  {
+   "id": "j06",
+   "set": "home",
+   "scene": "Chhutki giant face, curious: 'tum meri aankhon mein kya dekhte ho?'",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 242.961,
+   "line": "Bhaiya, tum meri aankhon mein kya dekhte ho?",
+   "params": {
+    "say": [
+     243.081,
+     245.929
+    ],
+    "who": "chhutki"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 246.609
+  },
+  {
+   "id": "j07",
+   "set": "home",
+   "scene": "Arjun giant face, a slow smile",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "start": 246.609,
+   "line": "Tum muskuraate ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 248.047
+  },
+  {
+   "id": "j08",
+   "set": "home",
+   "scene": "Arjun teases, pointing at her nose; she gasps",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 248.047,
+   "line": "Ek bahut chhota sa... chor.",
+   "params": {
+    "say": [
+     248.167,
+     250.472
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 250.982
+  },
+  {
+   "id": "j09",
+   "set": "home",
+   "scene": "Arjun kneels to her level, one finger up",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 250.982,
+   "line": "Aur tum use ek cheez sikhaate ho.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 253.638
+  },
+  {
+   "id": "j10",
+   "set": "home",
+   "scene": "Arjun giant face, serious: 'bhaagna mat'",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 253.638,
+   "line": "Kabhi bheed mein kho jaao, toh bhaagna mat.",
+   "params": {
+    "say": [
+     253.758,
+     256.024
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 256.334
+  },
+  {
+   "id": "j11",
+   "set": "home",
+   "scene": "Chhutki demonstrates: stands still, hand up, waves twice",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "start": 256.334,
+   "line": "Wahin ruk jaana. Haath upar. Do baar hilaana.",
+   "params": {
+    "say": [
+     256.454,
+     260.846
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 261.236
+  },
+  {
+   "id": "j12",
+   "set": "home",
+   "scene": "Chhutki laughs",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 261.236,
+   "line": "Woh hasti hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 262.588
+  },
+  {
+   "id": "j13",
+   "set": "home",
+   "scene": "Chhutki, hands on hips: 'Main kabhi nahi khoungi'",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 262.588,
+   "line": "Main kabhi nahi khoungi.",
+   "params": {
+    "say": [
+     262.708,
+     264.143
+    ],
+    "who": "chhutki"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 264.903
+  },
+  {
+   "id": "j14",
+   "set": "bedroomNight",
+   "scene": "Night: lamp-lit bedtime story, Chhutki in bed",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   },
+   "start": 264.903,
+   "line": "Phir tum use dadi wali kahani sunaate ho.",
+   "sfx": [],
+   "notes": "",
+   "end": 267.869
+  },
+  {
+   "id": "j15",
+   "set": "story",
+   "scene": "Storybook: Guru Drona and young Arjun; a wooden bird on a branch",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "start": 267.869,
+   "line": "Guru Drona ne Arjun se poochha, kya dikh raha hai?",
+   "params": {
+    "say": [
+     267.989,
+     270.757
+    ],
+    "who": "arjun"
+   },
+   "notes": "",
+   "end": 271.147
+  },
+  {
+   "id": "j16",
+   "set": "story",
+   "scene": "LENS on the bird's eye; everything else fades to black",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "freeze",
+     "gain": -14
+    }
+   ],
+   "start": 271.147,
+   "line": "Arjun bola, sirf chidiya ki aankh.",
+   "params": {
+    "say": [
+     271.267,
+     273.376
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 273.806
+  },
+  {
+   "id": "j17",
+   "set": "bedroomNight",
+   "scene": "Arjun and sleepy Chhutki: 'Sab kuch mat dekho'",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "start": 273.806,
+   "line": "Sab kuch mat dekho, Chhutki. Bas ek cheez dekho.",
+   "params": {
+    "say": [
+     273.926,
+     277.905
+    ],
+    "who": "arjun"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 276.457
+  },
+  {
+   "id": "j18",
+   "set": "palm",
+   "scene": "Her palm with the smiley under the lamp light",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "start": 276.457,
+   "line": "Bas ek cheez dekho.",
+   "params": {
+    "say": [
+     273.926,
+     277.905
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 278.775
+  },
+  {
+   "id": "k01",
+   "set": "mela",
+   "scene": "Mela establishing at dusk: Ravan effigy, ferris wheel; '6:20 PM'",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 278.775,
+   "line": "Dussehra. Shaam ke chhe bajkar twenty minute.",
+   "notes": "",
+   "end": 282.561
+  },
+  {
+   "id": "k02",
+   "set": "mela",
+   "scene": "Pan right: beyond the mela, the stadium floodlights; 'STADIUM'",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   },
+   "start": 282.561,
+   "line": "Mela ground ke us paar stadium hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 285.162
+  },
+  {
+   "id": "k03",
+   "set": "watch",
+   "scene": "Insert: wrist watch + phone note '7:00 PM — TRIAL FINAL'",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 0.7,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.2,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "start": 285.162,
+   "line": "Saat baje tumhara trial final hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 287.843
+  },
+  {
+   "id": "k04",
+   "set": "mela",
+   "scene": "Tracking: Arjun and Chhutki hand in hand through the crowd",
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   },
+   "start": 287.843,
+   "line": "Chhutki tumhara haath pakde chal rahi hai.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 290.568
+  },
+  {
+   "id": "k05",
+   "set": "mela",
+   "scene": "Low angle: the Ravan effigy catches fire",
+   "amb": {
+    "name": "murmur",
+    "gain": -18
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.6,
+     "name": "thunder",
+     "gain": -16
+    }
+   ],
+   "start": 290.568,
+   "line": "Raavan ke putle mein aag lagti hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 292.972
+  },
+  {
+   "id": "k06",
+   "set": "mela",
+   "scene": "Fireworks burst, flashes, camera shake",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.5,
+     "name": "flash",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "start": 292.972,
+   "line": "Pataakhe. Shor.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 295.059
+  },
+  {
+   "id": "k07",
+   "set": "mela",
+   "scene": "The crowd surges forward like a wave",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -14
+   },
+   "start": 295.059,
+   "line": "Bheed ek lehar ki tarah aage badhti hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 297.981
+  },
+  {
+   "id": "k08",
+   "set": "hands",
+   "scene": "Slow motion: their hands slip apart; his hand empty",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "start": 297.981,
+   "line": "Aur tumhara haath... khaali ho jaata hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 301.616
+  },
+  {
+   "id": "k09",
+   "set": "mela",
+   "scene": "Arjun giant face, panic, shouting",
+   "amb": {
+    "name": "murmur",
+    "gain": -16
+   },
+   "start": 301.616,
+   "line": "Chhutki? Chhutki!",
+   "params": {
+    "say": [
+     301.736,
+     303.55
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 303.98
+  },
+  {
+   "id": "k10",
+   "set": "mela",
+   "scene": "Arjun turns around in the crowd, camera circles",
+   "amb": {
+    "name": "murmur",
+    "gain": -16
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "start": 303.98,
+   "line": "Tum chaaron taraf dekhte ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 305.901
+  },
+  {
+   "id": "k11",
+   "set": "faces",
+   "scene": "Overload: 50,000 sharp faces, reticles, counter",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "start": 305.901,
+   "line": "Fifty thousand chehre. Har chehra sharp.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 309.516
+  },
+  {
+   "id": "k12",
+   "set": "details",
+   "scene": "Rapid lenses: a pore, a jhumka, a tear — then all at once",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "start": 309.516,
+   "line": "Har pore. Har jhumka. Har aansu. Sab ek saath.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 315.37
+  },
+  {
+   "id": "k13",
+   "set": "mela",
+   "scene": "Arjun giant face, burning red glow, shake",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "buzz",
+     "gain": -10
+    },
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "start": 315.37,
+   "line": "Dimaag jaise jal raha ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 317.302
+  },
+  {
+   "id": "k14",
+   "set": "mela",
+   "scene": "White-out: the frame floods with white",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "flash",
+     "gain": -6
+    }
+   ],
+   "start": 317.302,
+   "line": "Aankhon ke aage safedi chhaa jaati hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 320.064
+  },
+  {
+   "id": "k15",
+   "set": "whiteVoid",
+   "scene": "Arjun kneels alone in the white void",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -8
+    },
+    {
+     "at": 2.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "start": 320.064,
+   "line": "Ye power kaafi nahi hai. Ye power... hi problem hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 325.895
+  },
+  {
+   "id": "k16",
+   "set": "phone",
+   "scene": "Phone vibrates: 'COACH MEHRA'",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "phonebuzz",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "phonebuzz",
+     "gain": -8
+    }
+   ],
+   "start": 325.895,
+   "line": "Phone bajta hai. Coach Mehra.",
+   "notes": "",
+   "end": 329.203
+  },
+  {
+   "id": "k17",
+   "set": "stadium",
+   "scene": "Coach in the floodlit stadium, shouting into the phone; '40 MIN'",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "start": 329.203,
+   "line": "Arjun! Forty minute! Ye mauka zindagi mein ek baar aata hai!",
+   "params": {
+    "say": [
+     329.323,
+     333.894
+    ],
+    "who": "coachph"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 334.467
+  },
+  {
+   "id": "k18",
+   "set": "montage",
+   "scene": "Three panels: 3 SAAL practice, 1 TRIAL, 1 SAPNA gold medal",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 334.467,
+   "line": "Teen saal ki mehnat. Ek trial. Ek sapna.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 339.115
+  },
+  {
+   "id": "k19",
+   "set": "mela",
+   "scene": "High wide over the crowd; somewhere a tiny hand",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "start": 339.115,
+   "line": "Aur kahin is bheed mein, ek chhota sa haath.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 342.227
+  },
+  {
+   "id": "k20",
+   "set": "split",
+   "scene": "Split screen: gold medal vs her smiley palm",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "start": 342.227,
+   "line": "Gold... ya Chhutki?",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 344.984
+  },
+  {
+   "id": "k21",
+   "set": "phone",
+   "scene": "Thumb presses the red button: call ended",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -8
+    }
+   ],
+   "start": 344.984,
+   "line": "Tum phone kaat dete ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 346.781
+  },
+  {
+   "id": "k22",
+   "set": "mela",
+   "scene": "Arjun giant face, eyes close, the noise dims",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -14
+    }
+   ],
+   "start": 346.781,
+   "line": "Aankhein band karte ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 348.497
+  },
+  {
+   "id": "k23",
+   "set": "breath",
+   "scene": "Black: a breathing ring, '1' ... '2'",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "start": 348.497,
+   "line": "Saans. Ek. Do.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 351.858
+  },
+  {
+   "id": "k24",
+   "set": "story",
+   "scene": "Memory: the storybook bird's eye glows, her smiley",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 351.858,
+   "line": "Sab kuch mat dekho. Bas ek cheez dekho.",
+   "notes": "",
+   "end": 356.632
+  },
+  {
+   "id": "k25",
+   "set": "mela",
+   "scene": "Arjun's eyes snap open, teal focus",
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "powerup",
+     "gain": -8
+    }
+   ],
+   "start": 356.632,
+   "line": "Aankhein kholte ho.",
+   "notes": "",
+   "end": 358.183
+  },
+  {
+   "id": "k26",
+   "set": "filter",
+   "scene": "The crowd desaturates; faces blur away, only hands glow",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "start": 358.183,
+   "line": "Ab tum chehre nahi dekh rahe. Sirf haath.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 361.805
+  },
+  {
+   "id": "k27",
+   "set": "filter",
+   "scene": "Only small raised hands remain... one waving twice",
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "start": 361.805,
+   "line": "Chhote haath. Upar uthe hue. Do baar hilte hue.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 366.793
+  },
+  {
+   "id": "k28",
+   "set": "mela",
+   "scene": "Wide: 300 M dimension to the ferris wheel, reticle locks",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.3,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "start": 366.793,
+   "line": "Three hundred meter door. Jhoole ke paas.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 370.382
+  },
+  {
+   "id": "k29",
+   "set": "palm",
+   "scene": "LENS: the small palm with the blue smiley, waving",
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "start": 370.382,
+   "line": "Ek haath. Us pe... ek blue smiley.",
+   "notes": "",
+   "end": 374.65
+  },
+  {
+   "id": "k30",
+   "set": "mela",
+   "scene": "Arjun sprints through the crowd, afterimages",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.45,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.95,
+     "name": "footstep",
+     "gain": -12
+    }
+   ],
+   "start": 374.65,
+   "line": "Tum bhaagte ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 376.059
+  },
+  {
+   "id": "k31",
+   "set": "mela",
+   "scene": "Chhutki by the ferris wheel, holding the balloon seller's kurta",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   },
+   "start": 376.059,
+   "line": "Woh wahin khadi hai. Gubbaare wale chacha ka kurta pakde.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 380.865
+  },
+  {
+   "id": "k32",
+   "set": "mela",
+   "scene": "Chhutki giant face, tears + smile: 'Do baar hilaaya!'",
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   },
+   "start": 380.865,
+   "line": "Bhaiya! Main ruki rahi! Do baar hilaaya!",
+   "params": {
+    "say": [
+     380.985,
+     385.31
+    ],
+    "who": "chhutki"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 385.99
+  },
+  {
+   "id": "k33",
+   "set": "mela",
+   "scene": "Arjun lifts her into a hug and spins",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 385.99,
+   "line": "Tum use utha lete ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 387.835
+  },
+  {
+   "id": "k34",
+   "set": "mela",
+   "scene": "The crowd around them claps",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "applause",
+     "gain": -12
+    }
+   ],
+   "start": 387.835,
+   "line": "Aas paas log taali bajaate hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 390.622
+  },
+  {
+   "id": "k35",
+   "set": "mela",
+   "scene": "Chacha hands her a free red balloon",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "start": 390.622,
+   "line": "Chacha ek gubbaara free mein de dete hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 393.935
+  },
+  {
+   "id": "k36",
+   "set": "stadium",
+   "scene": "Watch 7:05; the far stadium, the trial is over",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "start": 393.935,
+   "line": "Saat bajkar paanch minute. Trial... nikal gaya.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 398.787
+  },
+  {
+   "id": "k37",
+   "set": "phone",
+   "scene": "Phone rings again: 'COACH MEHRA'",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "phonebuzz",
+     "gain": -8
+    },
+    {
+     "at": 0.8,
+     "name": "phonebuzz",
+     "gain": -8
+    }
+   ],
+   "start": 398.787,
+   "line": "Phone phir bajta hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 400.485
+  },
+  {
+   "id": "k38",
+   "set": "stadium",
+   "scene": "Coach in the empty floodlit stadium on the phone",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "start": 400.485,
+   "line": "Trial miss kar diya?",
+   "params": {
+    "say": [
+     400.605,
+     401.809
+    ],
+    "who": "coachph"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 402.529
+  },
+  {
+   "id": "k39",
+   "set": "mela",
+   "scene": "Arjun on the phone, Chhutki on his hip with the balloon",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   },
+   "start": 402.529,
+   "line": "Haan, sir.",
+   "params": {
+    "say": [
+     402.649,
+     403.229
+    ],
+    "who": "arjun"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 403.699
+  },
+  {
+   "id": "k40",
+   "set": "stadium",
+   "scene": "Coach giant face, long silence, eyes close",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hum",
+     "gain": -24
+    }
+   ],
+   "start": 403.699,
+   "line": "Lambi khamoshi.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 405.883
+  },
+  {
+   "id": "k41",
+   "set": "stadium",
+   "scene": "Coach softens, a small smile",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "start": 405.883,
+   "line": "Trials har saal aate hain, Arjun. Behen... ek hi hai.",
+   "params": {
+    "say": [
+     406.003,
+     410.1
+    ],
+    "who": "coachph"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 410.827
+  },
+  {
+   "id": "k42",
+   "set": "mela",
+   "scene": "Arjun looks down at Chhutki and her balloon",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   },
+   "start": 410.827,
+   "line": "Tum Chhutki ki taraf dekhte ho.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 412.964
+  },
+  {
+   "id": "k43",
+   "set": "mela",
+   "scene": "Chhutki's face in soft warm focus — no detail, just glow",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "start": 412.964,
+   "line": "Aur pehli baar... tumhe koi pore nahi dikhta.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 416.662
+  },
+  {
+   "id": "k44",
+   "set": "mela",
+   "scene": "Chhutki's smile with bokeh lights",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   },
+   "start": 416.662,
+   "line": "Koi daag nahi. Bas uski muskaan.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 420.072
+  },
+  {
+   "id": "k45",
+   "set": "mela",
+   "scene": "Arjun giant face, calm smile; the teal glow warms",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   },
+   "start": 420.072,
+   "line": "Kyunki tumne seekh liya.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "end": 421.886
+  },
+  {
+   "id": "k46",
+   "set": "mela",
+   "scene": "Wide: siblings walk away into the mela lights, fireworks",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -18
+    },
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -20
+    }
+   ],
+   "start": 421.886,
+   "line": "Sab kuch mat dekho. Bas ek cheez.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 425.944
+  },
+  {
+   "id": "l01",
+   "set": "blueprint",
+   "scene": "Card: 'KYA YE SACH HO SAKTA HAI?'",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "start": 425.944,
+   "line": "Par kya ye sach ho sakta hai?",
+   "notes": "",
+   "end": 428.069
+  },
+  {
+   "id": "l02",
+   "set": "blueprint",
+   "scene": "Eagle silhouette + bars: INSAAN 1x, EAGLE 2-3x",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 428.069,
+   "line": "Eagle ki nazar insaan se lagbhag do se teen guna tez maani jaati hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 432.683
+  },
+  {
+   "id": "l03",
+   "set": "blueprint",
+   "scene": "Blueprint eagle eye with two gold fovea",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "start": 432.683,
+   "line": "Uski har aankh mein ek nahi, do fovea hote hain.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 436.633
+  },
+  {
+   "id": "l04",
+   "set": "blueprint",
+   "scene": "Zoom on the glowing fovea",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 436.633,
+   "line": "Wahi sabse sharp hissa.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 438.674
+  },
+  {
+   "id": "l05",
+   "set": "blueprint",
+   "scene": "Big '10x ?' wobbling",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "start": 438.674,
+   "line": "Lekin das guna?",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 440.16
+  },
+  {
+   "id": "l06",
+   "set": "blueprint",
+   "scene": "Physics: normal eye vs the giant eye a 10x vision would need",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "powerup",
+     "gain": -16
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 440.16,
+   "line": "Physics kehti hai, itni sharp nazar ke liye aankh aur pupil kaafi bade hone chahiye.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 445.619
+  },
+  {
+   "id": "l07",
+   "set": "blueprint",
+   "scene": "Brain filter: a funnel lets only a few dots through",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "start": 445.619,
+   "line": "Aur dimaag ka filter? Woh bilkul real hai.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 449.368
+  },
+  {
+   "id": "l08",
+   "set": "blueprint",
+   "scene": "Card: '1999 • SIMONS & CHABRIS'",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "start": 449.368,
+   "line": "1999 mein Simons aur Chabris ne ek experiment kiya.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 453.829
+  },
+  {
+   "id": "l09",
+   "set": "gym",
+   "scene": "Six players pass basketballs; a counter ticks",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 0.9,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 1.5,
+     "name": "kick",
+     "gain": -16
+    }
+   ],
+   "start": 453.829,
+   "line": "Log basketball passes gin rahe the.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 456.529
+  },
+  {
+   "id": "l10",
+   "set": "gym",
+   "scene": "A gorilla walks through the middle and beats its chest",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "start": 456.529,
+   "line": "Beech mein ek insaan gorilla suit pehen ke nikla.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 459.883
+  },
+  {
+   "id": "l11",
+   "set": "blueprint",
+   "scene": "50% of the audience icons: 'DEKHA HI NAHI'",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "counter",
+     "gain": -16
+    }
+   ],
+   "start": 459.883,
+   "line": "Lagbhag aadhe logon ne... use dekha hi nahi.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 463.826
+  },
+  {
+   "id": "l12",
+   "set": "gym",
+   "scene": "Attention spotlight: only the ball is lit",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "start": 463.826,
+   "line": "Dimaag wahi dekhta hai, jis pe dhyaan ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 466.941
+  },
+  {
+   "id": "l13",
+   "set": "blueprint",
+   "scene": "Eye + brain glowing, question mark",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "riser",
+     "gain": -16
+    }
+   ],
+   "start": 466.941,
+   "line": "Toh kya hamara dimaag kabhi itni nazar sambhaal paayega?",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 470.801
+  },
+  {
+   "id": "m01",
+   "set": "rooftopNight",
+   "scene": "Night roof: Arjun's silhouette against the huge moon",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "start": 470.801,
+   "line": "Us raat tum chhat pe chaand dekh rahe the.",
+   "sfx": [],
+   "notes": "",
+   "end": 473.497
+  },
+  {
+   "id": "m02",
+   "set": "moon",
+   "scene": "LENS on a crater rim... something moves",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "start": 473.497,
+   "line": "Aur ek crater ke kinaare... kuch hila.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 476.913
+  },
+  {
+   "id": "m03",
+   "set": "rooftopNight",
+   "scene": "Arjun giant face, shocked, the moon in his eyes",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "start": 476.913,
+   "line": "Jo hilna nahi chahiye tha.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 479.405
+  },
+  {
+   "id": "m04",
+   "set": "end",
+   "scene": "End card: 'TUM KYA SOCHTE HO?'",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 479.405,
+   "line": "Tum kya sochte ho?",
+   "notes": "",
+   "end": 480.917
+  },
+  {
+   "id": "m05",
+   "set": "end",
+   "scene": "Comment bubble: 'AGLA SUPERPOWER?'",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 480.917,
+   "line": "Comments mein batao, aur batao agla superpower kaunsa ho.",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 484.885
+  },
+  {
+   "id": "m06",
+   "set": "end",
+   "scene": "Like + follow, 'PART 2' teaser, cast line-up",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "start": 484.885,
+   "line": "Like karo, aur follow karo Part Two ke liye",
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "end": 489.584
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "wonder",
+   "intensity": 0.35,
+   "end": 39.567
+  },
+  {
+   "start": 39.567,
+   "mood": "playful",
+   "intensity": 0.35,
+   "end": 68.509
+  },
+  {
+   "start": 68.509,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 84.411
+  },
+  {
+   "start": 84.411,
+   "mood": "playful",
+   "intensity": 0.5,
+   "end": 98.328
+  },
+  {
+   "start": 98.328,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 118.568
+  },
+  {
+   "start": 118.568,
+   "mood": "wonder",
+   "intensity": 0.3,
+   "end": 125.733
+  },
+  {
+   "start": 125.733,
+   "mood": "triumph",
+   "intensity": 0.55,
+   "end": 158.081
+  },
+  {
+   "start": 158.081,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 172.996
+  },
+  {
+   "start": 172.996,
+   "mood": "tension",
+   "intensity": 0.6,
+   "end": 186.505
+  },
+  {
+   "start": 186.505,
+   "mood": "mystery",
+   "intensity": 0.3,
+   "end": 207.831
+  },
+  {
+   "start": 207.831,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 219.621
+  },
+  {
+   "start": 219.621,
+   "mood": "dark",
+   "intensity": 0.5,
+   "end": 227.656
+  },
+  {
+   "start": 227.656,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 264.903
+  },
+  {
+   "start": 264.903,
+   "mood": "wonder",
+   "intensity": 0.3,
+   "end": 278.775
+  },
+  {
+   "start": 278.775,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 290.568
+  },
+  {
+   "start": 290.568,
+   "mood": "action",
+   "intensity": 0.7,
+   "end": 297.981
+  },
+  {
+   "start": 297.981,
+   "mood": "tension",
+   "intensity": 0.85,
+   "end": 320.064
+  },
+  {
+   "start": 320.064,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 325.895
+  },
+  {
+   "start": 325.895,
+   "mood": "tension",
+   "intensity": 0.65,
+   "end": 346.781
+  },
+  {
+   "start": 346.781,
+   "mood": "calm",
+   "intensity": 0.2,
+   "end": 356.632
+  },
+  {
+   "start": 356.632,
+   "mood": "epic",
+   "intensity": 0.7,
+   "end": 376.059
+  },
+  {
+   "start": 376.059,
+   "mood": "triumph",
+   "intensity": 0.5,
+   "end": 393.935
+  },
+  {
+   "start": 393.935,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 405.883
+  },
+  {
+   "start": 405.883,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 425.944
+  },
+  {
+   "start": 425.944,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 470.801
+  },
+  {
+   "start": 470.801,
+   "mood": "dark",
+   "intensity": 0.5,
+   "end": 479.405
+  },
+  {
+   "start": 479.405,
+   "mood": "mystery",
+   "intensity": 0.35,
+   "end": 489.584
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,987 @@
+{
+ "title": "Das Guna Nazar",
+ "voices": {
+  "nar": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+14%",
+   "pitch": "-3Hz"
+  },
+  "arjun": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+12%",
+   "pitch": "+9Hz"
+  },
+  "inner": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+2%",
+   "pitch": "+6Hz",
+   "fx": "inner"
+  },
+  "maa": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+8%",
+   "pitch": "-6Hz",
+   "fx": "far"
+  },
+  "doc": {
+   "voice": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%",
+   "pitch": "-4Hz"
+  },
+  "kabir": {
+   "voice": "en-US-BrianMultilingualNeural",
+   "rate": "+12%",
+   "pitch": "+8Hz"
+  },
+  "coach": {
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "rate": "+6%",
+   "pitch": "-2Hz"
+  },
+  "coachph": {
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "rate": "+8%",
+   "pitch": "-2Hz",
+   "fx": "phone"
+  },
+  "chhutki": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+8%",
+   "pitch": "+28Hz",
+   "fx": "kid"
+  }
+ },
+ "lead": 0.35,
+ "lines": [
+  {
+   "voice": "nar",
+   "hi": "सुबह के सात बजे।",
+   "en": "Subah ke saat baje.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम छत पे खड़े हो।",
+   "en": "Tum chhat pe khade ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "टू किलोमीटर दूर, मंदिर की घंटी पे एक मकड़ी बैठी है।",
+   "en": "Two kilometer door, mandir ki ghanti pe ek makdi baithi hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम उसके पैर गिन सकते हो... आठ।",
+   "en": "Tum uske pair gin sakte ho... aath.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "सामने वाली बिल्डिंग में अंकल अख़बार पढ़ रहे हैं।",
+   "en": "Saamne wali building mein uncle akhbaar padh rahe hain.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम भी पढ़ रहे हो... उल्टा।",
+   "en": "Tum bhi padh rahe ho... ulta.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "नीचे से माँ चिल्लाती है।",
+   "en": "Neeche se maa chillaati hai.",
+   "pause": 0.15
+  },
+  {
+   "voice": "maa",
+   "hi": "अर्जुन! चाय!",
+   "en": "Arjun! Chai!",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम कप उठाते हो। और रुक जाते हो।",
+   "en": "Tum cup uthaate ho. Aur ruk jaate ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "चाय में एक छोटी सी चींटी तैर रही है।",
+   "en": "Chai mein ek chhoti si cheenti tair rahi hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "माँ को नहीं दिखी।",
+   "en": "Maa ko nahi dikhi.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हें... सब दिखता है।",
+   "en": "Tumhe... sab dikhta hai.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हारा नाम अर्जुन है।",
+   "en": "Tumhara naam Arjun hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "और तुम्हारी आँखें... दस गुना तेज़ हैं।",
+   "en": "Aur tumhari aankhein... das guna tez hain.",
+   "pause": 0.64
+  },
+  {
+   "voice": "nar",
+   "hi": "आई डॉक्टर का चार्ट याद है?",
+   "en": "Eye doctor ka chart yaad hai?",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "नॉर्मल नज़र को कहते हैं सिक्स बाय सिक्स।",
+   "en": "Normal nazar ko kehte hain six by six.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "मतलब सिक्स मीटर से वो लाइन पढ़ना, जो एक आम इंसान सिक्स मीटर से पढ़ता है।",
+   "en": "Matlab six meter se woh line padhna, jo ek aam insaan six meter se padhta hai.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम?",
+   "en": "Tum?",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "सिक्स मीटर से वो पढ़ते हो... जो बाकी लोग सिक्स्टी सेंटीमीटर से पढ़ते हैं।",
+   "en": "Six meter se woh padhte ho... jo baaki log sixty centimeter se padhte hain.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "डॉक्टर चार्ट पे उंगली रखता है।",
+   "en": "Doctor chart pe ungli rakhta hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "doc",
+   "hi": "बेटा, आख़िरी लाइन?",
+   "en": "Beta, aakhri line?",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम पढ़ते हो। और उसके नीचे छपा प्रिंटर का नाम।",
+   "en": "Tum padhte ho. Aur uske neeche chhapa printer ka naam.",
+   "pause": 0.28
+  },
+  {
+   "voice": "doc",
+   "hi": "ये... ये कैसे?",
+   "en": "Ye... ye kaise?",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "लेकिन एक रूल है।",
+   "en": "Lekin ek rule hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "आँखें दस गुना तेज़ हो गईं। दिमाग़ नहीं।",
+   "en": "Aankhein das guna tez ho gayin. Dimaag nahi.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "जितना ज़्यादा दिखता है, दिमाग़ उतना जल्दी थकता है।",
+   "en": "Jitna zyada dikhta hai, dimaag utna jaldi thakta hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "और तुम देखना बंद नहीं कर सकते।",
+   "en": "Aur tum dekhna band nahi kar sakte.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "तो क्या हो अगर तुम्हारी आँखें दस गुना तेज़ हों?",
+   "en": "Toh kya ho agar tumhari aankhein das guna tez hon?",
+   "pause": 0.88
+  },
+  {
+   "voice": "nar",
+   "hi": "स्कूल। तुम लास्ट बेंच पे हो।",
+   "en": "School. Tum last bench pe ho.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "बोर्ड की लिखावट तुम्हारे लिए न्यूज़पेपर की हेडलाइन है।",
+   "en": "Board ki likhaawat tumhare liye newspaper ki headline hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "प्लस: चश्मा कभी नहीं लगेगा।",
+   "en": "Plus: chashma kabhi nahi lagega.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "माइनस: टीचर की नाक के बाल भी दिखते हैं। रोज़।",
+   "en": "Minus: teacher ki naak ke baal bhi dikhte hain. Roz.",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "क्रिकेट ग्राउंड।",
+   "en": "Cricket ground.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "बॉलर बॉल छोड़ता है।",
+   "en": "Bowler ball chhodta hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "बाकी सब को एक लाल धब्बा दिखता है।",
+   "en": "Baaki sab ko ek laal dhabba dikhta hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हें? सीम। सिलाई।",
+   "en": "Tumhe? Seam. Silaai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "बॉल किस तरफ़ घूमेगी... तुम पहले ही जानते हो।",
+   "en": "Ball kis taraf ghoomegi... tum pehle hi jaante ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हारा दोस्त कबीर सर पकड़ लेता है।",
+   "en": "Tumhara dost Kabir sar pakad leta hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "kabir",
+   "hi": "भाई। तू इंसान है या सीसीटीवी कैमरा?",
+   "en": "Bhai. Tu insaan hai ya CCTV camera?",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "रात को तुम चाँद देखते हो। बिना टेलीस्कोप।",
+   "en": "Raat ko tum chaand dekhte ho. Bina telescope.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "और क्रेटर्स... गिन लेते हो।",
+   "en": "Aur craters... gin lete ho.",
+   "pause": 0.56
+  },
+  {
+   "voice": "nar",
+   "hi": "फिर आता है आर्चरी।",
+   "en": "Phir aata hai archery.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "कोच मेहरा तुम्हें सेवेंटी मीटर दूर खड़ा करते हैं।",
+   "en": "Coach Mehra tumhe seventy meter door khada karte hain.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "ओलंपिक डिस्टेंस।",
+   "en": "Olympic distance.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "टारगेट के बीच का गोला, टेन रिंग, सिर्फ़ ट्वेल्व सेंटीमीटर का होता है।",
+   "en": "Target ke beech ka gola, ten ring, sirf twelve centimeter ka hota hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "आम तीरंदाज़ को वो एक बिंदु लगता है।",
+   "en": "Aam tirandaaz ko woh ek bindu lagta hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हें? एक पूरी थाली।",
+   "en": "Tumhe? Ek poori thaali.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "पहला तीर। टेन।",
+   "en": "Pehla teer. Ten.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "दूसरा। टेन।",
+   "en": "Doosra. Ten.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तीसरा... पिछले तीर को चीर देता है।",
+   "en": "Teesra... pichhle teer ko cheer deta hai.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "कोच मेहरा देर तक चुप रहते हैं।",
+   "en": "Coach Mehra der tak chup rehte hain.",
+   "pause": 0.4
+  },
+  {
+   "voice": "coach",
+   "hi": "नेशनल ट्रायल्स। अगले हफ़्ते।",
+   "en": "National trials. Agle hafte.",
+   "pause": 0.64
+  },
+  {
+   "voice": "nar",
+   "hi": "लेकिन असली प्रॉब्लम... यहीं से शुरू होती है।",
+   "en": "Lekin asli problem... yahin se shuru hoti hai.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "कबीर तुमसे बात करता है।",
+   "en": "Kabir tumse baat karta hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम उसके चेहरे का हर पोर देख रहे हो। हर पसीने की बूँद।",
+   "en": "Tum uske chehre ka har pore dekh rahe ho. Har paseene ki boond.",
+   "pause": 0.2
+  },
+  {
+   "voice": "kabir",
+   "hi": "भाई... ऐसे घूर मत। डर लगता है।",
+   "en": "Bhai... aise ghoor mat. Darr lagta hai.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "रेलवे स्टेशन पे तुम रुक जाते हो।",
+   "en": "Railway station pe tum ruk jaate ho.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "हज़ारों चेहरे। सब के सब क्रिस्टल क्लियर। एक साथ।",
+   "en": "Hazaaron chehre. Sab ke sab crystal clear. Ek saath.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "सर में जैसे ड्रिल चल रही हो।",
+   "en": "Sar mein jaise drill chal rahi ho.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "और इसकी एक कीमत है, जो कोई नहीं बताता।",
+   "en": "Aur iski ek keemat hai, jo koi nahi batata.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "आम इंसान की आँख में सिर्फ़ बीच का एक छोटा हिस्सा शार्प होता है।",
+   "en": "Aam insaan ki aankh mein sirf beech ka ek chhota hissa sharp hota hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "हाथ फैलाओ। अँगूठे जितना।",
+   "en": "Haath failaao. Angoothe jitna.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "बाकी सब थोड़ा धुँधला।",
+   "en": "Baaki sab thoda dhundhla.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "और ये धुँधलापन एक तोहफ़ा है।",
+   "en": "Aur ye dhundhlapan ek tohfa hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "दिमाग़ को आराम मिलता है।",
+   "en": "Dimaag ko aaraam milta hai.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "दिमाग़ शरीर का सिर्फ़ टू परसेंट वज़न है... पर लगभग ट्वेंटी परसेंट एनर्जी खा जाता है।",
+   "en": "Dimaag sharir ka sirf two percent wazan hai... par lagbhag twenty percent energy kha jaata hai.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम्हारे दिमाग़ को आराम कभी नहीं मिलता।",
+   "en": "Tumhare dimaag ko aaraam kabhi nahi milta.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "रोज़ सर दर्द।",
+   "en": "Roz sar dard.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम काला चश्मा पहन के घूमते हो।",
+   "en": "Tum kaala chashma pehen ke ghoomte ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "लोगों की आँखों में नहीं देखते।",
+   "en": "Logon ki aankhon mein nahi dekhte.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "लोग तुम्हें घमंडी समझते हैं।",
+   "en": "Log tumhe ghamandi samajhte hain.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "और सबसे बड़ा दुश्मन? भीड़।",
+   "en": "Aur sabse bada dushman? Bheed.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "अगले हफ़्ते दशहरा का मेला है। फ़िफ़्टी थाउज़ेंड लोग।",
+   "en": "Agle hafte Dussehra ka mela hai. Fifty thousand log.",
+   "pause": 0.56
+  },
+  {
+   "voice": "nar",
+   "hi": "बस एक इंसान है जो तुम्हें अजीब नहीं समझता।",
+   "en": "Bas ek insaan hai jo tumhe ajeeb nahi samajhta.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "छुटकी। तुम्हारी सात साल की बहन।",
+   "en": "Chhutki. Tumhari saat saal ki behen.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "हर सुबह वो ब्लू पेन से अपने हाथ पे एक स्माइली बनाती है।",
+   "en": "Har subah woh blue pen se apne haath pe ek smiley banaati hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "chhutki",
+   "hi": "ये लकी है, भैया।",
+   "en": "Ye lucky hai, bhaiya.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "एक दिन वो पूछती है।",
+   "en": "Ek din woh poochhti hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "chhutki",
+   "hi": "भैया, तुम मेरी आँखों में क्या देखते हो?",
+   "en": "Bhaiya, tum meri aankhon mein kya dekhte ho?",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम मुस्कुराते हो।",
+   "en": "Tum muskuraate ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "arjun",
+   "hi": "एक बहुत छोटा सा... चोर।",
+   "en": "Ek bahut chhota sa... chor.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "और तुम उसे एक चीज़ सिखाते हो।",
+   "en": "Aur tum use ek cheez sikhaate ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "arjun",
+   "hi": "कभी भीड़ में खो जाओ, तो भागना मत।",
+   "en": "Kabhi bheed mein kho jaao, toh bhaagna mat.",
+   "pause": 0.16
+  },
+  {
+   "voice": "arjun",
+   "hi": "वहीं रुक जाना। हाथ ऊपर। दो बार हिलाना।",
+   "en": "Wahin ruk jaana. Haath upar. Do baar hilaana.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "वो हँसती है।",
+   "en": "Woh hasti hai.",
+   "pause": 0.15
+  },
+  {
+   "voice": "chhutki",
+   "hi": "मैं कभी नहीं खोऊँगी।",
+   "en": "Main kabhi nahi khoungi.",
+   "pause": 0.36
+  },
+  {
+   "voice": "nar",
+   "hi": "फिर तुम उसे दादी वाली कहानी सुनाते हो।",
+   "en": "Phir tum use dadi wali kahani sunaate ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "arjun",
+   "hi": "गुरु द्रोण ने अर्जुन से पूछा, क्या दिख रहा है?",
+   "en": "Guru Drona ne Arjun se poochha, kya dikh raha hai?",
+   "pause": 0.24
+  },
+  {
+   "voice": "arjun",
+   "hi": "अर्जुन बोला, सिर्फ़ चिड़िया की आँख।",
+   "en": "Arjun bola, sirf chidiya ki aankh.",
+   "pause": 0.28
+  },
+  {
+   "voice": "arjun",
+   "hi": "सब कुछ मत देखो, छुटकी। बस एक चीज़ देखो।",
+   "en": "Sab kuch mat dekho, Chhutki. Bas ek cheez dekho.",
+   "pause": 0.72
+  },
+  {
+   "voice": "nar",
+   "hi": "दशहरा। शाम के छह बजकर ट्वेंटी मिनट।",
+   "en": "Dussehra. Shaam ke chhe bajkar twenty minute.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "मेला ग्राउंड के उस पार स्टेडियम है।",
+   "en": "Mela ground ke us paar stadium hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "सात बजे तुम्हारा ट्रायल फ़ाइनल है।",
+   "en": "Saat baje tumhara trial final hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "छुटकी तुम्हारा हाथ पकड़े चल रही है।",
+   "en": "Chhutki tumhara haath pakde chal rahi hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "रावण के पुतले में आग लगती है।",
+   "en": "Raavan ke putle mein aag lagti hai.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "पटाखे। शोर।",
+   "en": "Pataakhe. Shor.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "भीड़ एक लहर की तरह आगे बढ़ती है।",
+   "en": "Bheed ek lehar ki tarah aage badhti hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "और तुम्हारा हाथ... ख़ाली हो जाता है।",
+   "en": "Aur tumhara haath... khaali ho jaata hai.",
+   "pause": 0.4
+  },
+  {
+   "voice": "arjun",
+   "hi": "छुटकी? छुटकी!",
+   "en": "Chhutki? Chhutki!",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम चारों तरफ़ देखते हो।",
+   "en": "Tum chaaron taraf dekhte ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "फ़िफ़्टी थाउज़ेंड चेहरे। हर चेहरा शार्प।",
+   "en": "Fifty thousand chehre. Har chehra sharp.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "हर पोर। हर झुमका। हर आँसू। सब एक साथ।",
+   "en": "Har pore. Har jhumka. Har aansu. Sab ek saath.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "दिमाग़ जैसे जल रहा हो।",
+   "en": "Dimaag jaise jal raha ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "आँखों के आगे सफ़ेदी छा जाती है।",
+   "en": "Aankhon ke aage safedi chhaa jaati hai.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "ये पावर काफ़ी नहीं है। ये पावर... ही प्रॉब्लम है।",
+   "en": "Ye power kaafi nahi hai. Ye power... hi problem hai.",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "फ़ोन बजता है। कोच मेहरा।",
+   "en": "Phone bajta hai. Coach Mehra.",
+   "pause": 0.16
+  },
+  {
+   "voice": "coachph",
+   "hi": "अर्जुन! फ़ोर्टी मिनट! ये मौका ज़िंदगी में एक बार आता है!",
+   "en": "Arjun! Forty minute! Ye mauka zindagi mein ek baar aata hai!",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "तीन साल की मेहनत। एक ट्रायल। एक सपना।",
+   "en": "Teen saal ki mehnat. Ek trial. Ek sapna.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "और कहीं इस भीड़ में, एक छोटा सा हाथ।",
+   "en": "Aur kahin is bheed mein, ek chhota sa haath.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "गोल्ड... या छुटकी?",
+   "en": "Gold... ya Chhutki?",
+   "pause": 0.64
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम फ़ोन काट देते हो।",
+   "en": "Tum phone kaat dete ho.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "आँखें बंद करते हो।",
+   "en": "Aankhein band karte ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "साँस। एक। दो।",
+   "en": "Saans. Ek. Do.",
+   "pause": 0.4
+  },
+  {
+   "voice": "inner",
+   "hi": "सब कुछ मत देखो। बस एक चीज़ देखो।",
+   "en": "Sab kuch mat dekho. Bas ek cheez dekho.",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "आँखें खोलते हो।",
+   "en": "Aankhein kholte ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "अब तुम चेहरे नहीं देख रहे। सिर्फ़ हाथ।",
+   "en": "Ab tum chehre nahi dekh rahe. Sirf haath.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "छोटे हाथ। ऊपर उठे हुए। दो बार हिलते हुए।",
+   "en": "Chhote haath. Upar uthe hue. Do baar hilte hue.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "थ्री हंड्रेड मीटर दूर। झूले के पास।",
+   "en": "Three hundred meter door. Jhoole ke paas.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "एक हाथ। उस पे... एक ब्लू स्माइली।",
+   "en": "Ek haath. Us pe... ek blue smiley.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम भागते हो।",
+   "en": "Tum bhaagte ho.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "वो वहीं खड़ी है। गुब्बारे वाले चाचा का कुर्ता पकड़े।",
+   "en": "Woh wahin khadi hai. Gubbaare wale chacha ka kurta pakde.",
+   "pause": 0.2
+  },
+  {
+   "voice": "chhutki",
+   "hi": "भैया! मैं रुकी रही! दो बार हिलाया!",
+   "en": "Bhaiya! Main ruki rahi! Do baar hilaaya!",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम उसे उठा लेते हो।",
+   "en": "Tum use utha lete ho.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "आस पास लोग ताली बजाते हैं।",
+   "en": "Aas paas log taali bajaate hain.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "चाचा एक गुब्बारा फ़्री में दे देते हैं।",
+   "en": "Chacha ek gubbaara free mein de dete hain.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "सात बजकर पाँच मिनट। ट्रायल... निकल गया।",
+   "en": "Saat bajkar paanch minute. Trial... nikal gaya.",
+   "pause": 0.4
+  },
+  {
+   "voice": "nar",
+   "hi": "फ़ोन फिर बजता है।",
+   "en": "Phone phir bajta hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "coachph",
+   "hi": "ट्रायल मिस कर दिया?",
+   "en": "Trial miss kar diya?",
+   "pause": 0.32
+  },
+  {
+   "voice": "arjun",
+   "hi": "हाँ, सर।",
+   "en": "Haan, sir.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "लंबी ख़ामोशी।",
+   "en": "Lambi khamoshi.",
+   "pause": 0.96
+  },
+  {
+   "voice": "coachph",
+   "hi": "ट्रायल्स हर साल आते हैं, अर्जुन। बहन... एक ही है।",
+   "en": "Trials har saal aate hain, Arjun. Behen... ek hi hai.",
+   "pause": 0.48
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम छुटकी की तरफ़ देखते हो।",
+   "en": "Tum Chhutki ki taraf dekhte ho.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "और पहली बार... तुम्हें कोई पोर नहीं दिखता।",
+   "en": "Aur pehli baar... tumhe koi pore nahi dikhta.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "कोई दाग़ नहीं। बस उसकी मुस्कान।",
+   "en": "Koi daag nahi. Bas uski muskaan.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "क्योंकि तुमने सीख लिया।",
+   "en": "Kyunki tumne seekh liya.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "सब कुछ मत देखो। बस एक चीज़।",
+   "en": "Sab kuch mat dekho. Bas ek cheez.",
+   "pause": 0.8
+  },
+  {
+   "voice": "nar",
+   "hi": "पर क्या ये सच हो सकता है?",
+   "en": "Par kya ye sach ho sakta hai?",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "ईगल की नज़र इंसान से लगभग दो से तीन गुना तेज़ मानी जाती है।",
+   "en": "Eagle ki nazar insaan se lagbhag do se teen guna tez maani jaati hai.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "उसकी हर आँख में एक नहीं, दो फ़ोविया होते हैं।",
+   "en": "Uski har aankh mein ek nahi, do fovea hote hain.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "वही सबसे शार्प हिस्सा।",
+   "en": "Wahi sabse sharp hissa.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "लेकिन दस गुना?",
+   "en": "Lekin das guna?",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "फ़िज़िक्स कहती है, इतनी शार्प नज़र के लिए आँख और प्यूपिल काफ़ी बड़े होने चाहिए।",
+   "en": "Physics kehti hai, itni sharp nazar ke liye aankh aur pupil kaafi bade hone chahiye.",
+   "pause": 0.32
+  },
+  {
+   "voice": "nar",
+   "hi": "और दिमाग़ का फ़िल्टर? वो बिल्कुल रियल है।",
+   "en": "Aur dimaag ka filter? Woh bilkul real hai.",
+   "pause": 0.24
+  },
+  {
+   "voice": "nar",
+   "hi": "उन्नीस-सौ-निन्यानवे में साइमन्स और शैब्रिस ने एक एक्सपेरिमेंट किया।",
+   "en": "1999 mein Simons aur Chabris ne ek experiment kiya.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "लोग बास्केटबॉल पासेस गिन रहे थे।",
+   "en": "Log basketball passes gin rahe the.",
+   "pause": 0.16
+  },
+  {
+   "voice": "nar",
+   "hi": "बीच में एक इंसान गोरिल्ला सूट पहन के निकला।",
+   "en": "Beech mein ek insaan gorilla suit pehen ke nikla.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "लगभग आधे लोगों ने... उसे देखा ही नहीं।",
+   "en": "Lagbhag aadhe logon ne... use dekha hi nahi.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "दिमाग़ वही देखता है, जिस पे ध्यान हो।",
+   "en": "Dimaag wahi dekhta hai, jis pe dhyaan ho.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "तो क्या हमारा दिमाग़ कभी इतनी नज़र संभाल पाएगा?",
+   "en": "Toh kya hamara dimaag kabhi itni nazar sambhaal paayega?",
+   "pause": 0.64
+  },
+  {
+   "voice": "nar",
+   "hi": "उस रात तुम छत पे चाँद देख रहे थे।",
+   "en": "Us raat tum chhat pe chaand dekh rahe the.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "और एक क्रेटर के किनारे... कुछ हिला।",
+   "en": "Aur ek crater ke kinaare... kuch hila.",
+   "pause": 0.28
+  },
+  {
+   "voice": "nar",
+   "hi": "जो हिलना नहीं चाहिए था।",
+   "en": "Jo hilna nahi chahiye tha.",
+   "pause": 0.72
+  },
+  {
+   "voice": "nar",
+   "hi": "तुम क्या सोचते हो?",
+   "en": "Tum kya sochte ho?",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "कमेंट्स में बताओ, और बताओ अगला सुपरपावर कौनसा हो।",
+   "en": "Comments mein batao, aur batao agla superpower kaunsa ho.",
+   "pause": 0.2
+  },
+  {
+   "voice": "nar",
+   "hi": "लाइक करो, और फ़ॉलो करो पार्ट टू के लिए।",
+   "en": "Like karo, aur follow karo Part Two ke liye",
+   "pause": 0.24
+  }
+ ]
+}

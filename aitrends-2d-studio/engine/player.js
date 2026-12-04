@@ -51,14 +51,14 @@ function buildLUT() {
   if (ident && SAT === 1) { LUT = null; return; }
   LUT = [0, 1, 2].map(c => { const a = new Uint8ClampedArray(256); for (let i = 0; i < 256; i++) { let x = i / 255; x = clamp((x - 0.5) * con + 0.5); x = clamp(gain[c] * (x + lift[c] * (1 - x))); x = Math.pow(x, 1 / gam[c]); a[i] = Math.round(x * 255); } return a; });
 }
-function applyGrade(W, H) {
-  if (!LUT) return; const img = mg.getImageData(0, 0, W, H), d = img.data, [R, G, B] = LUT, s = SAT;
+function applyGrade(W, H, R0) {
+  if (!LUT) return; const rc = R0 || [0, 0, W, H]; const img = mg.getImageData(...rc), d = img.data, [R, G, B] = LUT, s = SAT;
   for (let i = 0; i < d.length; i += 4) {
     let r = R[d[i]], g = G[d[i + 1]], b = B[d[i + 2]];
     if (s !== 1) { const l = 0.2126 * r + 0.7152 * g + 0.0722 * b; r = l + (r - l) * s; g = l + (g - l) * s; b = l + (b - l) * s; }
     d[i] = r; d[i + 1] = g; d[i + 2] = b;
   }
-  mg.putImageData(img, 0, 0);
+  mg.putImageData(img, rc[0], rc[1]);
 }
 function shotIndexAt(t) { const S = E.shots; for (let i = 0; i < S.length; i++) if (t < S[i].end) return i; return S.length - 1; }
 const cache3D = new Map();
@@ -73,44 +73,71 @@ function drawShot(buf, shot, lt) {
   const def = getShot(shot.id); const dur = shot.end - shot.start;
   const info = { ...(shot.params || {}), shot, dur, globalT: shot.start + lt, p: clamp(lt / dur), line: shot.line };
   // stage mode (cfg.stage = {w, h}): shots drawn on a wide stage, framed by a per-shot virtual camera shot.stage = {cx | [cx0, cx1], cy, z}
-  const ST = E.cfg.stage; let unstage = () => {};
-  if (ST) { const sg = shot.stage || {}, kk = (E.H / ST.h) * (sg.z || 1), pp = ease.inOut(clamp(lt / dur));
+  const ST = E.cfg.stage, PN = E.cfg.panel; let unstage = () => {};
+  // panel mode (cfg.panel = {y, h}): the stage is framed into a horizontal band of the vertical frame (title above, captions below)
+  if (PN) { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.beginPath(); g.rect(0, Math.round(PN.y * E.PX), buf.width, Math.round(PN.h * E.PX)); g.clip(); g.setTransform(E.PX, 0, 0, E.PX, 0, 0); }
+  const unclip = () => { if (PN) g.restore(); };
+  if (ST) { const sg = shot.stage || {}, fh = PN ? PN.h : E.H, fcy = PN ? PN.y + PN.h / 2 : E.H / 2, kk = (fh / ST.h) * (sg.z || 1), pp = ease.inOut(clamp(lt / dur));
     const cx = Array.isArray(sg.cx) ? sg.cx[0] + (sg.cx[1] - sg.cx[0]) * pp : (sg.cx ?? ST.w / 2), cy = sg.cy ?? ST.h / 2;
-    g.setTransform(E.PX * kk, 0, 0, E.PX * kk, E.PX * (E.W / 2 - cx * kk), E.PX * (E.H / 2 - cy * kk));
+    g.setTransform(E.PX * kk, 0, 0, E.PX * kk, E.PX * (E.W / 2 - cx * kk), E.PX * (fcy - cy * kk));
     const saved = [E.W, E.H, E.PX]; E.W = ST.w; E.H = ST.h; E.PX = saved[2] * kk; unstage = () => { [E.W, E.H, E.PX] = saved; }; }
   E.BASE = g.getTransform();
-  if (!def) { g.fillStyle = '#20141c'; g.fillRect(0, 0, E.W, E.H); text(g, `MISSING SHOT ${shot.id}`, E.W / 2, E.H / 2 - 30, { size: 60, color: '#ff6f61' }); text(g, (shot.line || '').slice(0, 80), E.W / 2, E.H / 2 + 50, { size: 30, color: '#fff', font: FONTS.ui, weight: 800 }); return; }
+  if (!def) { g.fillStyle = '#20141c'; g.fillRect(0, 0, E.W, E.H); text(g, `MISSING SHOT ${shot.id}`, E.W / 2, E.H / 2 - 30, { size: 60, color: '#ff6f61' }); text(g, (shot.line || '').slice(0, 80), E.W / 2, E.H / 2 + 50, { size: 30, color: '#fff', font: FONTS.ui, weight: 800 }); unstage(); unclip(); return; }
   try {
     if (def.kind === '3d') {
       const st = state3D(shot, def, info); def.draw(st, lt, info, three); (st.stage || st).render();
       g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(glCanvas, 0, 0, buf.width, buf.height); g.restore();
       if (def.overlay) { g.save(); def.overlay(g, lt, info, st); g.restore(); }
     } else { g.save(); try { def.draw(g, lt, info); } finally { unstage(); } g.restore(); }
-  } catch (e) { unstage(); const msg = `${shot.id}@${lt.toFixed(2)}: ${e.message}`; if (!errors.includes(msg) && errors.length < 200) errors.push(msg); console.log('SHOT ERROR', msg, e.stack?.split('\n')[1]);
+    unclip();
+  } catch (e) { unstage(); unclip(); const msg = `${shot.id}@${lt.toFixed(2)}: ${e.message}`; if (!errors.includes(msg) && errors.length < 200) errors.push(msg); console.log('SHOT ERROR', msg, e.stack?.split('\n')[1]);
     g.setTransform(E.PX, 0, 0, E.PX, 0, 0); text(g, 'ERROR ' + msg.slice(0, 90), E.W / 2, E.H / 2, { size: 34, color: '#ff4040', font: FONTS.ui, weight: 900 }); }
 }
 const BARS = () => ({ none: 0, wide: V(60, 0), scope: V(138, 170), thin: V(30, 60) });
 const barVal = (s) => (typeof (s?.bars ?? E.cfg.bars) === 'number' ? (s.bars ?? E.cfg.bars) : BARS()[s?.bars ?? E.cfg.bars ?? V('wide', 'none')] ?? 0);
 
+// panel chrome: a soft blurred bleed of the picture into the black bands, then the title (cfg.panel.title = [[[text, colour], ...], ...])
+let bleedC = null;
+function panelChrome(W, H, PR, t) {
+  const PN = E.cfg.panel, [, y0, , h0] = PR;
+  if ((PN.bleed ?? 0.4) > 0) {
+    if (!bleedC) bleedC = mk(48, Math.max(8, Math.round(48 * h0 / W)));
+    const bx = bleedC.getContext('2d'); bx.drawImage(main, 0, y0, W, h0, 0, 0, bleedC.width, bleedC.height);
+    mg.save(); mg.beginPath(); mg.rect(0, 0, W, y0); mg.rect(0, y0 + h0, W, H - y0 - h0); mg.clip();
+    mg.fillStyle = '#000'; mg.fillRect(0, 0, W, H); mg.globalAlpha = PN.bleed ?? 0.4; mg.imageSmoothingEnabled = true; mg.imageSmoothingQuality = 'high';
+    mg.drawImage(bleedC, 0, 0, bleedC.width, bleedC.height * 0.5, 0, 0, W, y0); mg.drawImage(bleedC, 0, bleedC.height * 0.5, bleedC.width, bleedC.height * 0.5, 0, y0 + h0, W, H - y0 - h0);
+    mg.globalAlpha = 1; const gt = mg.createLinearGradient(0, 0, 0, y0); gt.addColorStop(0, 'rgba(0,0,0,.92)'); gt.addColorStop(0.75, 'rgba(0,0,0,.55)'); gt.addColorStop(1, 'rgba(0,0,0,.25)'); mg.fillStyle = gt; mg.fillRect(0, 0, W, y0);
+    const gb = mg.createLinearGradient(0, y0 + h0, 0, H); gb.addColorStop(0, 'rgba(0,0,0,.25)'); gb.addColorStop(0.3, 'rgba(0,0,0,.6)'); gb.addColorStop(1, 'rgba(0,0,0,.94)'); mg.fillStyle = gb; mg.fillRect(0, y0 + h0, W, H - y0 - h0);
+    mg.restore();
+  }
+  if (PN.title && !(E.shots.find(s => t >= s.start && t < s.end)?.title === false)) {
+    mg.save(); mg.setTransform(E.PX, 0, 0, E.PX, 0, 0); const sz = PN.titleSize || 60, lh = sz * 1.2, y1 = (PN.titleY ?? PN.y * 0.42) - ((PN.title.length - 1) * lh) / 2;
+    mg.font = `900 ${sz}px "${FONTS.ui}"`; mg.textBaseline = 'middle'; mg.textAlign = 'left'; if ('letterSpacing' in mg) mg.letterSpacing = '1px';
+    PN.title.forEach((row, i) => { const ws = row.map(([s]) => mg.measureText(s).width), tot = ws.reduce((a, b) => a + b, 0); let x = E.W / 2 - tot / 2;
+      row.forEach(([s, col], k) => { mg.shadowColor = 'rgba(0,0,0,.9)'; mg.shadowBlur = 10; mg.shadowOffsetY = 4; mg.fillStyle = col; mg.fillText(s, x, y1 + i * lh); x += ws[k]; }); });
+    mg.restore();
+  }
+}
 window.renderFrame = function (f) {
   const t = f / E.fps, i = shotIndexAt(t), shot = E.shots[i], lt = t - shot.start;
   drawShot(bufA, shot, lt);
   const tr = shot.in || { type: 'cut' }, tdur = tr.dur ?? (tr.type === 'whip' ? 0.35 : 0.5);
-  const W = main.width, H = main.height; mg.setTransform(1, 0, 0, 1, 0, 0); mg.globalAlpha = 1; mg.globalCompositeOperation = 'source-over';
+  const W = main.width, H = main.height, PN = E.cfg.panel, PR = PN ? [0, Math.round(PN.y * E.PX), W, Math.round(PN.h * E.PX)] : [0, 0, W, H]; mg.setTransform(1, 0, 0, 1, 0, 0); mg.globalAlpha = 1; mg.globalCompositeOperation = 'source-over';
   const grade = E.style.grade; mg.filter = grade.filter && grade.filter !== 'none' ? grade.filter : 'none';
   if (tr.type !== 'cut' && i > 0 && lt < tdur) {
     const prev = E.shots[i - 1], k = ease.inOut(lt / tdur); drawShot(bufB, prev, t - prev.start);
     if (tr.type === 'fade') { mg.drawImage(bufB, 0, 0); mg.globalAlpha = k; mg.drawImage(bufA, 0, 0); }
-    else if (tr.type === 'dip' || tr.type === 'dipWhite') { const c = tr.type === 'dip' ? '#000' : '#fff'; mg.drawImage(k < 0.5 ? bufB : bufA, 0, 0); mg.filter = 'none'; mg.globalAlpha = k < 0.5 ? k * 2 : (1 - k) * 2; mg.fillStyle = c; mg.fillRect(0, 0, W, H); }
-    else if (tr.type === 'flash') { mg.drawImage(bufA, 0, 0); mg.filter = 'none'; mg.globalAlpha = (1 - lt / tdur) ** 2; mg.fillStyle = '#fff'; mg.fillRect(0, 0, W, H); }
+    else if (tr.type === 'dip' || tr.type === 'dipWhite') { const c = tr.type === 'dip' ? '#000' : '#fff'; mg.drawImage(k < 0.5 ? bufB : bufA, 0, 0); mg.filter = 'none'; mg.globalAlpha = k < 0.5 ? k * 2 : (1 - k) * 2; mg.fillStyle = c; mg.fillRect(...PR); }
+    else if (tr.type === 'flash') { mg.drawImage(bufA, 0, 0); mg.filter = 'none'; mg.globalAlpha = (1 - lt / tdur) ** 2; mg.fillStyle = '#fff'; mg.fillRect(...PR); }
     else if (tr.type === 'whip') { const dir = tr.dir || 1; for (let s = 0; s < 4; s++) { mg.globalAlpha = 0.3; mg.drawImage(bufB, -dir * k * W * 1.1 - dir * s * W * 0.02, 0); mg.drawImage(bufA, dir * (1 - k) * W * 1.1 + dir * s * W * 0.02, 0); } }
     else if (tr.type === 'zoom') { mg.drawImage(bufB, 0, 0); const s = 1.15 - 0.15 * k; mg.globalAlpha = k; mg.translate(W / 2, H / 2); mg.scale(s, s); mg.drawImage(bufA, -W / 2, -H / 2); mg.setTransform(1, 0, 0, 1, 0, 0); }
     else mg.drawImage(bufA, 0, 0);
   } else mg.drawImage(bufA, 0, 0);
   mg.globalAlpha = 1; mg.filter = 'none'; mg.setTransform(1, 0, 0, 1, 0, 0);
-  applyGrade(W, H);
+  applyGrade(W, H, PN ? PR : null);
   if (grade.tint) { mg.globalCompositeOperation = grade.tint[1]; mg.fillStyle = alpha(grade.tint[0], grade.tint[2]); mg.fillRect(0, 0, W, H); mg.globalCompositeOperation = 'source-over'; }
-  if (shot.vignette !== false && grade.vignette > 0) { const v = mg.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.62); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(0,0,0,${grade.vignette})`); mg.fillStyle = v; mg.fillRect(0, 0, W, H); }
+  if (shot.vignette !== false && grade.vignette > 0) { const [vx, vy, vw, vh] = PR, v = mg.createRadialGradient(vx + vw / 2, vy + vh / 2, Math.min(vw, vh) * 0.35, vx + vw / 2, vy + vh / 2, Math.max(vw, vh) * 0.62); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(0,0,0,${grade.vignette})`); mg.fillStyle = v; mg.fillRect(...PR); }
+  if (PN) panelChrome(W, H, PR, t);
   if (grade.grain > 0) { mg.save(); mg.globalAlpha = grade.grain; mg.globalCompositeOperation = 'overlay'; mg.drawImage(grainTiles[f % 4], 0, 0, W, H); mg.restore(); }
   mg.setTransform(E.PX, 0, 0, E.PX, 0, 0);
   const cur = barVal(shot), prevB = i > 0 ? barVal(E.shots[i - 1]) : cur, bar = prevB + (cur - prevB) * ease.inOut(prog(lt, 0, 0.6));

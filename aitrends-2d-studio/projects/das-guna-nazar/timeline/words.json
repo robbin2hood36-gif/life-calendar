@@ -1,0 +1,9410 @@
+{
+ "source": "edge-tts",
+ "words": [
+  {
+   "word": "Subah",
+   "dev": "सुबह",
+   "start": 0.4,
+   "end": 0.751,
+   "line": 0,
+   "cap": 0,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 0.751,
+   "end": 0.904,
+   "line": 0,
+   "cap": 0,
+   "who": "nar"
+  },
+  {
+   "word": "saat",
+   "dev": "सात",
+   "start": 0.904,
+   "end": 1.222,
+   "line": 0,
+   "cap": 0,
+   "who": "nar"
+  },
+  {
+   "word": "baje.",
+   "dev": "बजे।",
+   "start": 1.222,
+   "end": 1.573,
+   "line": 0,
+   "cap": 0,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 2.043,
+   "end": 2.23,
+   "line": 1,
+   "cap": 1,
+   "who": "nar"
+  },
+  {
+   "word": "chhat",
+   "dev": "छत",
+   "start": 2.252,
+   "end": 2.504,
+   "line": 1,
+   "cap": 1,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 2.504,
+   "end": 2.668,
+   "line": 1,
+   "cap": 1,
+   "who": "nar"
+  },
+  {
+   "word": "khade",
+   "dev": "खड़े",
+   "start": 2.668,
+   "end": 2.986,
+   "line": 1,
+   "cap": 1,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 2.986,
+   "end": 3.238,
+   "line": 1,
+   "cap": 1,
+   "who": "nar"
+  },
+  {
+   "word": "Two",
+   "dev": "टू",
+   "start": 3.748,
+   "end": 3.836,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "kilometer",
+   "dev": "किलोमीटर",
+   "start": 3.869,
+   "end": 4.439,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "door,",
+   "dev": "दूर,",
+   "start": 4.439,
+   "end": 4.702,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "mandir",
+   "dev": "मंदिर",
+   "start": 4.812,
+   "end": 5.196,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 5.207,
+   "end": 5.349,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "ghanti",
+   "dev": "घंटी",
+   "start": 5.349,
+   "end": 5.722,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 5.733,
+   "end": 5.897,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 5.974,
+   "end": 6.183,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "makdi",
+   "dev": "मकड़ी",
+   "start": 6.183,
+   "end": 6.555,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "baithi",
+   "dev": "बैठी",
+   "start": 6.555,
+   "end": 6.928,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 6.928,
+   "end": 7.224,
+   "line": 2,
+   "cap": 2,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 7.734,
+   "end": 7.91,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "uske",
+   "dev": "उसके",
+   "start": 7.964,
+   "end": 8.282,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "pair",
+   "dev": "पैर",
+   "start": 8.282,
+   "end": 8.524,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "gin",
+   "dev": "गिन",
+   "start": 8.524,
+   "end": 8.71,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "sakte",
+   "dev": "सकते",
+   "start": 8.732,
+   "end": 9.094,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "ho...",
+   "dev": "हो...",
+   "start": 9.094,
+   "end": 9.346,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "aath.",
+   "dev": "आठ।",
+   "start": 10.195,
+   "end": 10.414,
+   "line": 3,
+   "cap": 3,
+   "who": "nar"
+  },
+  {
+   "word": "Saamne",
+   "dev": "सामने",
+   "start": 11.084,
+   "end": 11.512,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "wali",
+   "dev": "वाली",
+   "start": 11.512,
+   "end": 11.808,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "building",
+   "dev": "बिल्डिंग",
+   "start": 11.808,
+   "end": 12.148,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 12.159,
+   "end": 12.323,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "uncle",
+   "dev": "अंकल",
+   "start": 12.345,
+   "end": 12.74,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "akhbaar",
+   "dev": "अख़बार",
+   "start": 12.762,
+   "end": 13.179,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "padh",
+   "dev": "पढ़",
+   "start": 13.179,
+   "end": 13.387,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "rahe",
+   "dev": "रहे",
+   "start": 13.387,
+   "end": 13.705,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 13.705,
+   "end": 14.396,
+   "line": 4,
+   "cap": 4,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 14.866,
+   "end": 15.052,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "bhi",
+   "dev": "भी",
+   "start": 15.052,
+   "end": 15.228,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "padh",
+   "dev": "पढ़",
+   "start": 15.228,
+   "end": 15.425,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "rahe",
+   "dev": "रहे",
+   "start": 15.425,
+   "end": 15.743,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "ho...",
+   "dev": "हो...",
+   "start": 15.743,
+   "end": 15.984,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "ulta.",
+   "dev": "उल्टा।",
+   "start": 16.811,
+   "end": 17.184,
+   "line": 5,
+   "cap": 5,
+   "who": "nar"
+  },
+  {
+   "word": "Neeche",
+   "dev": "नीचे",
+   "start": 17.814,
+   "end": 18.176,
+   "line": 6,
+   "cap": 6,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 18.176,
+   "end": 18.362,
+   "line": 6,
+   "cap": 6,
+   "who": "nar"
+  },
+  {
+   "word": "maa",
+   "dev": "माँ",
+   "start": 18.362,
+   "end": 18.538,
+   "line": 6,
+   "cap": 6,
+   "who": "nar"
+  },
+  {
+   "word": "chillaati",
+   "dev": "चिल्लाती",
+   "start": 18.538,
+   "end": 19.064,
+   "line": 6,
+   "cap": 6,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 19.064,
+   "end": 19.338,
+   "line": 6,
+   "cap": 6,
+   "who": "nar"
+  },
+  {
+   "word": "Arjun!",
+   "dev": "अर्जुन!",
+   "start": 19.758,
+   "end": 20.418,
+   "line": 7,
+   "cap": 7,
+   "who": "maa"
+  },
+  {
+   "word": "Chai!",
+   "dev": "चाय!",
+   "start": 21.213,
+   "end": 21.78,
+   "line": 7,
+   "cap": 8,
+   "who": "maa"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 22.62,
+   "end": 22.795,
+   "line": 8,
+   "cap": 9,
+   "who": "nar"
+  },
+  {
+   "word": "cup",
+   "dev": "कप",
+   "start": 22.817,
+   "end": 23.026,
+   "line": 8,
+   "cap": 9,
+   "who": "nar"
+  },
+  {
+   "word": "uthaate",
+   "dev": "उठाते",
+   "start": 23.037,
+   "end": 23.519,
+   "line": 8,
+   "cap": 9,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 23.519,
+   "end": 23.782,
+   "line": 8,
+   "cap": 9,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 24.62,
+   "end": 24.796,
+   "line": 8,
+   "cap": 10,
+   "who": "nar"
+  },
+  {
+   "word": "ruk",
+   "dev": "रुक",
+   "start": 24.796,
+   "end": 24.982,
+   "line": 8,
+   "cap": 10,
+   "who": "nar"
+  },
+  {
+   "word": "jaate",
+   "dev": "जाते",
+   "start": 24.982,
+   "end": 25.355,
+   "line": 8,
+   "cap": 10,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 25.355,
+   "end": 25.618,
+   "line": 8,
+   "cap": 10,
+   "who": "nar"
+  },
+  {
+   "word": "Chai",
+   "dev": "चाय",
+   "start": 26.128,
+   "end": 26.38,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 26.391,
+   "end": 26.578,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 26.644,
+   "end": 26.852,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "chhoti",
+   "dev": "छोटी",
+   "start": 26.863,
+   "end": 27.203,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "si",
+   "dev": "सी",
+   "start": 27.214,
+   "end": 27.389,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "cheenti",
+   "dev": "चींटी",
+   "start": 27.411,
+   "end": 27.762,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "tair",
+   "dev": "तैर",
+   "start": 27.762,
+   "end": 27.981,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "rahi",
+   "dev": "रही",
+   "start": 27.981,
+   "end": 28.288,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 28.288,
+   "end": 28.562,
+   "line": 9,
+   "cap": 11,
+   "who": "nar"
+  },
+  {
+   "word": "Maa",
+   "dev": "माँ",
+   "start": 29.072,
+   "end": 29.292,
+   "line": 10,
+   "cap": 12,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 29.292,
+   "end": 29.456,
+   "line": 10,
+   "cap": 12,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 29.456,
+   "end": 29.73,
+   "line": 10,
+   "cap": 12,
+   "who": "nar"
+  },
+  {
+   "word": "dikhi.",
+   "dev": "दिखी।",
+   "start": 29.73,
+   "end": 30.092,
+   "line": 10,
+   "cap": 12,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhe...",
+   "dev": "तुम्हें...",
+   "start": 30.562,
+   "end": 30.935,
+   "line": 11,
+   "cap": 13,
+   "who": "nar"
+  },
+  {
+   "word": "sab",
+   "dev": "सब",
+   "start": 31.773,
+   "end": 32.036,
+   "line": 11,
+   "cap": 13,
+   "who": "nar"
+  },
+  {
+   "word": "dikhta",
+   "dev": "दिखता",
+   "start": 32.047,
+   "end": 32.464,
+   "line": 11,
+   "cap": 13,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 32.464,
+   "end": 32.738,
+   "line": 11,
+   "cap": 13,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhara",
+   "dev": "तुम्हारा",
+   "start": 33.408,
+   "end": 33.825,
+   "line": 12,
+   "cap": 14,
+   "who": "nar"
+  },
+  {
+   "word": "naam",
+   "dev": "नाम",
+   "start": 33.825,
+   "end": 34.121,
+   "line": 12,
+   "cap": 14,
+   "who": "nar"
+  },
+  {
+   "word": "Arjun",
+   "dev": "अर्जुन",
+   "start": 34.154,
+   "end": 34.504,
+   "line": 12,
+   "cap": 14,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 34.526,
+   "end": 34.833,
+   "line": 12,
+   "cap": 14,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 35.263,
+   "end": 35.45,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "tumhari",
+   "dev": "तुम्हारी",
+   "start": 35.494,
+   "end": 35.965,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "aankhein...",
+   "dev": "आँखें...",
+   "start": 36.009,
+   "end": 36.524,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "das",
+   "dev": "दस",
+   "start": 37.351,
+   "end": 37.647,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "guna",
+   "dev": "गुना",
+   "start": 37.648,
+   "end": 37.911,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "tez",
+   "dev": "तेज़",
+   "start": 37.911,
+   "end": 38.24,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 38.24,
+   "end": 38.777,
+   "line": 13,
+   "cap": 15,
+   "who": "nar"
+  },
+  {
+   "word": "Eye",
+   "dev": "आई",
+   "start": 39.687,
+   "end": 39.906,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "doctor",
+   "dev": "डॉक्टर",
+   "start": 39.906,
+   "end": 40.29,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 40.29,
+   "end": 40.443,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "chart",
+   "dev": "चार्ट",
+   "start": 40.454,
+   "end": 40.761,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "yaad",
+   "dev": "याद",
+   "start": 40.761,
+   "end": 41.036,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "hai?",
+   "dev": "है?",
+   "start": 41.036,
+   "end": 41.332,
+   "line": 14,
+   "cap": 16,
+   "who": "nar"
+  },
+  {
+   "word": "Normal",
+   "dev": "नॉर्मल",
+   "start": 41.842,
+   "end": 42.313,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "nazar",
+   "dev": "नज़र",
+   "start": 42.313,
+   "end": 42.609,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 42.609,
+   "end": 42.763,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "kehte",
+   "dev": "कहते",
+   "start": 42.763,
+   "end": 43.146,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "hain",
+   "dev": "हैं",
+   "start": 43.157,
+   "end": 43.344,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "six",
+   "dev": "सिक्स",
+   "start": 43.344,
+   "end": 43.673,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "by",
+   "dev": "बाय",
+   "start": 43.673,
+   "end": 43.914,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "six.",
+   "dev": "सिक्स।",
+   "start": 43.914,
+   "end": 44.287,
+   "line": 15,
+   "cap": 17,
+   "who": "nar"
+  },
+  {
+   "word": "Matlab",
+   "dev": "मतलब",
+   "start": 44.757,
+   "end": 45.162,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "six",
+   "dev": "सिक्स",
+   "start": 45.162,
+   "end": 45.469,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "meter",
+   "dev": "मीटर",
+   "start": 45.469,
+   "end": 45.82,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 45.82,
+   "end": 46.029,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "woh",
+   "dev": "वो",
+   "start": 46.029,
+   "end": 46.193,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "line",
+   "dev": "लाइन",
+   "start": 46.193,
+   "end": 46.445,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "padhna,",
+   "dev": "पढ़ना,",
+   "start": 46.467,
+   "end": 46.895,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "jo",
+   "dev": "जो",
+   "start": 47.125,
+   "end": 47.377,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 47.454,
+   "end": 47.662,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "aam",
+   "dev": "आम",
+   "start": 47.728,
+   "end": 47.969,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 48.035,
+   "end": 48.463,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "six",
+   "dev": "सिक्स",
+   "start": 48.463,
+   "end": 48.759,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "meter",
+   "dev": "मीटर",
+   "start": 48.759,
+   "end": 49.11,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 49.11,
+   "end": 49.263,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "padhta",
+   "dev": "पढ़ता",
+   "start": 49.274,
+   "end": 49.68,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 49.68,
+   "end": 49.954,
+   "line": 16,
+   "cap": 18,
+   "who": "nar"
+  },
+  {
+   "word": "Tum?",
+   "dev": "तुम?",
+   "start": 50.504,
+   "end": 50.701,
+   "line": 17,
+   "cap": 19,
+   "who": "nar"
+  },
+  {
+   "word": "Six",
+   "dev": "सिक्स",
+   "start": 51.171,
+   "end": 51.478,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "meter",
+   "dev": "मीटर",
+   "start": 51.478,
+   "end": 51.84,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 51.84,
+   "end": 52.027,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "woh",
+   "dev": "वो",
+   "start": 52.027,
+   "end": 52.213,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "padhte",
+   "dev": "पढ़ते",
+   "start": 52.213,
+   "end": 52.608,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "ho...",
+   "dev": "हो...",
+   "start": 52.608,
+   "end": 52.871,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "jo",
+   "dev": "जो",
+   "start": 53.709,
+   "end": 53.961,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "baaki",
+   "dev": "बाकी",
+   "start": 53.961,
+   "end": 54.323,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "log",
+   "dev": "लोग",
+   "start": 54.345,
+   "end": 54.63,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "sixty",
+   "dev": "सिक्स्टी",
+   "start": 54.63,
+   "end": 55.058,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "centimeter",
+   "dev": "सेंटीमीटर",
+   "start": 55.058,
+   "end": 55.738,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 55.738,
+   "end": 55.891,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "padhte",
+   "dev": "पढ़ते",
+   "start": 55.902,
+   "end": 56.308,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 56.308,
+   "end": 57.01,
+   "line": 18,
+   "cap": 20,
+   "who": "nar"
+  },
+  {
+   "word": "Doctor",
+   "dev": "डॉक्टर",
+   "start": 57.6,
+   "end": 58.038,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "chart",
+   "dev": "चार्ट",
+   "start": 58.049,
+   "end": 58.378,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 58.378,
+   "end": 58.543,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "ungli",
+   "dev": "उंगली",
+   "start": 58.564,
+   "end": 58.915,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "rakhta",
+   "dev": "रखता",
+   "start": 58.937,
+   "end": 59.299,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 59.299,
+   "end": 59.573,
+   "line": 19,
+   "cap": 21,
+   "who": "nar"
+  },
+  {
+   "word": "Beta,",
+   "dev": "बेटा,",
+   "start": 60.003,
+   "end": 60.472,
+   "line": 20,
+   "cap": 22,
+   "who": "doc"
+  },
+  {
+   "word": "aakhri",
+   "dev": "आख़िरी",
+   "start": 60.833,
+   "end": 61.277,
+   "line": 20,
+   "cap": 22,
+   "who": "doc"
+  },
+  {
+   "word": "line?",
+   "dev": "लाइन?",
+   "start": 61.289,
+   "end": 61.698,
+   "line": 20,
+   "cap": 22,
+   "who": "doc"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 62.248,
+   "end": 62.39,
+   "line": 21,
+   "cap": 23,
+   "who": "nar"
+  },
+  {
+   "word": "padhte",
+   "dev": "पढ़ते",
+   "start": 62.401,
+   "end": 62.796,
+   "line": 21,
+   "cap": 23,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 62.796,
+   "end": 63.048,
+   "line": 21,
+   "cap": 23,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 63.876,
+   "end": 64.007,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "uske",
+   "dev": "उसके",
+   "start": 64.117,
+   "end": 64.424,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "neeche",
+   "dev": "नीचे",
+   "start": 64.424,
+   "end": 64.764,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "chhapa",
+   "dev": "छपा",
+   "start": 64.786,
+   "end": 65.115,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "printer",
+   "dev": "प्रिंटर",
+   "start": 65.126,
+   "end": 65.498,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 65.498,
+   "end": 65.652,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "naam.",
+   "dev": "नाम।",
+   "start": 65.652,
+   "end": 65.959,
+   "line": 21,
+   "cap": 24,
+   "who": "nar"
+  },
+  {
+   "word": "Ye...",
+   "dev": "ये...",
+   "start": 66.509,
+   "end": 66.797,
+   "line": 22,
+   "cap": 25,
+   "who": "doc"
+  },
+  {
+   "word": "ye",
+   "dev": "ये",
+   "start": 67.194,
+   "end": 67.35,
+   "line": 22,
+   "cap": 25,
+   "who": "doc"
+  },
+  {
+   "word": "kaise?",
+   "dev": "कैसे?",
+   "start": 67.362,
+   "end": 67.879,
+   "line": 22,
+   "cap": 25,
+   "who": "doc"
+  },
+  {
+   "word": "Lekin",
+   "dev": "लेकिन",
+   "start": 68.629,
+   "end": 69.013,
+   "line": 23,
+   "cap": 26,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 69.111,
+   "end": 69.32,
+   "line": 23,
+   "cap": 26,
+   "who": "nar"
+  },
+  {
+   "word": "rule",
+   "dev": "रूल",
+   "start": 69.32,
+   "end": 69.583,
+   "line": 23,
+   "cap": 26,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 69.583,
+   "end": 69.901,
+   "line": 23,
+   "cap": 26,
+   "who": "nar"
+  },
+  {
+   "word": "Aankhein",
+   "dev": "आँखें",
+   "start": 70.411,
+   "end": 70.795,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "das",
+   "dev": "दस",
+   "start": 70.795,
+   "end": 71.058,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "guna",
+   "dev": "गुना",
+   "start": 71.058,
+   "end": 71.321,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "tez",
+   "dev": "तेज़",
+   "start": 71.321,
+   "end": 71.628,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "ho",
+   "dev": "हो",
+   "start": 71.628,
+   "end": 71.76,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "gayin.",
+   "dev": "गईं।",
+   "start": 71.76,
+   "end": 72.067,
+   "line": 24,
+   "cap": 27,
+   "who": "nar"
+  },
+  {
+   "word": "Dimaag",
+   "dev": "दिमाग़",
+   "start": 72.992,
+   "end": 73.398,
+   "line": 24,
+   "cap": 28,
+   "who": "nar"
+  },
+  {
+   "word": "nahi.",
+   "dev": "नहीं।",
+   "start": 73.398,
+   "end": 73.738,
+   "line": 24,
+   "cap": 28,
+   "who": "nar"
+  },
+  {
+   "word": "Jitna",
+   "dev": "जितना",
+   "start": 74.248,
+   "end": 74.665,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "zyada",
+   "dev": "ज़्यादा",
+   "start": 74.665,
+   "end": 75.059,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "dikhta",
+   "dev": "दिखता",
+   "start": 75.059,
+   "end": 75.454,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "hai,",
+   "dev": "है,",
+   "start": 75.454,
+   "end": 75.673,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "dimaag",
+   "dev": "दिमाग़",
+   "start": 75.783,
+   "end": 76.211,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "utna",
+   "dev": "उतना",
+   "start": 76.222,
+   "end": 76.562,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "jaldi",
+   "dev": "जल्दी",
+   "start": 76.562,
+   "end": 76.902,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "thakta",
+   "dev": "थकता",
+   "start": 76.913,
+   "end": 77.274,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 77.274,
+   "end": 77.548,
+   "line": 25,
+   "cap": 29,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 78.018,
+   "end": 78.227,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 78.26,
+   "end": 78.512,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "dekhna",
+   "dev": "देखना",
+   "start": 78.512,
+   "end": 78.918,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "band",
+   "dev": "बंद",
+   "start": 78.918,
+   "end": 79.181,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 79.203,
+   "end": 79.444,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "kar",
+   "dev": "कर",
+   "start": 79.444,
+   "end": 79.63,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "sakte.",
+   "dev": "सकते।",
+   "start": 79.63,
+   "end": 80.047,
+   "line": 26,
+   "cap": 30,
+   "who": "nar"
+  },
+  {
+   "word": "Toh",
+   "dev": "तो",
+   "start": 80.717,
+   "end": 80.838,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 80.838,
+   "end": 81.068,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "ho",
+   "dev": "हो",
+   "start": 81.068,
+   "end": 81.243,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "agar",
+   "dev": "अगर",
+   "start": 81.243,
+   "end": 81.506,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "tumhari",
+   "dev": "तुम्हारी",
+   "start": 81.506,
+   "end": 81.967,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "aankhein",
+   "dev": "आँखें",
+   "start": 82.011,
+   "end": 82.373,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "das",
+   "dev": "दस",
+   "start": 82.373,
+   "end": 82.636,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "guna",
+   "dev": "गुना",
+   "start": 82.636,
+   "end": 82.877,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "tez",
+   "dev": "तेज़",
+   "start": 82.877,
+   "end": 83.173,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "hon?",
+   "dev": "हों?",
+   "start": 83.173,
+   "end": 83.381,
+   "line": 27,
+   "cap": 31,
+   "who": "nar"
+  },
+  {
+   "word": "School.",
+   "dev": "स्कूल।",
+   "start": 84.531,
+   "end": 84.893,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 85.753,
+   "end": 85.951,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "last",
+   "dev": "लास्ट",
+   "start": 85.951,
+   "end": 86.247,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "bench",
+   "dev": "बेंच",
+   "start": 86.247,
+   "end": 86.554,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 86.554,
+   "end": 86.729,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 86.729,
+   "end": 86.992,
+   "line": 28,
+   "cap": 32,
+   "who": "nar"
+  },
+  {
+   "word": "Board",
+   "dev": "बोर्ड",
+   "start": 87.462,
+   "end": 87.769,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 87.78,
+   "end": 87.934,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "likhaawat",
+   "dev": "लिखावट",
+   "start": 87.967,
+   "end": 88.416,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "tumhare",
+   "dev": "तुम्हारे",
+   "start": 88.416,
+   "end": 88.899,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "liye",
+   "dev": "लिए",
+   "start": 88.932,
+   "end": 89.162,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "newspaper",
+   "dev": "न्यूज़पेपर",
+   "start": 89.162,
+   "end": 89.798,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 89.798,
+   "end": 89.951,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "headline",
+   "dev": "हेडलाइन",
+   "start": 89.962,
+   "end": 90.434,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 90.434,
+   "end": 90.741,
+   "line": 29,
+   "cap": 33,
+   "who": "nar"
+  },
+  {
+   "word": "Plus:",
+   "dev": "प्लस:",
+   "start": 91.251,
+   "end": 91.525,
+   "line": 30,
+   "cap": 34,
+   "who": "nar"
+  },
+  {
+   "word": "chashma",
+   "dev": "चश्मा",
+   "start": 91.58,
+   "end": 91.985,
+   "line": 30,
+   "cap": 34,
+   "who": "nar"
+  },
+  {
+   "word": "kabhi",
+   "dev": "कभी",
+   "start": 91.985,
+   "end": 92.281,
+   "line": 30,
+   "cap": 34,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 92.281,
+   "end": 92.523,
+   "line": 30,
+   "cap": 34,
+   "who": "nar"
+  },
+  {
+   "word": "lagega.",
+   "dev": "लगेगा।",
+   "start": 92.523,
+   "end": 92.972,
+   "line": 30,
+   "cap": 34,
+   "who": "nar"
+  },
+  {
+   "word": "Minus:",
+   "dev": "माइनस:",
+   "start": 93.482,
+   "end": 93.976,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "teacher",
+   "dev": "टीचर",
+   "start": 94.019,
+   "end": 94.436,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 94.436,
+   "end": 94.59,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "naak",
+   "dev": "नाक",
+   "start": 94.59,
+   "end": 94.886,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 94.886,
+   "end": 95.039,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "baal",
+   "dev": "बाल",
+   "start": 95.039,
+   "end": 95.302,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "bhi",
+   "dev": "भी",
+   "start": 95.313,
+   "end": 95.467,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "dikhte",
+   "dev": "दिखते",
+   "start": 95.489,
+   "end": 95.862,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 95.862,
+   "end": 96.541,
+   "line": 31,
+   "cap": 35,
+   "who": "nar"
+  },
+  {
+   "word": "Roz.",
+   "dev": "रोज़।",
+   "start": 97.358,
+   "end": 97.698,
+   "line": 31,
+   "cap": 36,
+   "who": "nar"
+  },
+  {
+   "word": "Cricket",
+   "dev": "क्रिकेट",
+   "start": 98.448,
+   "end": 98.798,
+   "line": 32,
+   "cap": 37,
+   "who": "nar"
+  },
+  {
+   "word": "ground.",
+   "dev": "ग्राउंड।",
+   "start": 98.82,
+   "end": 99.204,
+   "line": 32,
+   "cap": 37,
+   "who": "nar"
+  },
+  {
+   "word": "Bowler",
+   "dev": "बॉलर",
+   "start": 99.634,
+   "end": 99.996,
+   "line": 33,
+   "cap": 38,
+   "who": "nar"
+  },
+  {
+   "word": "ball",
+   "dev": "बॉल",
+   "start": 99.996,
+   "end": 100.281,
+   "line": 33,
+   "cap": 38,
+   "who": "nar"
+  },
+  {
+   "word": "chhodta",
+   "dev": "छोड़ता",
+   "start": 100.281,
+   "end": 100.72,
+   "line": 33,
+   "cap": 38,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 100.72,
+   "end": 100.983,
+   "line": 33,
+   "cap": 38,
+   "who": "nar"
+  },
+  {
+   "word": "Baaki",
+   "dev": "बाकी",
+   "start": 101.413,
+   "end": 101.796,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "sab",
+   "dev": "सब",
+   "start": 101.796,
+   "end": 102.082,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 102.092,
+   "end": 102.268,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 102.323,
+   "end": 102.542,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "laal",
+   "dev": "लाल",
+   "start": 102.553,
+   "end": 102.871,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "dhabba",
+   "dev": "धब्बा",
+   "start": 102.871,
+   "end": 103.255,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "dikhta",
+   "dev": "दिखता",
+   "start": 103.255,
+   "end": 103.639,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 103.639,
+   "end": 103.924,
+   "line": 34,
+   "cap": 39,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhe?",
+   "dev": "तुम्हें?",
+   "start": 104.394,
+   "end": 104.755,
+   "line": 35,
+   "cap": 40,
+   "who": "nar"
+  },
+  {
+   "word": "Seam.",
+   "dev": "सीम।",
+   "start": 105.627,
+   "end": 105.955,
+   "line": 35,
+   "cap": 40,
+   "who": "nar"
+  },
+  {
+   "word": "Silaai.",
+   "dev": "सिलाई।",
+   "start": 106.811,
+   "end": 107.293,
+   "line": 35,
+   "cap": 40,
+   "who": "nar"
+  },
+  {
+   "word": "Ball",
+   "dev": "बॉल",
+   "start": 107.763,
+   "end": 108.07,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "kis",
+   "dev": "किस",
+   "start": 108.081,
+   "end": 108.3,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "taraf",
+   "dev": "तरफ़",
+   "start": 108.3,
+   "end": 108.618,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "ghoomegi...",
+   "dev": "घूमेगी...",
+   "start": 108.618,
+   "end": 109.2,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 110.082,
+   "end": 110.257,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "pehle",
+   "dev": "पहले",
+   "start": 110.257,
+   "end": 110.597,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "hi",
+   "dev": "ही",
+   "start": 110.619,
+   "end": 110.739,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "jaante",
+   "dev": "जानते",
+   "start": 110.761,
+   "end": 111.167,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 111.167,
+   "end": 111.43,
+   "line": 36,
+   "cap": 41,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhara",
+   "dev": "तुम्हारा",
+   "start": 111.94,
+   "end": 112.357,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "dost",
+   "dev": "दोस्त",
+   "start": 112.357,
+   "end": 112.708,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "Kabir",
+   "dev": "कबीर",
+   "start": 112.741,
+   "end": 113.059,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "sar",
+   "dev": "सर",
+   "start": 113.059,
+   "end": 113.289,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "pakad",
+   "dev": "पकड़",
+   "start": 113.289,
+   "end": 113.607,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "leta",
+   "dev": "लेता",
+   "start": 113.607,
+   "end": 113.947,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 113.947,
+   "end": 114.232,
+   "line": 37,
+   "cap": 42,
+   "who": "nar"
+  },
+  {
+   "word": "Bhai.",
+   "dev": "भाई।",
+   "start": 114.662,
+   "end": 115.22,
+   "line": 38,
+   "cap": 43,
+   "who": "kabir"
+  },
+  {
+   "word": "Tu",
+   "dev": "तू",
+   "start": 115.572,
+   "end": 115.739,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 115.75,
+   "end": 116.219,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "hai",
+   "dev": "है",
+   "start": 116.23,
+   "end": 116.61,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "ya",
+   "dev": "या",
+   "start": 116.621,
+   "end": 116.766,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "CCTV",
+   "dev": "सीसीटीवी",
+   "start": 116.777,
+   "end": 117.413,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "camera?",
+   "dev": "कैमरा?",
+   "start": 117.424,
+   "end": 117.938,
+   "line": 38,
+   "cap": 44,
+   "who": "kabir"
+  },
+  {
+   "word": "Raat",
+   "dev": "रात",
+   "start": 118.688,
+   "end": 119.017,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 119.017,
+   "end": 119.17,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 119.17,
+   "end": 119.368,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "chaand",
+   "dev": "चाँद",
+   "start": 119.411,
+   "end": 119.696,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "dekhte",
+   "dev": "देखते",
+   "start": 119.697,
+   "end": 120.113,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 120.113,
+   "end": 120.365,
+   "line": 39,
+   "cap": 45,
+   "who": "nar"
+  },
+  {
+   "word": "Bina",
+   "dev": "बिना",
+   "start": 121.215,
+   "end": 121.532,
+   "line": 39,
+   "cap": 46,
+   "who": "nar"
+  },
+  {
+   "word": "telescope.",
+   "dev": "टेलीस्कोप।",
+   "start": 121.532,
+   "end": 122.168,
+   "line": 39,
+   "cap": 46,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 122.638,
+   "end": 122.803,
+   "line": 40,
+   "cap": 47,
+   "who": "nar"
+  },
+  {
+   "word": "craters...",
+   "dev": "क्रेटर्स...",
+   "start": 122.825,
+   "end": 123.362,
+   "line": 40,
+   "cap": 47,
+   "who": "nar"
+  },
+  {
+   "word": "gin",
+   "dev": "गिन",
+   "start": 124.178,
+   "end": 124.398,
+   "line": 40,
+   "cap": 47,
+   "who": "nar"
+  },
+  {
+   "word": "lete",
+   "dev": "लेते",
+   "start": 124.496,
+   "end": 124.759,
+   "line": 40,
+   "cap": 47,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 124.759,
+   "end": 125.023,
+   "line": 40,
+   "cap": 47,
+   "who": "nar"
+  },
+  {
+   "word": "Phir",
+   "dev": "फिर",
+   "start": 125.853,
+   "end": 126.061,
+   "line": 41,
+   "cap": 48,
+   "who": "nar"
+  },
+  {
+   "word": "aata",
+   "dev": "आता",
+   "start": 126.116,
+   "end": 126.423,
+   "line": 41,
+   "cap": 48,
+   "who": "nar"
+  },
+  {
+   "word": "hai",
+   "dev": "है",
+   "start": 126.423,
+   "end": 126.587,
+   "line": 41,
+   "cap": 48,
+   "who": "nar"
+  },
+  {
+   "word": "archery.",
+   "dev": "आर्चरी।",
+   "start": 126.664,
+   "end": 127.19,
+   "line": 41,
+   "cap": 48,
+   "who": "nar"
+  },
+  {
+   "word": "Coach",
+   "dev": "कोच",
+   "start": 127.66,
+   "end": 127.934,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "Mehra",
+   "dev": "मेहरा",
+   "start": 127.934,
+   "end": 128.296,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "tumhe",
+   "dev": "तुम्हें",
+   "start": 128.296,
+   "end": 128.636,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "seventy",
+   "dev": "सेवेंटी",
+   "start": 128.636,
+   "end": 129.119,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "meter",
+   "dev": "मीटर",
+   "start": 129.141,
+   "end": 129.48,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "door",
+   "dev": "दूर",
+   "start": 129.48,
+   "end": 129.722,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "khada",
+   "dev": "खड़ा",
+   "start": 129.744,
+   "end": 130.051,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "karte",
+   "dev": "करते",
+   "start": 130.051,
+   "end": 130.412,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 130.423,
+   "end": 131.092,
+   "line": 42,
+   "cap": 49,
+   "who": "nar"
+  },
+  {
+   "word": "Olympic",
+   "dev": "ओलंपिक",
+   "start": 131.522,
+   "end": 131.994,
+   "line": 43,
+   "cap": 50,
+   "who": "nar"
+  },
+  {
+   "word": "distance.",
+   "dev": "डिस्टेंस।",
+   "start": 131.994,
+   "end": 132.542,
+   "line": 43,
+   "cap": 50,
+   "who": "nar"
+  },
+  {
+   "word": "Target",
+   "dev": "टारगेट",
+   "start": 133.052,
+   "end": 133.469,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 133.48,
+   "end": 133.6,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "beech",
+   "dev": "बीच",
+   "start": 133.6,
+   "end": 133.885,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 133.896,
+   "end": 134.061,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "gola,",
+   "dev": "गोला,",
+   "start": 134.061,
+   "end": 134.444,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "ten",
+   "dev": "टेन",
+   "start": 134.653,
+   "end": 134.883,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "ring,",
+   "dev": "रिंग,",
+   "start": 134.905,
+   "end": 135.157,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "sirf",
+   "dev": "सिर्फ़",
+   "start": 135.289,
+   "end": 135.64,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "twelve",
+   "dev": "ट्वेल्व",
+   "start": 135.651,
+   "end": 135.958,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "centimeter",
+   "dev": "सेंटीमीटर",
+   "start": 135.958,
+   "end": 136.583,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 136.583,
+   "end": 136.758,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "hota",
+   "dev": "होता",
+   "start": 136.758,
+   "end": 137.098,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 137.098,
+   "end": 137.372,
+   "line": 44,
+   "cap": 51,
+   "who": "nar"
+  },
+  {
+   "word": "Aam",
+   "dev": "आम",
+   "start": 137.842,
+   "end": 138.061,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "tirandaaz",
+   "dev": "तीरंदाज़",
+   "start": 138.105,
+   "end": 138.752,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 138.752,
+   "end": 138.895,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "woh",
+   "dev": "वो",
+   "start": 138.895,
+   "end": 139.125,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 139.18,
+   "end": 139.388,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "bindu",
+   "dev": "बिंदु",
+   "start": 139.388,
+   "end": 139.706,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "lagta",
+   "dev": "लगता",
+   "start": 139.706,
+   "end": 140.09,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 140.09,
+   "end": 140.375,
+   "line": 45,
+   "cap": 52,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhe?",
+   "dev": "तुम्हें?",
+   "start": 140.845,
+   "end": 141.207,
+   "line": 46,
+   "cap": 53,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 142.078,
+   "end": 142.275,
+   "line": 46,
+   "cap": 53,
+   "who": "nar"
+  },
+  {
+   "word": "poori",
+   "dev": "पूरी",
+   "start": 142.297,
+   "end": 142.626,
+   "line": 46,
+   "cap": 53,
+   "who": "nar"
+  },
+  {
+   "word": "thaali.",
+   "dev": "थाली।",
+   "start": 142.648,
+   "end": 143.065,
+   "line": 46,
+   "cap": 53,
+   "who": "nar"
+  },
+  {
+   "word": "Pehla",
+   "dev": "पहला",
+   "start": 143.695,
+   "end": 143.991,
+   "line": 47,
+   "cap": 54,
+   "who": "nar"
+  },
+  {
+   "word": "teer.",
+   "dev": "तीर।",
+   "start": 143.991,
+   "end": 144.287,
+   "line": 47,
+   "cap": 54,
+   "who": "nar"
+  },
+  {
+   "word": "Ten.",
+   "dev": "टेन।",
+   "start": 145.169,
+   "end": 145.388,
+   "line": 47,
+   "cap": 54,
+   "who": "nar"
+  },
+  {
+   "word": "Doosra.",
+   "dev": "दूसरा।",
+   "start": 145.938,
+   "end": 146.399,
+   "line": 48,
+   "cap": 55,
+   "who": "nar"
+  },
+  {
+   "word": "Ten.",
+   "dev": "टेन।",
+   "start": 147.237,
+   "end": 147.456,
+   "line": 48,
+   "cap": 55,
+   "who": "nar"
+  },
+  {
+   "word": "Teesra...",
+   "dev": "तीसरा...",
+   "start": 148.006,
+   "end": 148.423,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "pichhle",
+   "dev": "पिछले",
+   "start": 149.294,
+   "end": 149.645,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "teer",
+   "dev": "तीर",
+   "start": 149.645,
+   "end": 149.93,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 149.93,
+   "end": 150.083,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "cheer",
+   "dev": "चीर",
+   "start": 150.105,
+   "end": 150.39,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "deta",
+   "dev": "देता",
+   "start": 150.39,
+   "end": 150.741,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 150.741,
+   "end": 151.015,
+   "line": 49,
+   "cap": 56,
+   "who": "nar"
+  },
+  {
+   "word": "Coach",
+   "dev": "कोच",
+   "start": 151.685,
+   "end": 151.948,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "Mehra",
+   "dev": "मेहरा",
+   "start": 151.959,
+   "end": 152.321,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "der",
+   "dev": "देर",
+   "start": 152.321,
+   "end": 152.595,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "tak",
+   "dev": "तक",
+   "start": 152.595,
+   "end": 152.815,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "chup",
+   "dev": "चुप",
+   "start": 152.836,
+   "end": 153.045,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "rehte",
+   "dev": "रहते",
+   "start": 153.056,
+   "end": 153.44,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 153.44,
+   "end": 154.097,
+   "line": 50,
+   "cap": 57,
+   "who": "nar"
+  },
+  {
+   "word": "National",
+   "dev": "नेशनल",
+   "start": 154.767,
+   "end": 155.381,
+   "line": 51,
+   "cap": 58,
+   "who": "coach"
+  },
+  {
+   "word": "trials.",
+   "dev": "ट्रायल्स।",
+   "start": 155.381,
+   "end": 156.006,
+   "line": 51,
+   "cap": 58,
+   "who": "coach"
+  },
+  {
+   "word": "Agle",
+   "dev": "अगले",
+   "start": 156.324,
+   "end": 156.713,
+   "line": 51,
+   "cap": 59,
+   "who": "coach"
+  },
+  {
+   "word": "hafte.",
+   "dev": "हफ़्ते।",
+   "start": 156.713,
+   "end": 157.291,
+   "line": 51,
+   "cap": 59,
+   "who": "coach"
+  },
+  {
+   "word": "Lekin",
+   "dev": "लेकिन",
+   "start": 158.201,
+   "end": 158.574,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "asli",
+   "dev": "असली",
+   "start": 158.64,
+   "end": 158.99,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "problem...",
+   "dev": "प्रॉब्लम...",
+   "start": 158.99,
+   "end": 159.506,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "yahin",
+   "dev": "यहीं",
+   "start": 160.333,
+   "end": 160.64,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 160.64,
+   "end": 160.815,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "shuru",
+   "dev": "शुरू",
+   "start": 160.815,
+   "end": 161.122,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "hoti",
+   "dev": "होती",
+   "start": 161.122,
+   "end": 161.44,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 161.44,
+   "end": 161.726,
+   "line": 52,
+   "cap": 60,
+   "who": "nar"
+  },
+  {
+   "word": "Kabir",
+   "dev": "कबीर",
+   "start": 162.315,
+   "end": 162.655,
+   "line": 53,
+   "cap": 61,
+   "who": "nar"
+  },
+  {
+   "word": "tumse",
+   "dev": "तुमसे",
+   "start": 162.655,
+   "end": 163.039,
+   "line": 53,
+   "cap": 61,
+   "who": "nar"
+  },
+  {
+   "word": "baat",
+   "dev": "बात",
+   "start": 163.039,
+   "end": 163.302,
+   "line": 53,
+   "cap": 61,
+   "who": "nar"
+  },
+  {
+   "word": "karta",
+   "dev": "करता",
+   "start": 163.313,
+   "end": 163.653,
+   "line": 53,
+   "cap": 61,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 163.653,
+   "end": 163.927,
+   "line": 53,
+   "cap": 61,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 164.357,
+   "end": 164.544,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "uske",
+   "dev": "उसके",
+   "start": 164.599,
+   "end": 164.873,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "chehre",
+   "dev": "चेहरे",
+   "start": 164.906,
+   "end": 165.224,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 165.224,
+   "end": 165.399,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "har",
+   "dev": "हर",
+   "start": 165.399,
+   "end": 165.596,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "pore",
+   "dev": "पोर",
+   "start": 165.607,
+   "end": 165.849,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "dekh",
+   "dev": "देख",
+   "start": 165.849,
+   "end": 166.09,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "rahe",
+   "dev": "रहे",
+   "start": 166.09,
+   "end": 166.397,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 166.397,
+   "end": 166.638,
+   "line": 54,
+   "cap": 62,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 167.509,
+   "end": 167.717,
+   "line": 54,
+   "cap": 63,
+   "who": "nar"
+  },
+  {
+   "word": "paseene",
+   "dev": "पसीने",
+   "start": 167.728,
+   "end": 168.178,
+   "line": 54,
+   "cap": 63,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 168.178,
+   "end": 168.331,
+   "line": 54,
+   "cap": 63,
+   "who": "nar"
+  },
+  {
+   "word": "boond.",
+   "dev": "बूँद।",
+   "start": 168.342,
+   "end": 168.627,
+   "line": 54,
+   "cap": 63,
+   "who": "nar"
+  },
+  {
+   "word": "Bhai...",
+   "dev": "भाई...",
+   "start": 169.097,
+   "end": 169.644,
+   "line": 55,
+   "cap": 64,
+   "who": "kabir"
+  },
+  {
+   "word": "aise",
+   "dev": "ऐसे",
+   "start": 169.968,
+   "end": 170.303,
+   "line": 55,
+   "cap": 64,
+   "who": "kabir"
+  },
+  {
+   "word": "ghoor",
+   "dev": "घूर",
+   "start": 170.314,
+   "end": 170.582,
+   "line": 55,
+   "cap": 64,
+   "who": "kabir"
+  },
+  {
+   "word": "mat.",
+   "dev": "मत।",
+   "start": 170.593,
+   "end": 170.984,
+   "line": 55,
+   "cap": 64,
+   "who": "kabir"
+  },
+  {
+   "word": "Darr",
+   "dev": "डर",
+   "start": 171.307,
+   "end": 171.631,
+   "line": 55,
+   "cap": 65,
+   "who": "kabir"
+  },
+  {
+   "word": "lagta",
+   "dev": "लगता",
+   "start": 171.642,
+   "end": 172.077,
+   "line": 55,
+   "cap": 65,
+   "who": "kabir"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 172.089,
+   "end": 172.446,
+   "line": 55,
+   "cap": 65,
+   "who": "kabir"
+  },
+  {
+   "word": "Railway",
+   "dev": "रेलवे",
+   "start": 173.116,
+   "end": 173.532,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "station",
+   "dev": "स्टेशन",
+   "start": 173.532,
+   "end": 173.927,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 173.96,
+   "end": 174.102,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 174.113,
+   "end": 174.344,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "ruk",
+   "dev": "रुक",
+   "start": 174.366,
+   "end": 174.519,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "jaate",
+   "dev": "जाते",
+   "start": 174.519,
+   "end": 174.892,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 174.892,
+   "end": 175.144,
+   "line": 56,
+   "cap": 66,
+   "who": "nar"
+  },
+  {
+   "word": "Hazaaron",
+   "dev": "हज़ारों",
+   "start": 175.614,
+   "end": 176.009,
+   "line": 57,
+   "cap": 67,
+   "who": "nar"
+  },
+  {
+   "word": "chehre.",
+   "dev": "चेहरे।",
+   "start": 176.031,
+   "end": 176.447,
+   "line": 57,
+   "cap": 67,
+   "who": "nar"
+  },
+  {
+   "word": "Sab",
+   "dev": "सब",
+   "start": 177.308,
+   "end": 177.582,
+   "line": 57,
+   "cap": 68,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 177.593,
+   "end": 177.757,
+   "line": 57,
+   "cap": 68,
+   "who": "nar"
+  },
+  {
+   "word": "sab",
+   "dev": "सब",
+   "start": 177.757,
+   "end": 178.02,
+   "line": 57,
+   "cap": 68,
+   "who": "nar"
+  },
+  {
+   "word": "crystal",
+   "dev": "क्रिस्टल",
+   "start": 178.031,
+   "end": 178.448,
+   "line": 57,
+   "cap": 68,
+   "who": "nar"
+  },
+  {
+   "word": "clear.",
+   "dev": "क्लियर।",
+   "start": 178.459,
+   "end": 178.854,
+   "line": 57,
+   "cap": 68,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 179.698,
+   "end": 179.862,
+   "line": 57,
+   "cap": 69,
+   "who": "nar"
+  },
+  {
+   "word": "saath.",
+   "dev": "साथ।",
+   "start": 179.895,
+   "end": 180.235,
+   "line": 57,
+   "cap": 69,
+   "who": "nar"
+  },
+  {
+   "word": "Sar",
+   "dev": "सर",
+   "start": 180.705,
+   "end": 180.946,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 180.946,
+   "end": 181.111,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "jaise",
+   "dev": "जैसे",
+   "start": 181.111,
+   "end": 181.473,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "drill",
+   "dev": "ड्रिल",
+   "start": 181.473,
+   "end": 181.714,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "chal",
+   "dev": "चल",
+   "start": 181.747,
+   "end": 181.922,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "rahi",
+   "dev": "रही",
+   "start": 181.922,
+   "end": 182.196,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 182.196,
+   "end": 182.438,
+   "line": 58,
+   "cap": 70,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 183.068,
+   "end": 183.21,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "iski",
+   "dev": "इसकी",
+   "start": 183.309,
+   "end": 183.627,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 183.671,
+   "end": 183.912,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "keemat",
+   "dev": "कीमत",
+   "start": 183.912,
+   "end": 184.307,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "hai,",
+   "dev": "है,",
+   "start": 184.307,
+   "end": 184.559,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "jo",
+   "dev": "जो",
+   "start": 184.734,
+   "end": 184.953,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "koi",
+   "dev": "कोई",
+   "start": 184.953,
+   "end": 185.26,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 185.26,
+   "end": 185.491,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "batata.",
+   "dev": "बताता।",
+   "start": 185.491,
+   "end": 185.995,
+   "line": 59,
+   "cap": 71,
+   "who": "nar"
+  },
+  {
+   "word": "Aam",
+   "dev": "आम",
+   "start": 186.625,
+   "end": 186.844,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 186.921,
+   "end": 187.349,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 187.371,
+   "end": 187.524,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "aankh",
+   "dev": "आँख",
+   "start": 187.59,
+   "end": 187.82,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 187.842,
+   "end": 188.062,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "sirf",
+   "dev": "सिर्फ़",
+   "start": 188.062,
+   "end": 188.401,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "beech",
+   "dev": "बीच",
+   "start": 188.401,
+   "end": 188.719,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 188.741,
+   "end": 188.928,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 189.005,
+   "end": 189.202,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "chhota",
+   "dev": "छोटा",
+   "start": 189.202,
+   "end": 189.586,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "hissa",
+   "dev": "हिस्सा",
+   "start": 189.586,
+   "end": 189.937,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "sharp",
+   "dev": "शार्प",
+   "start": 189.937,
+   "end": 190.265,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "hota",
+   "dev": "होता",
+   "start": 190.265,
+   "end": 190.594,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 190.594,
+   "end": 190.858,
+   "line": 60,
+   "cap": 72,
+   "who": "nar"
+  },
+  {
+   "word": "Haath",
+   "dev": "हाथ",
+   "start": 191.368,
+   "end": 191.631,
+   "line": 61,
+   "cap": 73,
+   "who": "nar"
+  },
+  {
+   "word": "failaao.",
+   "dev": "फैलाओ।",
+   "start": 191.653,
+   "end": 192.168,
+   "line": 61,
+   "cap": 73,
+   "who": "nar"
+  },
+  {
+   "word": "Angoothe",
+   "dev": "अँगूठे",
+   "start": 192.973,
+   "end": 193.456,
+   "line": 61,
+   "cap": 74,
+   "who": "nar"
+  },
+  {
+   "word": "jitna.",
+   "dev": "जितना।",
+   "start": 193.456,
+   "end": 193.905,
+   "line": 61,
+   "cap": 74,
+   "who": "nar"
+  },
+  {
+   "word": "Baaki",
+   "dev": "बाकी",
+   "start": 194.375,
+   "end": 194.759,
+   "line": 62,
+   "cap": 75,
+   "who": "nar"
+  },
+  {
+   "word": "sab",
+   "dev": "सब",
+   "start": 194.759,
+   "end": 195.011,
+   "line": 62,
+   "cap": 75,
+   "who": "nar"
+  },
+  {
+   "word": "thoda",
+   "dev": "थोड़ा",
+   "start": 195.022,
+   "end": 195.362,
+   "line": 62,
+   "cap": 75,
+   "who": "nar"
+  },
+  {
+   "word": "dhundhla.",
+   "dev": "धुँधला।",
+   "start": 195.362,
+   "end": 195.834,
+   "line": 62,
+   "cap": 75,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 196.384,
+   "end": 196.559,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "ye",
+   "dev": "ये",
+   "start": 196.581,
+   "end": 196.756,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "dhundhlapan",
+   "dev": "धुँधलापन",
+   "start": 196.756,
+   "end": 197.403,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 197.491,
+   "end": 197.688,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "tohfa",
+   "dev": "तोहफ़ा",
+   "start": 197.688,
+   "end": 198.149,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 198.149,
+   "end": 198.434,
+   "line": 63,
+   "cap": 76,
+   "who": "nar"
+  },
+  {
+   "word": "Dimaag",
+   "dev": "दिमाग़",
+   "start": 198.864,
+   "end": 199.259,
+   "line": 64,
+   "cap": 77,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 199.259,
+   "end": 199.434,
+   "line": 64,
+   "cap": 77,
+   "who": "nar"
+  },
+  {
+   "word": "aaraam",
+   "dev": "आराम",
+   "start": 199.467,
+   "end": 199.873,
+   "line": 64,
+   "cap": 77,
+   "who": "nar"
+  },
+  {
+   "word": "milta",
+   "dev": "मिलता",
+   "start": 199.873,
+   "end": 200.256,
+   "line": 64,
+   "cap": 77,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 200.256,
+   "end": 200.52,
+   "line": 64,
+   "cap": 77,
+   "who": "nar"
+  },
+  {
+   "word": "Dimaag",
+   "dev": "दिमाग़",
+   "start": 201.07,
+   "end": 201.442,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "sharir",
+   "dev": "शरीर",
+   "start": 201.442,
+   "end": 201.848,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 201.848,
+   "end": 202.024,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "sirf",
+   "dev": "सिर्फ़",
+   "start": 202.024,
+   "end": 202.363,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "two",
+   "dev": "टू",
+   "start": 202.363,
+   "end": 202.484,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "percent",
+   "dev": "परसेंट",
+   "start": 202.528,
+   "end": 202.945,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "wazan",
+   "dev": "वज़न",
+   "start": 202.945,
+   "end": 203.252,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "hai...",
+   "dev": "है...",
+   "start": 203.274,
+   "end": 203.581,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "par",
+   "dev": "पर",
+   "start": 204.737,
+   "end": 204.89,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "lagbhag",
+   "dev": "लगभग",
+   "start": 204.89,
+   "end": 205.296,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "twenty",
+   "dev": "ट्वेंटी",
+   "start": 205.296,
+   "end": 205.702,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "percent",
+   "dev": "परसेंट",
+   "start": 205.713,
+   "end": 206.118,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "energy",
+   "dev": "एनर्जी",
+   "start": 206.173,
+   "end": 206.59,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "kha",
+   "dev": "खा",
+   "start": 206.59,
+   "end": 206.787,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "jaata",
+   "dev": "जाता",
+   "start": 206.787,
+   "end": 207.105,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 207.105,
+   "end": 207.401,
+   "line": 65,
+   "cap": 78,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhare",
+   "dev": "तुम्हारे",
+   "start": 207.951,
+   "end": 208.368,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "dimaag",
+   "dev": "दिमाग़",
+   "start": 208.368,
+   "end": 208.773,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "ko",
+   "dev": "को",
+   "start": 208.773,
+   "end": 208.949,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "aaraam",
+   "dev": "आराम",
+   "start": 208.993,
+   "end": 209.388,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "kabhi",
+   "dev": "कभी",
+   "start": 209.398,
+   "end": 209.662,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 209.662,
+   "end": 209.925,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "milta.",
+   "dev": "मिलता।",
+   "start": 209.925,
+   "end": 210.32,
+   "line": 66,
+   "cap": 79,
+   "who": "nar"
+  },
+  {
+   "word": "Roz",
+   "dev": "रोज़",
+   "start": 210.75,
+   "end": 211.057,
+   "line": 67,
+   "cap": 80,
+   "who": "nar"
+  },
+  {
+   "word": "sar",
+   "dev": "सर",
+   "start": 211.057,
+   "end": 211.298,
+   "line": 67,
+   "cap": 80,
+   "who": "nar"
+  },
+  {
+   "word": "dard.",
+   "dev": "दर्द।",
+   "start": 211.298,
+   "end": 211.572,
+   "line": 67,
+   "cap": 80,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 212.122,
+   "end": 212.286,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "kaala",
+   "dev": "काला",
+   "start": 212.308,
+   "end": 212.615,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "chashma",
+   "dev": "चश्मा",
+   "start": 212.626,
+   "end": 213.01,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "pehen",
+   "dev": "पहन",
+   "start": 213.01,
+   "end": 213.306,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 213.372,
+   "end": 213.493,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "ghoomte",
+   "dev": "घूमते",
+   "start": 213.493,
+   "end": 213.887,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 213.887,
+   "end": 214.128,
+   "line": 68,
+   "cap": 81,
+   "who": "nar"
+  },
+  {
+   "word": "Logon",
+   "dev": "लोगों",
+   "start": 214.558,
+   "end": 214.942,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 214.953,
+   "end": 215.107,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "aankhon",
+   "dev": "आँखों",
+   "start": 215.161,
+   "end": 215.501,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 215.501,
+   "end": 215.655,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 215.655,
+   "end": 215.94,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "dekhte.",
+   "dev": "देखते।",
+   "start": 215.94,
+   "end": 216.401,
+   "line": 69,
+   "cap": 82,
+   "who": "nar"
+  },
+  {
+   "word": "Log",
+   "dev": "लोग",
+   "start": 216.831,
+   "end": 217.138,
+   "line": 70,
+   "cap": 83,
+   "who": "nar"
+  },
+  {
+   "word": "tumhe",
+   "dev": "तुम्हें",
+   "start": 217.138,
+   "end": 217.499,
+   "line": 70,
+   "cap": 83,
+   "who": "nar"
+  },
+  {
+   "word": "ghamandi",
+   "dev": "घमंडी",
+   "start": 217.499,
+   "end": 217.927,
+   "line": 70,
+   "cap": 83,
+   "who": "nar"
+  },
+  {
+   "word": "samajhte",
+   "dev": "समझते",
+   "start": 217.927,
+   "end": 218.442,
+   "line": 70,
+   "cap": 83,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 218.442,
+   "end": 219.111,
+   "line": 70,
+   "cap": 83,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 219.741,
+   "end": 219.928,
+   "line": 71,
+   "cap": 84,
+   "who": "nar"
+  },
+  {
+   "word": "sabse",
+   "dev": "सबसे",
+   "start": 219.95,
+   "end": 220.344,
+   "line": 71,
+   "cap": 84,
+   "who": "nar"
+  },
+  {
+   "word": "bada",
+   "dev": "बड़ा",
+   "start": 220.344,
+   "end": 220.596,
+   "line": 71,
+   "cap": 84,
+   "who": "nar"
+  },
+  {
+   "word": "dushman?",
+   "dev": "दुश्मन?",
+   "start": 220.596,
+   "end": 221.002,
+   "line": 71,
+   "cap": 84,
+   "who": "nar"
+  },
+  {
+   "word": "Bheed.",
+   "dev": "भीड़।",
+   "start": 221.873,
+   "end": 222.18,
+   "line": 71,
+   "cap": 84,
+   "who": "nar"
+  },
+  {
+   "word": "Agle",
+   "dev": "अगले",
+   "start": 222.73,
+   "end": 223.004,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "hafte",
+   "dev": "हफ़्ते",
+   "start": 223.004,
+   "end": 223.366,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "Dussehra",
+   "dev": "दशहरा",
+   "start": 223.366,
+   "end": 223.827,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 223.827,
+   "end": 223.98,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "mela",
+   "dev": "मेला",
+   "start": 223.98,
+   "end": 224.309,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 224.32,
+   "end": 224.605,
+   "line": 72,
+   "cap": 85,
+   "who": "nar"
+  },
+  {
+   "word": "Fifty",
+   "dev": "फ़िफ़्टी",
+   "start": 225.761,
+   "end": 226.134,
+   "line": 72,
+   "cap": 86,
+   "who": "nar"
+  },
+  {
+   "word": "thousand",
+   "dev": "थाउज़ेंड",
+   "start": 226.156,
+   "end": 226.639,
+   "line": 72,
+   "cap": 86,
+   "who": "nar"
+  },
+  {
+   "word": "log.",
+   "dev": "लोग।",
+   "start": 226.639,
+   "end": 226.946,
+   "line": 72,
+   "cap": 86,
+   "who": "nar"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 227.776,
+   "end": 228.039,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 228.104,
+   "end": 228.313,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 228.368,
+   "end": 228.806,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "hai",
+   "dev": "है",
+   "start": 228.817,
+   "end": 229.026,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "jo",
+   "dev": "जो",
+   "start": 229.026,
+   "end": 229.245,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "tumhe",
+   "dev": "तुम्हें",
+   "start": 229.245,
+   "end": 229.607,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "ajeeb",
+   "dev": "अजीब",
+   "start": 229.629,
+   "end": 230.034,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 230.034,
+   "end": 230.287,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "samajhta.",
+   "dev": "समझता।",
+   "start": 230.287,
+   "end": 230.835,
+   "line": 73,
+   "cap": 87,
+   "who": "nar"
+  },
+  {
+   "word": "Chhutki.",
+   "dev": "छुटकी।",
+   "start": 231.305,
+   "end": 231.743,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "Tumhari",
+   "dev": "तुम्हारी",
+   "start": 232.636,
+   "end": 233.042,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "saat",
+   "dev": "सात",
+   "start": 233.042,
+   "end": 233.382,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "saal",
+   "dev": "साल",
+   "start": 233.382,
+   "end": 233.667,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 233.7,
+   "end": 233.842,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "behen.",
+   "dev": "बहन।",
+   "start": 233.842,
+   "end": 234.215,
+   "line": 74,
+   "cap": 88,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 234.685,
+   "end": 234.894,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "subah",
+   "dev": "सुबह",
+   "start": 234.926,
+   "end": 235.277,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "woh",
+   "dev": "वो",
+   "start": 235.277,
+   "end": 235.475,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "blue",
+   "dev": "ब्लू",
+   "start": 235.475,
+   "end": 235.683,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "pen",
+   "dev": "पेन",
+   "start": 235.705,
+   "end": 235.979,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 235.979,
+   "end": 236.176,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "apne",
+   "dev": "अपने",
+   "start": 236.198,
+   "end": 236.571,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "haath",
+   "dev": "हाथ",
+   "start": 236.571,
+   "end": 236.856,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 236.867,
+   "end": 237.065,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 237.13,
+   "end": 237.339,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "smiley",
+   "dev": "स्माइली",
+   "start": 237.35,
+   "end": 237.733,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "banaati",
+   "dev": "बनाती",
+   "start": 237.755,
+   "end": 238.172,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 238.172,
+   "end": 238.457,
+   "line": 75,
+   "cap": 89,
+   "who": "nar"
+  },
+  {
+   "word": "Ye",
+   "dev": "ये",
+   "start": 238.887,
+   "end": 239.153,
+   "line": 76,
+   "cap": 90,
+   "who": "chhutki"
+  },
+  {
+   "word": "lucky",
+   "dev": "लकी",
+   "start": 239.165,
+   "end": 239.466,
+   "line": 76,
+   "cap": 90,
+   "who": "chhutki"
+  },
+  {
+   "word": "hai,",
+   "dev": "है,",
+   "start": 239.477,
+   "end": 239.686,
+   "line": 76,
+   "cap": 90,
+   "who": "chhutki"
+  },
+  {
+   "word": "bhaiya.",
+   "dev": "भैया।",
+   "start": 239.801,
+   "end": 240.357,
+   "line": 76,
+   "cap": 90,
+   "who": "chhutki"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 241.237,
+   "end": 241.423,
+   "line": 77,
+   "cap": 91,
+   "who": "nar"
+  },
+  {
+   "word": "din",
+   "dev": "दिन",
+   "start": 241.467,
+   "end": 241.687,
+   "line": 77,
+   "cap": 91,
+   "who": "nar"
+  },
+  {
+   "word": "woh",
+   "dev": "वो",
+   "start": 241.697,
+   "end": 241.862,
+   "line": 77,
+   "cap": 91,
+   "who": "nar"
+  },
+  {
+   "word": "poochhti",
+   "dev": "पूछती",
+   "start": 241.862,
+   "end": 242.355,
+   "line": 77,
+   "cap": 91,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 242.355,
+   "end": 242.651,
+   "line": 77,
+   "cap": 91,
+   "who": "nar"
+  },
+  {
+   "word": "Bhaiya,",
+   "dev": "भैया,",
+   "start": 243.081,
+   "end": 243.66,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 243.88,
+   "end": 244.088,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "meri",
+   "dev": "मेरी",
+   "start": 244.1,
+   "end": 244.482,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "aankhon",
+   "dev": "आँखों",
+   "start": 244.493,
+   "end": 244.829,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 244.841,
+   "end": 244.991,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 245.003,
+   "end": 245.234,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "dekhte",
+   "dev": "देखते",
+   "start": 245.246,
+   "end": 245.57,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "ho?",
+   "dev": "हो?",
+   "start": 245.581,
+   "end": 245.929,
+   "line": 78,
+   "cap": 92,
+   "who": "chhutki"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 246.729,
+   "end": 246.86,
+   "line": 79,
+   "cap": 93,
+   "who": "nar"
+  },
+  {
+   "word": "muskuraate",
+   "dev": "मुस्कुराते",
+   "start": 246.86,
+   "end": 247.474,
+   "line": 79,
+   "cap": 93,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 247.474,
+   "end": 247.737,
+   "line": 79,
+   "cap": 93,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 248.167,
+   "end": 248.357,
+   "line": 80,
+   "cap": 94,
+   "who": "arjun"
+  },
+  {
+   "word": "bahut",
+   "dev": "बहुत",
+   "start": 248.391,
+   "end": 248.748,
+   "line": 80,
+   "cap": 94,
+   "who": "arjun"
+  },
+  {
+   "word": "chhota",
+   "dev": "छोटा",
+   "start": 248.759,
+   "end": 249.105,
+   "line": 80,
+   "cap": 94,
+   "who": "arjun"
+  },
+  {
+   "word": "sa...",
+   "dev": "सा...",
+   "start": 249.105,
+   "end": 249.339,
+   "line": 80,
+   "cap": 94,
+   "who": "arjun"
+  },
+  {
+   "word": "chor.",
+   "dev": "चोर।",
+   "start": 250.227,
+   "end": 250.472,
+   "line": 80,
+   "cap": 94,
+   "who": "arjun"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 251.102,
+   "end": 251.3,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 251.354,
+   "end": 251.596,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "use",
+   "dev": "उसे",
+   "start": 251.65,
+   "end": 251.914,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 251.99,
+   "end": 252.21,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "cheez",
+   "dev": "चीज़",
+   "start": 252.254,
+   "end": 252.55,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "sikhaate",
+   "dev": "सिखाते",
+   "start": 252.55,
+   "end": 253.065,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 253.065,
+   "end": 253.328,
+   "line": 81,
+   "cap": 95,
+   "who": "nar"
+  },
+  {
+   "word": "Kabhi",
+   "dev": "कभी",
+   "start": 253.758,
+   "end": 254.048,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "bheed",
+   "dev": "भीड़",
+   "start": 254.048,
+   "end": 254.35,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 254.372,
+   "end": 254.517,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "kho",
+   "dev": "खो",
+   "start": 254.517,
+   "end": 254.718,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "jaao,",
+   "dev": "जाओ,",
+   "start": 254.718,
+   "end": 255.075,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "toh",
+   "dev": "तो",
+   "start": 255.142,
+   "end": 255.321,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "bhaagna",
+   "dev": "भागना",
+   "start": 255.321,
+   "end": 255.789,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "mat.",
+   "dev": "मत।",
+   "start": 255.789,
+   "end": 256.024,
+   "line": 82,
+   "cap": 96,
+   "who": "arjun"
+  },
+  {
+   "word": "Wahin",
+   "dev": "वहीं",
+   "start": 256.454,
+   "end": 256.8,
+   "line": 83,
+   "cap": 97,
+   "who": "arjun"
+  },
+  {
+   "word": "ruk",
+   "dev": "रुक",
+   "start": 256.8,
+   "end": 256.978,
+   "line": 83,
+   "cap": 97,
+   "who": "arjun"
+  },
+  {
+   "word": "jaana.",
+   "dev": "जाना।",
+   "start": 256.978,
+   "end": 257.369,
+   "line": 83,
+   "cap": 97,
+   "who": "arjun"
+  },
+  {
+   "word": "Haath",
+   "dev": "हाथ",
+   "start": 258.279,
+   "end": 258.569,
+   "line": 83,
+   "cap": 98,
+   "who": "arjun"
+  },
+  {
+   "word": "upar.",
+   "dev": "ऊपर।",
+   "start": 258.658,
+   "end": 259.004,
+   "line": 83,
+   "cap": 98,
+   "who": "arjun"
+  },
+  {
+   "word": "Do",
+   "dev": "दो",
+   "start": 259.875,
+   "end": 260.109,
+   "line": 83,
+   "cap": 99,
+   "who": "arjun"
+  },
+  {
+   "word": "baar",
+   "dev": "बार",
+   "start": 260.109,
+   "end": 260.366,
+   "line": 83,
+   "cap": 99,
+   "who": "arjun"
+  },
+  {
+   "word": "hilaana.",
+   "dev": "हिलाना।",
+   "start": 260.366,
+   "end": 260.846,
+   "line": 83,
+   "cap": 99,
+   "who": "arjun"
+  },
+  {
+   "word": "Woh",
+   "dev": "वो",
+   "start": 261.356,
+   "end": 261.553,
+   "line": 84,
+   "cap": 100,
+   "who": "nar"
+  },
+  {
+   "word": "hasti",
+   "dev": "हँसती",
+   "start": 261.553,
+   "end": 262.025,
+   "line": 84,
+   "cap": 100,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 262.025,
+   "end": 262.288,
+   "line": 84,
+   "cap": 100,
+   "who": "nar"
+  },
+  {
+   "word": "Main",
+   "dev": "मैं",
+   "start": 262.708,
+   "end": 262.974,
+   "line": 85,
+   "cap": 101,
+   "who": "chhutki"
+  },
+  {
+   "word": "kabhi",
+   "dev": "कभी",
+   "start": 262.985,
+   "end": 263.263,
+   "line": 85,
+   "cap": 101,
+   "who": "chhutki"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 263.275,
+   "end": 263.518,
+   "line": 85,
+   "cap": 101,
+   "who": "chhutki"
+  },
+  {
+   "word": "khoungi.",
+   "dev": "खोऊँगी।",
+   "start": 263.529,
+   "end": 264.143,
+   "line": 85,
+   "cap": 101,
+   "who": "chhutki"
+  },
+  {
+   "word": "Phir",
+   "dev": "फिर",
+   "start": 265.023,
+   "end": 265.22,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 265.22,
+   "end": 265.45,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "use",
+   "dev": "उसे",
+   "start": 265.494,
+   "end": 265.746,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "dadi",
+   "dev": "दादी",
+   "start": 265.746,
+   "end": 266.064,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "wali",
+   "dev": "वाली",
+   "start": 266.075,
+   "end": 266.361,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "kahani",
+   "dev": "कहानी",
+   "start": 266.361,
+   "end": 266.744,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "sunaate",
+   "dev": "सुनाते",
+   "start": 266.744,
+   "end": 267.216,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 267.216,
+   "end": 267.479,
+   "line": 86,
+   "cap": 102,
+   "who": "nar"
+  },
+  {
+   "word": "Guru",
+   "dev": "गुरु",
+   "start": 267.989,
+   "end": 268.279,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "Drona",
+   "dev": "द्रोण",
+   "start": 268.279,
+   "end": 268.547,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "ne",
+   "dev": "ने",
+   "start": 268.547,
+   "end": 268.692,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "Arjun",
+   "dev": "अर्जुन",
+   "start": 268.726,
+   "end": 269.083,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 269.094,
+   "end": 269.25,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "poochha,",
+   "dev": "पूछा,",
+   "start": 269.25,
+   "end": 269.652,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 269.797,
+   "end": 269.987,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "dikh",
+   "dev": "दिख",
+   "start": 269.987,
+   "end": 270.165,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "raha",
+   "dev": "रहा",
+   "start": 270.165,
+   "end": 270.467,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "hai?",
+   "dev": "है?",
+   "start": 270.467,
+   "end": 270.757,
+   "line": 87,
+   "cap": 103,
+   "who": "arjun"
+  },
+  {
+   "word": "Arjun",
+   "dev": "अर्जुन",
+   "start": 271.267,
+   "end": 271.624,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "bola,",
+   "dev": "बोला,",
+   "start": 271.657,
+   "end": 272.037,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "sirf",
+   "dev": "सिर्फ़",
+   "start": 272.137,
+   "end": 272.483,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "chidiya",
+   "dev": "चिड़िया",
+   "start": 272.494,
+   "end": 272.829,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 272.829,
+   "end": 273.008,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "aankh.",
+   "dev": "आँख।",
+   "start": 273.064,
+   "end": 273.376,
+   "line": 88,
+   "cap": 104,
+   "who": "arjun"
+  },
+  {
+   "word": "Sab",
+   "dev": "सब",
+   "start": 273.926,
+   "end": 274.194,
+   "line": 89,
+   "cap": 105,
+   "who": "arjun"
+  },
+  {
+   "word": "kuch",
+   "dev": "कुछ",
+   "start": 274.216,
+   "end": 274.473,
+   "line": 89,
+   "cap": 105,
+   "who": "arjun"
+  },
+  {
+   "word": "mat",
+   "dev": "मत",
+   "start": 274.473,
+   "end": 274.685,
+   "line": 89,
+   "cap": 105,
+   "who": "arjun"
+  },
+  {
+   "word": "dekho,",
+   "dev": "देखो,",
+   "start": 274.696,
+   "end": 275.12,
+   "line": 89,
+   "cap": 105,
+   "who": "arjun"
+  },
+  {
+   "word": "Chhutki.",
+   "dev": "छुटकी।",
+   "start": 275.176,
+   "end": 275.667,
+   "line": 89,
+   "cap": 105,
+   "who": "arjun"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 276.577,
+   "end": 276.845,
+   "line": 89,
+   "cap": 106,
+   "who": "arjun"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 276.912,
+   "end": 277.113,
+   "line": 89,
+   "cap": 106,
+   "who": "arjun"
+  },
+  {
+   "word": "cheez",
+   "dev": "चीज़",
+   "start": 277.157,
+   "end": 277.47,
+   "line": 89,
+   "cap": 106,
+   "who": "arjun"
+  },
+  {
+   "word": "dekho.",
+   "dev": "देखो।",
+   "start": 277.47,
+   "end": 277.905,
+   "line": 89,
+   "cap": 106,
+   "who": "arjun"
+  },
+  {
+   "word": "Dussehra.",
+   "dev": "दशहरा।",
+   "start": 278.895,
+   "end": 279.378,
+   "line": 90,
+   "cap": 107,
+   "who": "nar"
+  },
+  {
+   "word": "Shaam",
+   "dev": "शाम",
+   "start": 280.249,
+   "end": 280.578,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 280.578,
+   "end": 280.742,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "chhe",
+   "dev": "छह",
+   "start": 280.775,
+   "end": 281.005,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "bajkar",
+   "dev": "बजकर",
+   "start": 281.005,
+   "end": 281.4,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "twenty",
+   "dev": "ट्वेंटी",
+   "start": 281.4,
+   "end": 281.773,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "minute.",
+   "dev": "मिनट।",
+   "start": 281.784,
+   "end": 282.211,
+   "line": 90,
+   "cap": 108,
+   "who": "nar"
+  },
+  {
+   "word": "Mela",
+   "dev": "मेला",
+   "start": 282.681,
+   "end": 283.021,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "ground",
+   "dev": "ग्राउंड",
+   "start": 283.021,
+   "end": 283.361,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 283.383,
+   "end": 283.569,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "us",
+   "dev": "उस",
+   "start": 283.624,
+   "end": 283.8,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "paar",
+   "dev": "पार",
+   "start": 283.8,
+   "end": 284.052,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "stadium",
+   "dev": "स्टेडियम",
+   "start": 284.052,
+   "end": 284.545,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 284.545,
+   "end": 284.852,
+   "line": 91,
+   "cap": 109,
+   "who": "nar"
+  },
+  {
+   "word": "Saat",
+   "dev": "सात",
+   "start": 285.282,
+   "end": 285.6,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "baje",
+   "dev": "बजे",
+   "start": 285.611,
+   "end": 285.885,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "tumhara",
+   "dev": "तुम्हारा",
+   "start": 285.885,
+   "end": 286.379,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "trial",
+   "dev": "ट्रायल",
+   "start": 286.379,
+   "end": 286.752,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "final",
+   "dev": "फ़ाइनल",
+   "start": 286.752,
+   "end": 287.135,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 287.135,
+   "end": 287.453,
+   "line": 92,
+   "cap": 110,
+   "who": "nar"
+  },
+  {
+   "word": "Chhutki",
+   "dev": "छुटकी",
+   "start": 287.963,
+   "end": 288.314,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "tumhara",
+   "dev": "तुम्हारा",
+   "start": 288.325,
+   "end": 288.786,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "haath",
+   "dev": "हाथ",
+   "start": 288.786,
+   "end": 289.082,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "pakde",
+   "dev": "पकड़े",
+   "start": 289.104,
+   "end": 289.444,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "chal",
+   "dev": "चल",
+   "start": 289.444,
+   "end": 289.641,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "rahi",
+   "dev": "रही",
+   "start": 289.641,
+   "end": 289.904,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 289.904,
+   "end": 290.178,
+   "line": 93,
+   "cap": 111,
+   "who": "nar"
+  },
+  {
+   "word": "Raavan",
+   "dev": "रावण",
+   "start": 290.688,
+   "end": 291.05,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 291.072,
+   "end": 291.204,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "putle",
+   "dev": "पुतले",
+   "start": 291.204,
+   "end": 291.554,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 291.565,
+   "end": 291.708,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "aag",
+   "dev": "आग",
+   "start": 291.785,
+   "end": 292.004,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "lagti",
+   "dev": "लगती",
+   "start": 292.004,
+   "end": 292.377,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 292.377,
+   "end": 292.662,
+   "line": 94,
+   "cap": 112,
+   "who": "nar"
+  },
+  {
+   "word": "Pataakhe.",
+   "dev": "पटाखे।",
+   "start": 293.092,
+   "end": 293.618,
+   "line": 95,
+   "cap": 113,
+   "who": "nar"
+  },
+  {
+   "word": "Shor.",
+   "dev": "शोर।",
+   "start": 294.434,
+   "end": 294.709,
+   "line": 95,
+   "cap": 113,
+   "who": "nar"
+  },
+  {
+   "word": "Bheed",
+   "dev": "भीड़",
+   "start": 295.179,
+   "end": 295.475,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 295.562,
+   "end": 295.782,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "lehar",
+   "dev": "लहर",
+   "start": 295.814,
+   "end": 296.132,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 296.132,
+   "end": 296.253,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "tarah",
+   "dev": "तरह",
+   "start": 296.264,
+   "end": 296.549,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "aage",
+   "dev": "आगे",
+   "start": 296.604,
+   "end": 296.922,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "badhti",
+   "dev": "बढ़ती",
+   "start": 296.922,
+   "end": 297.306,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 297.306,
+   "end": 297.591,
+   "line": 96,
+   "cap": 114,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 298.101,
+   "end": 298.287,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "tumhara",
+   "dev": "तुम्हारा",
+   "start": 298.331,
+   "end": 298.802,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "haath...",
+   "dev": "हाथ...",
+   "start": 298.802,
+   "end": 299.077,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "khaali",
+   "dev": "ख़ाली",
+   "start": 299.959,
+   "end": 300.299,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "ho",
+   "dev": "हो",
+   "start": 300.299,
+   "end": 300.452,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "jaata",
+   "dev": "जाता",
+   "start": 300.452,
+   "end": 300.792,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 300.792,
+   "end": 301.066,
+   "line": 97,
+   "cap": 115,
+   "who": "nar"
+  },
+  {
+   "word": "Chhutki?",
+   "dev": "छुटकी?",
+   "start": 301.736,
+   "end": 302.171,
+   "line": 98,
+   "cap": 116,
+   "who": "arjun"
+  },
+  {
+   "word": "Chhutki!",
+   "dev": "छुटकी!",
+   "start": 303.103,
+   "end": 303.55,
+   "line": 98,
+   "cap": 116,
+   "who": "arjun"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 304.1,
+   "end": 304.275,
+   "line": 99,
+   "cap": 117,
+   "who": "nar"
+  },
+  {
+   "word": "chaaron",
+   "dev": "चारों",
+   "start": 304.308,
+   "end": 304.615,
+   "line": 99,
+   "cap": 117,
+   "who": "nar"
+  },
+  {
+   "word": "taraf",
+   "dev": "तरफ़",
+   "start": 304.615,
+   "end": 304.933,
+   "line": 99,
+   "cap": 117,
+   "who": "nar"
+  },
+  {
+   "word": "dekhte",
+   "dev": "देखते",
+   "start": 304.933,
+   "end": 305.339,
+   "line": 99,
+   "cap": 117,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 305.339,
+   "end": 305.591,
+   "line": 99,
+   "cap": 117,
+   "who": "nar"
+  },
+  {
+   "word": "Fifty",
+   "dev": "फ़िफ़्टी",
+   "start": 306.021,
+   "end": 306.394,
+   "line": 100,
+   "cap": 118,
+   "who": "nar"
+  },
+  {
+   "word": "thousand",
+   "dev": "थाउज़ेंड",
+   "start": 306.427,
+   "end": 306.92,
+   "line": 100,
+   "cap": 118,
+   "who": "nar"
+  },
+  {
+   "word": "chehre.",
+   "dev": "चेहरे।",
+   "start": 306.931,
+   "end": 307.392,
+   "line": 100,
+   "cap": 118,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 308.241,
+   "end": 308.449,
+   "line": 100,
+   "cap": 119,
+   "who": "nar"
+  },
+  {
+   "word": "chehra",
+   "dev": "चेहरा",
+   "start": 308.471,
+   "end": 308.833,
+   "line": 100,
+   "cap": 119,
+   "who": "nar"
+  },
+  {
+   "word": "sharp.",
+   "dev": "शार्प।",
+   "start": 308.833,
+   "end": 309.206,
+   "line": 100,
+   "cap": 119,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 309.636,
+   "end": 309.844,
+   "line": 101,
+   "cap": 120,
+   "who": "nar"
+  },
+  {
+   "word": "pore.",
+   "dev": "पोर।",
+   "start": 309.866,
+   "end": 310.118,
+   "line": 101,
+   "cap": 120,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 311.0,
+   "end": 311.219,
+   "line": 101,
+   "cap": 121,
+   "who": "nar"
+  },
+  {
+   "word": "jhumka.",
+   "dev": "झुमका।",
+   "start": 311.219,
+   "end": 311.658,
+   "line": 101,
+   "cap": 121,
+   "who": "nar"
+  },
+  {
+   "word": "Har",
+   "dev": "हर",
+   "start": 312.546,
+   "end": 312.722,
+   "line": 101,
+   "cap": 122,
+   "who": "nar"
+  },
+  {
+   "word": "aansu.",
+   "dev": "आँसू।",
+   "start": 312.787,
+   "end": 313.193,
+   "line": 101,
+   "cap": 122,
+   "who": "nar"
+  },
+  {
+   "word": "Sab",
+   "dev": "सब",
+   "start": 314.07,
+   "end": 314.333,
+   "line": 101,
+   "cap": 123,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 314.421,
+   "end": 314.619,
+   "line": 101,
+   "cap": 123,
+   "who": "nar"
+  },
+  {
+   "word": "saath.",
+   "dev": "साथ।",
+   "start": 314.629,
+   "end": 314.98,
+   "line": 101,
+   "cap": 123,
+   "who": "nar"
+  },
+  {
+   "word": "Dimaag",
+   "dev": "दिमाग़",
+   "start": 315.49,
+   "end": 315.885,
+   "line": 102,
+   "cap": 124,
+   "who": "nar"
+  },
+  {
+   "word": "jaise",
+   "dev": "जैसे",
+   "start": 315.885,
+   "end": 316.258,
+   "line": 102,
+   "cap": 124,
+   "who": "nar"
+  },
+  {
+   "word": "jal",
+   "dev": "जल",
+   "start": 316.258,
+   "end": 316.477,
+   "line": 102,
+   "cap": 124,
+   "who": "nar"
+  },
+  {
+   "word": "raha",
+   "dev": "रहा",
+   "start": 316.477,
+   "end": 316.762,
+   "line": 102,
+   "cap": 124,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 316.762,
+   "end": 316.993,
+   "line": 102,
+   "cap": 124,
+   "who": "nar"
+  },
+  {
+   "word": "Aankhon",
+   "dev": "आँखों",
+   "start": 317.422,
+   "end": 317.784,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 317.784,
+   "end": 317.949,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "aage",
+   "dev": "आगे",
+   "start": 318.026,
+   "end": 318.3,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "safedi",
+   "dev": "सफ़ेदी",
+   "start": 318.3,
+   "end": 318.782,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "chhaa",
+   "dev": "छा",
+   "start": 318.793,
+   "end": 318.979,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "jaati",
+   "dev": "जाती",
+   "start": 318.99,
+   "end": 319.319,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 319.319,
+   "end": 319.594,
+   "line": 103,
+   "cap": 125,
+   "who": "nar"
+  },
+  {
+   "word": "Ye",
+   "dev": "ये",
+   "start": 320.184,
+   "end": 320.37,
+   "line": 104,
+   "cap": 126,
+   "who": "nar"
+  },
+  {
+   "word": "power",
+   "dev": "पावर",
+   "start": 320.37,
+   "end": 320.743,
+   "line": 104,
+   "cap": 126,
+   "who": "nar"
+  },
+  {
+   "word": "kaafi",
+   "dev": "काफ़ी",
+   "start": 320.743,
+   "end": 321.094,
+   "line": 104,
+   "cap": 126,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 321.094,
+   "end": 321.39,
+   "line": 104,
+   "cap": 126,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 321.39,
+   "end": 321.664,
+   "line": 104,
+   "cap": 126,
+   "who": "nar"
+  },
+  {
+   "word": "Ye",
+   "dev": "ये",
+   "start": 322.897,
+   "end": 323.072,
+   "line": 104,
+   "cap": 127,
+   "who": "nar"
+  },
+  {
+   "word": "power...",
+   "dev": "पावर...",
+   "start": 323.072,
+   "end": 323.467,
+   "line": 104,
+   "cap": 127,
+   "who": "nar"
+  },
+  {
+   "word": "hi",
+   "dev": "ही",
+   "start": 324.355,
+   "end": 324.476,
+   "line": 104,
+   "cap": 127,
+   "who": "nar"
+  },
+  {
+   "word": "problem",
+   "dev": "प्रॉब्लम",
+   "start": 324.476,
+   "end": 324.958,
+   "line": 104,
+   "cap": 127,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 324.958,
+   "end": 325.265,
+   "line": 104,
+   "cap": 127,
+   "who": "nar"
+  },
+  {
+   "word": "Phone",
+   "dev": "फ़ोन",
+   "start": 326.015,
+   "end": 326.289,
+   "line": 105,
+   "cap": 128,
+   "who": "nar"
+  },
+  {
+   "word": "bajta",
+   "dev": "बजता",
+   "start": 326.311,
+   "end": 326.728,
+   "line": 105,
+   "cap": 128,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 326.728,
+   "end": 327.013,
+   "line": 105,
+   "cap": 128,
+   "who": "nar"
+  },
+  {
+   "word": "Coach",
+   "dev": "कोच",
+   "start": 328.213,
+   "end": 328.487,
+   "line": 105,
+   "cap": 129,
+   "who": "nar"
+  },
+  {
+   "word": "Mehra.",
+   "dev": "मेहरा।",
+   "start": 328.487,
+   "end": 328.893,
+   "line": 105,
+   "cap": 129,
+   "who": "nar"
+  },
+  {
+   "word": "Arjun!",
+   "dev": "अर्जुन!",
+   "start": 329.323,
+   "end": 329.994,
+   "line": 106,
+   "cap": 130,
+   "who": "coachph"
+  },
+  {
+   "word": "Forty",
+   "dev": "फ़ोर्टी",
+   "start": 330.306,
+   "end": 330.816,
+   "line": 106,
+   "cap": 131,
+   "who": "coachph"
+  },
+  {
+   "word": "minute!",
+   "dev": "मिनट!",
+   "start": 330.816,
+   "end": 331.267,
+   "line": 106,
+   "cap": 131,
+   "who": "coachph"
+  },
+  {
+   "word": "Ye",
+   "dev": "ये",
+   "start": 331.58,
+   "end": 331.869,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "mauka",
+   "dev": "मौका",
+   "start": 331.869,
+   "end": 332.181,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "zindagi",
+   "dev": "ज़िंदगी",
+   "start": 332.181,
+   "end": 332.598,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 332.598,
+   "end": 332.841,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 332.841,
+   "end": 333.038,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "baar",
+   "dev": "बार",
+   "start": 333.038,
+   "end": 333.281,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "aata",
+   "dev": "आता",
+   "start": 333.281,
+   "end": 333.582,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "hai!",
+   "dev": "है!",
+   "start": 333.582,
+   "end": 333.894,
+   "line": 106,
+   "cap": 132,
+   "who": "coachph"
+  },
+  {
+   "word": "Teen",
+   "dev": "तीन",
+   "start": 334.587,
+   "end": 334.839,
+   "line": 107,
+   "cap": 133,
+   "who": "nar"
+  },
+  {
+   "word": "saal",
+   "dev": "साल",
+   "start": 334.85,
+   "end": 335.135,
+   "line": 107,
+   "cap": 133,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 335.19,
+   "end": 335.332,
+   "line": 107,
+   "cap": 133,
+   "who": "nar"
+  },
+  {
+   "word": "mehnat.",
+   "dev": "मेहनत।",
+   "start": 335.332,
+   "end": 335.738,
+   "line": 107,
+   "cap": 133,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 336.587,
+   "end": 336.763,
+   "line": 107,
+   "cap": 134,
+   "who": "nar"
+  },
+  {
+   "word": "trial.",
+   "dev": "ट्रायल।",
+   "start": 336.773,
+   "end": 337.234,
+   "line": 107,
+   "cap": 134,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 338.078,
+   "end": 338.254,
+   "line": 107,
+   "cap": 135,
+   "who": "nar"
+  },
+  {
+   "word": "sapna.",
+   "dev": "सपना।",
+   "start": 338.276,
+   "end": 338.725,
+   "line": 107,
+   "cap": 135,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 339.235,
+   "end": 339.4,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "kahin",
+   "dev": "कहीं",
+   "start": 339.422,
+   "end": 339.783,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "is",
+   "dev": "इस",
+   "start": 339.849,
+   "end": 340.036,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "bheed",
+   "dev": "भीड़",
+   "start": 340.036,
+   "end": 340.332,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "mein,",
+   "dev": "में,",
+   "start": 340.354,
+   "end": 340.595,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 340.715,
+   "end": 340.913,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "chhota",
+   "dev": "छोटा",
+   "start": 340.924,
+   "end": 341.286,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "sa",
+   "dev": "सा",
+   "start": 341.286,
+   "end": 341.483,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "haath.",
+   "dev": "हाथ।",
+   "start": 341.483,
+   "end": 341.757,
+   "line": 108,
+   "cap": 136,
+   "who": "nar"
+  },
+  {
+   "word": "Gold...",
+   "dev": "गोल्ड...",
+   "start": 342.347,
+   "end": 342.676,
+   "line": 109,
+   "cap": 137,
+   "who": "nar"
+  },
+  {
+   "word": "ya",
+   "dev": "या",
+   "start": 343.558,
+   "end": 343.733,
+   "line": 109,
+   "cap": 137,
+   "who": "nar"
+  },
+  {
+   "word": "Chhutki?",
+   "dev": "छुटकी?",
+   "start": 343.744,
+   "end": 344.194,
+   "line": 109,
+   "cap": 137,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 345.104,
+   "end": 345.29,
+   "line": 110,
+   "cap": 138,
+   "who": "nar"
+  },
+  {
+   "word": "phone",
+   "dev": "फ़ोन",
+   "start": 345.29,
+   "end": 345.542,
+   "line": 110,
+   "cap": 138,
+   "who": "nar"
+  },
+  {
+   "word": "kaat",
+   "dev": "काट",
+   "start": 345.575,
+   "end": 345.839,
+   "line": 110,
+   "cap": 138,
+   "who": "nar"
+  },
+  {
+   "word": "dete",
+   "dev": "देते",
+   "start": 345.849,
+   "end": 346.178,
+   "line": 110,
+   "cap": 138,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 346.178,
+   "end": 346.431,
+   "line": 110,
+   "cap": 138,
+   "who": "nar"
+  },
+  {
+   "word": "Aankhein",
+   "dev": "आँखें",
+   "start": 346.901,
+   "end": 347.252,
+   "line": 111,
+   "cap": 139,
+   "who": "nar"
+  },
+  {
+   "word": "band",
+   "dev": "बंद",
+   "start": 347.252,
+   "end": 347.493,
+   "line": 111,
+   "cap": 139,
+   "who": "nar"
+  },
+  {
+   "word": "karte",
+   "dev": "करते",
+   "start": 347.526,
+   "end": 347.866,
+   "line": 111,
+   "cap": 139,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 347.866,
+   "end": 348.107,
+   "line": 111,
+   "cap": 139,
+   "who": "nar"
+  },
+  {
+   "word": "Saans.",
+   "dev": "साँस।",
+   "start": 348.617,
+   "end": 349.055,
+   "line": 112,
+   "cap": 140,
+   "who": "nar"
+  },
+  {
+   "word": "Ek.",
+   "dev": "एक।",
+   "start": 349.893,
+   "end": 350.113,
+   "line": 112,
+   "cap": 140,
+   "who": "nar"
+  },
+  {
+   "word": "Do.",
+   "dev": "दो।",
+   "start": 351.034,
+   "end": 351.308,
+   "line": 112,
+   "cap": 140,
+   "who": "nar"
+  },
+  {
+   "word": "Sab",
+   "dev": "सब",
+   "start": 351.978,
+   "end": 352.284,
+   "line": 113,
+   "cap": 141,
+   "who": "inner"
+  },
+  {
+   "word": "kuch",
+   "dev": "कुछ",
+   "start": 352.309,
+   "end": 352.591,
+   "line": 113,
+   "cap": 141,
+   "who": "inner"
+  },
+  {
+   "word": "mat",
+   "dev": "मत",
+   "start": 352.591,
+   "end": 352.824,
+   "line": 113,
+   "cap": 141,
+   "who": "inner"
+  },
+  {
+   "word": "dekho.",
+   "dev": "देखो।",
+   "start": 352.836,
+   "end": 353.326,
+   "line": 113,
+   "cap": 141,
+   "who": "inner"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 354.293,
+   "end": 354.587,
+   "line": 113,
+   "cap": 142,
+   "who": "inner"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 354.661,
+   "end": 354.881,
+   "line": 113,
+   "cap": 142,
+   "who": "inner"
+  },
+  {
+   "word": "cheez",
+   "dev": "चीज़",
+   "start": 354.93,
+   "end": 355.274,
+   "line": 113,
+   "cap": 142,
+   "who": "inner"
+  },
+  {
+   "word": "dekho.",
+   "dev": "देखो।",
+   "start": 355.274,
+   "end": 355.752,
+   "line": 113,
+   "cap": 142,
+   "who": "inner"
+  },
+  {
+   "word": "Aankhein",
+   "dev": "आँखें",
+   "start": 356.752,
+   "end": 357.113,
+   "line": 114,
+   "cap": 143,
+   "who": "nar"
+  },
+  {
+   "word": "kholte",
+   "dev": "खोलते",
+   "start": 357.113,
+   "end": 357.541,
+   "line": 114,
+   "cap": 143,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 357.541,
+   "end": 357.793,
+   "line": 114,
+   "cap": 143,
+   "who": "nar"
+  },
+  {
+   "word": "Ab",
+   "dev": "अब",
+   "start": 358.303,
+   "end": 358.479,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 358.511,
+   "end": 358.709,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "chehre",
+   "dev": "चेहरे",
+   "start": 358.72,
+   "end": 359.082,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 359.082,
+   "end": 359.356,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "dekh",
+   "dev": "देख",
+   "start": 359.356,
+   "end": 359.597,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "rahe.",
+   "dev": "रहे।",
+   "start": 359.597,
+   "end": 359.937,
+   "line": 115,
+   "cap": 144,
+   "who": "nar"
+  },
+  {
+   "word": "Sirf",
+   "dev": "सिर्फ़",
+   "start": 360.819,
+   "end": 361.159,
+   "line": 115,
+   "cap": 145,
+   "who": "nar"
+  },
+  {
+   "word": "haath.",
+   "dev": "हाथ।",
+   "start": 361.159,
+   "end": 361.455,
+   "line": 115,
+   "cap": 145,
+   "who": "nar"
+  },
+  {
+   "word": "Chhote",
+   "dev": "छोटे",
+   "start": 361.925,
+   "end": 362.276,
+   "line": 116,
+   "cap": 146,
+   "who": "nar"
+  },
+  {
+   "word": "haath.",
+   "dev": "हाथ।",
+   "start": 362.276,
+   "end": 362.594,
+   "line": 116,
+   "cap": 146,
+   "who": "nar"
+  },
+  {
+   "word": "Upar",
+   "dev": "ऊपर",
+   "start": 363.487,
+   "end": 363.75,
+   "line": 116,
+   "cap": 147,
+   "who": "nar"
+  },
+  {
+   "word": "uthe",
+   "dev": "उठे",
+   "start": 363.805,
+   "end": 364.112,
+   "line": 116,
+   "cap": 147,
+   "who": "nar"
+  },
+  {
+   "word": "hue.",
+   "dev": "हुए।",
+   "start": 364.112,
+   "end": 364.408,
+   "line": 116,
+   "cap": 147,
+   "who": "nar"
+  },
+  {
+   "word": "Do",
+   "dev": "दो",
+   "start": 365.23,
+   "end": 365.46,
+   "line": 116,
+   "cap": 148,
+   "who": "nar"
+  },
+  {
+   "word": "baar",
+   "dev": "बार",
+   "start": 365.46,
+   "end": 365.713,
+   "line": 116,
+   "cap": 148,
+   "who": "nar"
+  },
+  {
+   "word": "hilte",
+   "dev": "हिलते",
+   "start": 365.713,
+   "end": 366.085,
+   "line": 116,
+   "cap": 148,
+   "who": "nar"
+  },
+  {
+   "word": "hue.",
+   "dev": "हुए।",
+   "start": 366.085,
+   "end": 366.403,
+   "line": 116,
+   "cap": 148,
+   "who": "nar"
+  },
+  {
+   "word": "Three",
+   "dev": "थ्री",
+   "start": 366.913,
+   "end": 367.122,
+   "line": 117,
+   "cap": 149,
+   "who": "nar"
+  },
+  {
+   "word": "hundred",
+   "dev": "हंड्रेड",
+   "start": 367.122,
+   "end": 367.549,
+   "line": 117,
+   "cap": 149,
+   "who": "nar"
+  },
+  {
+   "word": "meter",
+   "dev": "मीटर",
+   "start": 367.56,
+   "end": 367.911,
+   "line": 117,
+   "cap": 149,
+   "who": "nar"
+  },
+  {
+   "word": "door.",
+   "dev": "दूर।",
+   "start": 367.911,
+   "end": 368.174,
+   "line": 117,
+   "cap": 149,
+   "who": "nar"
+  },
+  {
+   "word": "Jhoole",
+   "dev": "झूले",
+   "start": 369.133,
+   "end": 369.517,
+   "line": 117,
+   "cap": 150,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 369.517,
+   "end": 369.681,
+   "line": 117,
+   "cap": 150,
+   "who": "nar"
+  },
+  {
+   "word": "paas.",
+   "dev": "पास।",
+   "start": 369.681,
+   "end": 370.032,
+   "line": 117,
+   "cap": 150,
+   "who": "nar"
+  },
+  {
+   "word": "Ek",
+   "dev": "एक",
+   "start": 370.502,
+   "end": 370.689,
+   "line": 118,
+   "cap": 151,
+   "who": "nar"
+  },
+  {
+   "word": "haath.",
+   "dev": "हाथ।",
+   "start": 370.71,
+   "end": 371.039,
+   "line": 118,
+   "cap": 151,
+   "who": "nar"
+  },
+  {
+   "word": "Us",
+   "dev": "उस",
+   "start": 371.943,
+   "end": 372.097,
+   "line": 118,
+   "cap": 152,
+   "who": "nar"
+  },
+  {
+   "word": "pe...",
+   "dev": "पे...",
+   "start": 372.13,
+   "end": 372.349,
+   "line": 118,
+   "cap": 152,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 373.215,
+   "end": 373.402,
+   "line": 118,
+   "cap": 152,
+   "who": "nar"
+  },
+  {
+   "word": "blue",
+   "dev": "ब्लू",
+   "start": 373.457,
+   "end": 373.698,
+   "line": 118,
+   "cap": 152,
+   "who": "nar"
+  },
+  {
+   "word": "smiley.",
+   "dev": "स्माइली।",
+   "start": 373.698,
+   "end": 374.18,
+   "line": 118,
+   "cap": 152,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 374.77,
+   "end": 374.946,
+   "line": 119,
+   "cap": 153,
+   "who": "nar"
+  },
+  {
+   "word": "bhaagte",
+   "dev": "भागते",
+   "start": 374.957,
+   "end": 375.406,
+   "line": 119,
+   "cap": 153,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 375.406,
+   "end": 375.669,
+   "line": 119,
+   "cap": 153,
+   "who": "nar"
+  },
+  {
+   "word": "Woh",
+   "dev": "वो",
+   "start": 376.179,
+   "end": 376.388,
+   "line": 120,
+   "cap": 154,
+   "who": "nar"
+  },
+  {
+   "word": "wahin",
+   "dev": "वहीं",
+   "start": 376.388,
+   "end": 376.673,
+   "line": 120,
+   "cap": 154,
+   "who": "nar"
+  },
+  {
+   "word": "khadi",
+   "dev": "खड़ी",
+   "start": 376.706,
+   "end": 377.013,
+   "line": 120,
+   "cap": 154,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 377.013,
+   "end": 377.298,
+   "line": 120,
+   "cap": 154,
+   "who": "nar"
+  },
+  {
+   "word": "Gubbaare",
+   "dev": "गुब्बारे",
+   "start": 378.531,
+   "end": 378.991,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "wale",
+   "dev": "वाले",
+   "start": 379.002,
+   "end": 379.265,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "chacha",
+   "dev": "चाचा",
+   "start": 379.287,
+   "end": 379.616,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 379.616,
+   "end": 379.77,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "kurta",
+   "dev": "कुर्ता",
+   "start": 379.77,
+   "end": 380.12,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "pakde.",
+   "dev": "पकड़े।",
+   "start": 380.12,
+   "end": 380.515,
+   "line": 120,
+   "cap": 155,
+   "who": "nar"
+  },
+  {
+   "word": "Bhaiya!",
+   "dev": "भैया!",
+   "start": 380.985,
+   "end": 381.564,
+   "line": 121,
+   "cap": 156,
+   "who": "chhutki"
+  },
+  {
+   "word": "Main",
+   "dev": "मैं",
+   "start": 382.359,
+   "end": 382.625,
+   "line": 121,
+   "cap": 157,
+   "who": "chhutki"
+  },
+  {
+   "word": "ruki",
+   "dev": "रुकी",
+   "start": 382.637,
+   "end": 382.937,
+   "line": 121,
+   "cap": 157,
+   "who": "chhutki"
+  },
+  {
+   "word": "rahi!",
+   "dev": "रही!",
+   "start": 382.949,
+   "end": 383.366,
+   "line": 121,
+   "cap": 157,
+   "who": "chhutki"
+  },
+  {
+   "word": "Do",
+   "dev": "दो",
+   "start": 384.164,
+   "end": 384.523,
+   "line": 121,
+   "cap": 158,
+   "who": "chhutki"
+  },
+  {
+   "word": "baar",
+   "dev": "बार",
+   "start": 384.535,
+   "end": 384.743,
+   "line": 121,
+   "cap": 158,
+   "who": "chhutki"
+  },
+  {
+   "word": "hilaaya!",
+   "dev": "हिलाया!",
+   "start": 384.755,
+   "end": 385.31,
+   "line": 121,
+   "cap": 158,
+   "who": "chhutki"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 386.11,
+   "end": 386.286,
+   "line": 122,
+   "cap": 159,
+   "who": "nar"
+  },
+  {
+   "word": "use",
+   "dev": "उसे",
+   "start": 386.329,
+   "end": 386.615,
+   "line": 122,
+   "cap": 159,
+   "who": "nar"
+  },
+  {
+   "word": "utha",
+   "dev": "उठा",
+   "start": 386.647,
+   "end": 386.954,
+   "line": 122,
+   "cap": 159,
+   "who": "nar"
+  },
+  {
+   "word": "lete",
+   "dev": "लेते",
+   "start": 386.954,
+   "end": 387.261,
+   "line": 122,
+   "cap": 159,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 387.261,
+   "end": 387.525,
+   "line": 122,
+   "cap": 159,
+   "who": "nar"
+  },
+  {
+   "word": "Aas",
+   "dev": "आस",
+   "start": 387.955,
+   "end": 388.196,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "paas",
+   "dev": "पास",
+   "start": 388.229,
+   "end": 388.558,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "log",
+   "dev": "लोग",
+   "start": 388.558,
+   "end": 388.854,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "taali",
+   "dev": "ताली",
+   "start": 388.854,
+   "end": 389.172,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "bajaate",
+   "dev": "बजाते",
+   "start": 389.183,
+   "end": 389.632,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 389.665,
+   "end": 390.312,
+   "line": 123,
+   "cap": 160,
+   "who": "nar"
+  },
+  {
+   "word": "Chacha",
+   "dev": "चाचा",
+   "start": 390.742,
+   "end": 391.071,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 391.148,
+   "end": 391.345,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "gubbaara",
+   "dev": "गुब्बारा",
+   "start": 391.345,
+   "end": 391.871,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "free",
+   "dev": "फ़्री",
+   "start": 391.871,
+   "end": 392.091,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 392.113,
+   "end": 392.233,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "de",
+   "dev": "दे",
+   "start": 392.233,
+   "end": 392.387,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "dete",
+   "dev": "देते",
+   "start": 392.387,
+   "end": 392.705,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 392.716,
+   "end": 393.385,
+   "line": 124,
+   "cap": 161,
+   "who": "nar"
+  },
+  {
+   "word": "Saat",
+   "dev": "सात",
+   "start": 394.055,
+   "end": 394.383,
+   "line": 125,
+   "cap": 162,
+   "who": "nar"
+  },
+  {
+   "word": "bajkar",
+   "dev": "बजकर",
+   "start": 394.394,
+   "end": 394.811,
+   "line": 125,
+   "cap": 162,
+   "who": "nar"
+  },
+  {
+   "word": "paanch",
+   "dev": "पाँच",
+   "start": 394.811,
+   "end": 395.184,
+   "line": 125,
+   "cap": 162,
+   "who": "nar"
+  },
+  {
+   "word": "minute.",
+   "dev": "मिनट।",
+   "start": 395.184,
+   "end": 395.535,
+   "line": 125,
+   "cap": 162,
+   "who": "nar"
+  },
+  {
+   "word": "Trial...",
+   "dev": "ट्रायल...",
+   "start": 396.362,
+   "end": 396.79,
+   "line": 125,
+   "cap": 163,
+   "who": "nar"
+  },
+  {
+   "word": "nikal",
+   "dev": "निकल",
+   "start": 397.623,
+   "end": 397.952,
+   "line": 125,
+   "cap": 163,
+   "who": "nar"
+  },
+  {
+   "word": "gaya.",
+   "dev": "गया।",
+   "start": 397.985,
+   "end": 398.237,
+   "line": 125,
+   "cap": 163,
+   "who": "nar"
+  },
+  {
+   "word": "Phone",
+   "dev": "फ़ोन",
+   "start": 398.907,
+   "end": 399.181,
+   "line": 126,
+   "cap": 164,
+   "who": "nar"
+  },
+  {
+   "word": "phir",
+   "dev": "फिर",
+   "start": 399.203,
+   "end": 399.433,
+   "line": 126,
+   "cap": 164,
+   "who": "nar"
+  },
+  {
+   "word": "bajta",
+   "dev": "बजता",
+   "start": 399.433,
+   "end": 399.85,
+   "line": 126,
+   "cap": 164,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 399.85,
+   "end": 400.135,
+   "line": 126,
+   "cap": 164,
+   "who": "nar"
+  },
+  {
+   "word": "Trial",
+   "dev": "ट्रायल",
+   "start": 400.605,
+   "end": 401.022,
+   "line": 127,
+   "cap": 165,
+   "who": "coachph"
+  },
+  {
+   "word": "miss",
+   "dev": "मिस",
+   "start": 401.022,
+   "end": 401.253,
+   "line": 127,
+   "cap": 165,
+   "who": "coachph"
+  },
+  {
+   "word": "kar",
+   "dev": "कर",
+   "start": 401.253,
+   "end": 401.415,
+   "line": 127,
+   "cap": 165,
+   "who": "coachph"
+  },
+  {
+   "word": "diya?",
+   "dev": "दिया?",
+   "start": 401.415,
+   "end": 401.809,
+   "line": 127,
+   "cap": 165,
+   "who": "coachph"
+  },
+  {
+   "word": "Haan,",
+   "dev": "हाँ,",
+   "start": 402.649,
+   "end": 402.872,
+   "line": 128,
+   "cap": 166,
+   "who": "arjun"
+  },
+  {
+   "word": "sir.",
+   "dev": "सर।",
+   "start": 402.961,
+   "end": 403.229,
+   "line": 128,
+   "cap": 166,
+   "who": "arjun"
+  },
+  {
+   "word": "Lambi",
+   "dev": "लंबी",
+   "start": 403.819,
+   "end": 404.148,
+   "line": 129,
+   "cap": 167,
+   "who": "nar"
+  },
+  {
+   "word": "khamoshi.",
+   "dev": "ख़ामोशी।",
+   "start": 404.159,
+   "end": 404.773,
+   "line": 129,
+   "cap": 167,
+   "who": "nar"
+  },
+  {
+   "word": "Trials",
+   "dev": "ट्रायल्स",
+   "start": 406.003,
+   "end": 406.454,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "har",
+   "dev": "हर",
+   "start": 406.454,
+   "end": 406.616,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "saal",
+   "dev": "साल",
+   "start": 406.616,
+   "end": 406.929,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "aate",
+   "dev": "आते",
+   "start": 406.929,
+   "end": 407.23,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "hain,",
+   "dev": "हैं,",
+   "start": 407.23,
+   "end": 407.589,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "Arjun.",
+   "dev": "अर्जुन।",
+   "start": 407.751,
+   "end": 408.271,
+   "line": 130,
+   "cap": 168,
+   "who": "coachph"
+  },
+  {
+   "word": "Behen...",
+   "dev": "बहन...",
+   "start": 408.584,
+   "end": 409.001,
+   "line": 130,
+   "cap": 169,
+   "who": "coachph"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 409.313,
+   "end": 409.626,
+   "line": 130,
+   "cap": 169,
+   "who": "coachph"
+  },
+  {
+   "word": "hi",
+   "dev": "ही",
+   "start": 409.626,
+   "end": 409.857,
+   "line": 130,
+   "cap": 169,
+   "who": "coachph"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 409.857,
+   "end": 410.1,
+   "line": 130,
+   "cap": 169,
+   "who": "coachph"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 410.947,
+   "end": 411.111,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "Chhutki",
+   "dev": "छुटकी",
+   "start": 411.122,
+   "end": 411.495,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 411.495,
+   "end": 411.627,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "taraf",
+   "dev": "तरफ़",
+   "start": 411.649,
+   "end": 411.956,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "dekhte",
+   "dev": "देखते",
+   "start": 411.956,
+   "end": 412.361,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 412.361,
+   "end": 412.614,
+   "line": 131,
+   "cap": 170,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 413.084,
+   "end": 413.248,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "pehli",
+   "dev": "पहली",
+   "start": 413.27,
+   "end": 413.632,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "baar...",
+   "dev": "बार...",
+   "start": 413.654,
+   "end": 413.917,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "tumhe",
+   "dev": "तुम्हें",
+   "start": 414.777,
+   "end": 415.062,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "koi",
+   "dev": "कोई",
+   "start": 415.062,
+   "end": 415.325,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "pore",
+   "dev": "पोर",
+   "start": 415.347,
+   "end": 415.588,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 415.588,
+   "end": 415.873,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "dikhta.",
+   "dev": "दिखता।",
+   "start": 415.874,
+   "end": 416.312,
+   "line": 132,
+   "cap": 171,
+   "who": "nar"
+  },
+  {
+   "word": "Koi",
+   "dev": "कोई",
+   "start": 416.782,
+   "end": 417.023,
+   "line": 133,
+   "cap": 172,
+   "who": "nar"
+  },
+  {
+   "word": "daag",
+   "dev": "दाग़",
+   "start": 417.056,
+   "end": 417.33,
+   "line": 133,
+   "cap": 172,
+   "who": "nar"
+  },
+  {
+   "word": "nahi.",
+   "dev": "नहीं।",
+   "start": 417.33,
+   "end": 417.681,
+   "line": 133,
+   "cap": 172,
+   "who": "nar"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 418.552,
+   "end": 418.837,
+   "line": 133,
+   "cap": 173,
+   "who": "nar"
+  },
+  {
+   "word": "uski",
+   "dev": "उसकी",
+   "start": 418.903,
+   "end": 419.188,
+   "line": 133,
+   "cap": 173,
+   "who": "nar"
+  },
+  {
+   "word": "muskaan.",
+   "dev": "मुस्कान।",
+   "start": 419.188,
+   "end": 419.682,
+   "line": 133,
+   "cap": 173,
+   "who": "nar"
+  },
+  {
+   "word": "Kyunki",
+   "dev": "क्योंकि",
+   "start": 420.192,
+   "end": 420.532,
+   "line": 134,
+   "cap": 174,
+   "who": "nar"
+  },
+  {
+   "word": "tumne",
+   "dev": "तुमने",
+   "start": 420.532,
+   "end": 420.904,
+   "line": 134,
+   "cap": 174,
+   "who": "nar"
+  },
+  {
+   "word": "seekh",
+   "dev": "सीख",
+   "start": 420.904,
+   "end": 421.178,
+   "line": 134,
+   "cap": 174,
+   "who": "nar"
+  },
+  {
+   "word": "liya.",
+   "dev": "लिया।",
+   "start": 421.178,
+   "end": 421.496,
+   "line": 134,
+   "cap": 174,
+   "who": "nar"
+  },
+  {
+   "word": "Sab",
+   "dev": "सब",
+   "start": 422.006,
+   "end": 422.281,
+   "line": 135,
+   "cap": 175,
+   "who": "nar"
+  },
+  {
+   "word": "kuch",
+   "dev": "कुछ",
+   "start": 422.302,
+   "end": 422.555,
+   "line": 135,
+   "cap": 175,
+   "who": "nar"
+  },
+  {
+   "word": "mat",
+   "dev": "मत",
+   "start": 422.555,
+   "end": 422.763,
+   "line": 135,
+   "cap": 175,
+   "who": "nar"
+  },
+  {
+   "word": "dekho.",
+   "dev": "देखो।",
+   "start": 422.774,
+   "end": 423.213,
+   "line": 135,
+   "cap": 175,
+   "who": "nar"
+  },
+  {
+   "word": "Bas",
+   "dev": "बस",
+   "start": 424.073,
+   "end": 424.325,
+   "line": 135,
+   "cap": 176,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 424.402,
+   "end": 424.599,
+   "line": 135,
+   "cap": 176,
+   "who": "nar"
+  },
+  {
+   "word": "cheez.",
+   "dev": "चीज़।",
+   "start": 424.643,
+   "end": 424.994,
+   "line": 135,
+   "cap": 176,
+   "who": "nar"
+  },
+  {
+   "word": "Par",
+   "dev": "पर",
+   "start": 426.064,
+   "end": 426.217,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 426.217,
+   "end": 426.425,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "ye",
+   "dev": "ये",
+   "start": 426.436,
+   "end": 426.579,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "sach",
+   "dev": "सच",
+   "start": 426.579,
+   "end": 426.853,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "ho",
+   "dev": "हो",
+   "start": 426.853,
+   "end": 426.985,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "sakta",
+   "dev": "सकता",
+   "start": 426.985,
+   "end": 427.336,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "hai?",
+   "dev": "है?",
+   "start": 427.336,
+   "end": 427.599,
+   "line": 136,
+   "cap": 177,
+   "who": "nar"
+  },
+  {
+   "word": "Eagle",
+   "dev": "ईगल",
+   "start": 428.189,
+   "end": 428.507,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "ki",
+   "dev": "की",
+   "start": 428.551,
+   "end": 428.671,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "nazar",
+   "dev": "नज़र",
+   "start": 428.671,
+   "end": 428.978,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 429.055,
+   "end": 429.515,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 429.515,
+   "end": 429.68,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "lagbhag",
+   "dev": "लगभग",
+   "start": 429.68,
+   "end": 430.097,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "do",
+   "dev": "दो",
+   "start": 430.097,
+   "end": 430.327,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "se",
+   "dev": "से",
+   "start": 430.327,
+   "end": 430.502,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "teen",
+   "dev": "तीन",
+   "start": 430.546,
+   "end": 430.787,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "guna",
+   "dev": "गुना",
+   "start": 430.82,
+   "end": 431.116,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "tez",
+   "dev": "तेज़",
+   "start": 431.116,
+   "end": 431.423,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "maani",
+   "dev": "मानी",
+   "start": 431.423,
+   "end": 431.687,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "jaati",
+   "dev": "जाती",
+   "start": 431.719,
+   "end": 432.048,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 432.048,
+   "end": 432.333,
+   "line": 137,
+   "cap": 178,
+   "who": "nar"
+  },
+  {
+   "word": "Uski",
+   "dev": "उसकी",
+   "start": 432.803,
+   "end": 433.11,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "har",
+   "dev": "हर",
+   "start": 433.11,
+   "end": 433.308,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "aankh",
+   "dev": "आँख",
+   "start": 433.395,
+   "end": 433.615,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 433.637,
+   "end": 433.823,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 433.878,
+   "end": 434.097,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "nahi,",
+   "dev": "नहीं,",
+   "start": 434.108,
+   "end": 434.503,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "do",
+   "dev": "दो",
+   "start": 434.645,
+   "end": 434.876,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "fovea",
+   "dev": "फ़ोविया",
+   "start": 434.876,
+   "end": 435.303,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "hote",
+   "dev": "होते",
+   "start": 435.314,
+   "end": 435.621,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "hain.",
+   "dev": "हैं।",
+   "start": 435.632,
+   "end": 436.323,
+   "line": 138,
+   "cap": 179,
+   "who": "nar"
+  },
+  {
+   "word": "Wahi",
+   "dev": "वही",
+   "start": 436.753,
+   "end": 437.049,
+   "line": 139,
+   "cap": 180,
+   "who": "nar"
+  },
+  {
+   "word": "sabse",
+   "dev": "सबसे",
+   "start": 437.049,
+   "end": 437.466,
+   "line": 139,
+   "cap": 180,
+   "who": "nar"
+  },
+  {
+   "word": "sharp",
+   "dev": "शार्प",
+   "start": 437.466,
+   "end": 437.828,
+   "line": 139,
+   "cap": 180,
+   "who": "nar"
+  },
+  {
+   "word": "hissa.",
+   "dev": "हिस्सा।",
+   "start": 437.828,
+   "end": 438.244,
+   "line": 139,
+   "cap": 180,
+   "who": "nar"
+  },
+  {
+   "word": "Lekin",
+   "dev": "लेकिन",
+   "start": 438.794,
+   "end": 439.2,
+   "line": 140,
+   "cap": 181,
+   "who": "nar"
+  },
+  {
+   "word": "das",
+   "dev": "दस",
+   "start": 439.222,
+   "end": 439.463,
+   "line": 140,
+   "cap": 181,
+   "who": "nar"
+  },
+  {
+   "word": "guna?",
+   "dev": "गुना?",
+   "start": 439.463,
+   "end": 439.77,
+   "line": 140,
+   "cap": 181,
+   "who": "nar"
+  },
+  {
+   "word": "Physics",
+   "dev": "फ़िज़िक्स",
+   "start": 440.28,
+   "end": 440.697,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "kehti",
+   "dev": "कहती",
+   "start": 440.708,
+   "end": 441.037,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "hai,",
+   "dev": "है,",
+   "start": 441.037,
+   "end": 441.245,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "itni",
+   "dev": "इतनी",
+   "start": 441.409,
+   "end": 441.727,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "sharp",
+   "dev": "शार्प",
+   "start": 441.727,
+   "end": 442.089,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "nazar",
+   "dev": "नज़र",
+   "start": 442.089,
+   "end": 442.407,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 442.407,
+   "end": 442.561,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "liye",
+   "dev": "लिए",
+   "start": 442.594,
+   "end": 442.813,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "aankh",
+   "dev": "आँख",
+   "start": 442.901,
+   "end": 443.164,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "aur",
+   "dev": "और",
+   "start": 443.186,
+   "end": 443.383,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "pupil",
+   "dev": "प्यूपिल",
+   "start": 443.394,
+   "end": 443.8,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "kaafi",
+   "dev": "काफ़ी",
+   "start": 443.844,
+   "end": 444.162,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "bade",
+   "dev": "बड़े",
+   "start": 444.173,
+   "end": 444.447,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "hone",
+   "dev": "होने",
+   "start": 444.447,
+   "end": 444.71,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "chahiye.",
+   "dev": "चाहिए।",
+   "start": 444.732,
+   "end": 445.149,
+   "line": 141,
+   "cap": 182,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 445.739,
+   "end": 445.925,
+   "line": 142,
+   "cap": 183,
+   "who": "nar"
+  },
+  {
+   "word": "dimaag",
+   "dev": "दिमाग़",
+   "start": 445.925,
+   "end": 446.309,
+   "line": 142,
+   "cap": 183,
+   "who": "nar"
+  },
+  {
+   "word": "ka",
+   "dev": "का",
+   "start": 446.309,
+   "end": 446.462,
+   "line": 142,
+   "cap": 183,
+   "who": "nar"
+  },
+  {
+   "word": "filter?",
+   "dev": "फ़िल्टर?",
+   "start": 446.462,
+   "end": 446.879,
+   "line": 142,
+   "cap": 183,
+   "who": "nar"
+  },
+  {
+   "word": "Woh",
+   "dev": "वो",
+   "start": 447.739,
+   "end": 447.947,
+   "line": 142,
+   "cap": 184,
+   "who": "nar"
+  },
+  {
+   "word": "bilkul",
+   "dev": "बिल्कुल",
+   "start": 447.947,
+   "end": 448.375,
+   "line": 142,
+   "cap": 184,
+   "who": "nar"
+  },
+  {
+   "word": "real",
+   "dev": "रियल",
+   "start": 448.375,
+   "end": 448.671,
+   "line": 142,
+   "cap": 184,
+   "who": "nar"
+  },
+  {
+   "word": "hai.",
+   "dev": "है।",
+   "start": 448.671,
+   "end": 448.978,
+   "line": 142,
+   "cap": 184,
+   "who": "nar"
+  },
+  {
+   "word": "1999",
+   "dev": "उन्नीस-सौ-निन्यानवे",
+   "start": 449.488,
+   "end": 450.562,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 450.573,
+   "end": 450.727,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "Simons",
+   "dev": "साइमन्स",
+   "start": 450.727,
+   "end": 451.242,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "aur",
+   "dev": "और",
+   "start": 451.297,
+   "end": 451.451,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "Chabris",
+   "dev": "शैब्रिस",
+   "start": 451.451,
+   "end": 451.955,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "ne",
+   "dev": "ने",
+   "start": 451.955,
+   "end": 452.141,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 452.218,
+   "end": 452.416,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "experiment",
+   "dev": "एक्सपेरिमेंट",
+   "start": 452.481,
+   "end": 453.161,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "kiya.",
+   "dev": "किया।",
+   "start": 453.161,
+   "end": 453.479,
+   "line": 143,
+   "cap": 185,
+   "who": "nar"
+  },
+  {
+   "word": "Log",
+   "dev": "लोग",
+   "start": 453.949,
+   "end": 454.245,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "basketball",
+   "dev": "बास्केटबॉल",
+   "start": 454.245,
+   "end": 454.98,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "passes",
+   "dev": "पासेस",
+   "start": 454.98,
+   "end": 455.462,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "gin",
+   "dev": "गिन",
+   "start": 455.462,
+   "end": 455.627,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "rahe",
+   "dev": "रहे",
+   "start": 455.649,
+   "end": 455.923,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "the.",
+   "dev": "थे।",
+   "start": 455.934,
+   "end": 456.219,
+   "line": 144,
+   "cap": 186,
+   "who": "nar"
+  },
+  {
+   "word": "Beech",
+   "dev": "बीच",
+   "start": 456.649,
+   "end": 456.956,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 456.978,
+   "end": 457.153,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 457.219,
+   "end": 457.449,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "insaan",
+   "dev": "इंसान",
+   "start": 457.493,
+   "end": 457.954,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "gorilla",
+   "dev": "गोरिल्ला",
+   "start": 457.965,
+   "end": 458.392,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "suit",
+   "dev": "सूट",
+   "start": 458.392,
+   "end": 458.699,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "pehen",
+   "dev": "पहन",
+   "start": 458.699,
+   "end": 458.984,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 459.05,
+   "end": 459.171,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "nikla.",
+   "dev": "निकला।",
+   "start": 459.171,
+   "end": 459.533,
+   "line": 145,
+   "cap": 187,
+   "who": "nar"
+  },
+  {
+   "word": "Lagbhag",
+   "dev": "लगभग",
+   "start": 460.003,
+   "end": 460.43,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "aadhe",
+   "dev": "आधे",
+   "start": 460.485,
+   "end": 460.803,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "logon",
+   "dev": "लोगों",
+   "start": 460.803,
+   "end": 461.165,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "ne...",
+   "dev": "ने...",
+   "start": 461.165,
+   "end": 461.373,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "use",
+   "dev": "उसे",
+   "start": 462.277,
+   "end": 462.529,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "dekha",
+   "dev": "देखा",
+   "start": 462.54,
+   "end": 462.902,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "hi",
+   "dev": "ही",
+   "start": 462.902,
+   "end": 463.034,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "nahi.",
+   "dev": "नहीं।",
+   "start": 463.045,
+   "end": 463.396,
+   "line": 146,
+   "cap": 188,
+   "who": "nar"
+  },
+  {
+   "word": "Dimaag",
+   "dev": "दिमाग़",
+   "start": 463.946,
+   "end": 464.34,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "wahi",
+   "dev": "वही",
+   "start": 464.34,
+   "end": 464.603,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "dekhta",
+   "dev": "देखता",
+   "start": 464.636,
+   "end": 465.075,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "hai,",
+   "dev": "है,",
+   "start": 465.075,
+   "end": 465.294,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "jis",
+   "dev": "जिस",
+   "start": 465.492,
+   "end": 465.766,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 465.766,
+   "end": 465.93,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "dhyaan",
+   "dev": "ध्यान",
+   "start": 465.93,
+   "end": 466.248,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 466.259,
+   "end": 466.511,
+   "line": 147,
+   "cap": 189,
+   "who": "nar"
+  },
+  {
+   "word": "Toh",
+   "dev": "तो",
+   "start": 467.061,
+   "end": 467.182,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 467.182,
+   "end": 467.401,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "hamara",
+   "dev": "हमारा",
+   "start": 467.401,
+   "end": 467.785,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "dimaag",
+   "dev": "दिमाग़",
+   "start": 467.785,
+   "end": 468.18,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "kabhi",
+   "dev": "कभी",
+   "start": 468.18,
+   "end": 468.52,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "itni",
+   "dev": "इतनी",
+   "start": 468.52,
+   "end": 468.838,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "nazar",
+   "dev": "नज़र",
+   "start": 468.838,
+   "end": 469.134,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "sambhaal",
+   "dev": "संभाल",
+   "start": 469.134,
+   "end": 469.572,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "paayega?",
+   "dev": "पाएगा?",
+   "start": 469.583,
+   "end": 470.011,
+   "line": 148,
+   "cap": 190,
+   "who": "nar"
+  },
+  {
+   "word": "Us",
+   "dev": "उस",
+   "start": 470.921,
+   "end": 471.085,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "raat",
+   "dev": "रात",
+   "start": 471.129,
+   "end": 471.381,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "tum",
+   "dev": "तुम",
+   "start": 471.403,
+   "end": 471.612,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "chhat",
+   "dev": "छत",
+   "start": 471.634,
+   "end": 471.875,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "pe",
+   "dev": "पे",
+   "start": 471.875,
+   "end": 472.05,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "chaand",
+   "dev": "चाँद",
+   "start": 472.083,
+   "end": 472.368,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "dekh",
+   "dev": "देख",
+   "start": 472.368,
+   "end": 472.587,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "rahe",
+   "dev": "रहे",
+   "start": 472.587,
+   "end": 472.862,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "the.",
+   "dev": "थे।",
+   "start": 472.873,
+   "end": 473.147,
+   "line": 149,
+   "cap": 191,
+   "who": "nar"
+  },
+  {
+   "word": "Aur",
+   "dev": "और",
+   "start": 473.617,
+   "end": 473.77,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "ek",
+   "dev": "एक",
+   "start": 473.88,
+   "end": 474.088,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "crater",
+   "dev": "क्रेटर",
+   "start": 474.088,
+   "end": 474.45,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 474.45,
+   "end": 474.582,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "kinaare...",
+   "dev": "किनारे...",
+   "start": 474.582,
+   "end": 475.086,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "kuch",
+   "dev": "कुछ",
+   "start": 475.979,
+   "end": 476.198,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "hila.",
+   "dev": "हिला।",
+   "start": 476.198,
+   "end": 476.483,
+   "line": 150,
+   "cap": 192,
+   "who": "nar"
+  },
+  {
+   "word": "Jo",
+   "dev": "जो",
+   "start": 477.033,
+   "end": 477.264,
+   "line": 151,
+   "cap": 193,
+   "who": "nar"
+  },
+  {
+   "word": "hilna",
+   "dev": "हिलना",
+   "start": 477.264,
+   "end": 477.593,
+   "line": 151,
+   "cap": 193,
+   "who": "nar"
+  },
+  {
+   "word": "nahi",
+   "dev": "नहीं",
+   "start": 477.593,
+   "end": 477.845,
+   "line": 151,
+   "cap": 193,
+   "who": "nar"
+  },
+  {
+   "word": "chahiye",
+   "dev": "चाहिए",
+   "start": 477.867,
+   "end": 478.261,
+   "line": 151,
+   "cap": 193,
+   "who": "nar"
+  },
+  {
+   "word": "tha.",
+   "dev": "था।",
+   "start": 478.261,
+   "end": 478.535,
+   "line": 151,
+   "cap": 193,
+   "who": "nar"
+  },
+  {
+   "word": "Tum",
+   "dev": "तुम",
+   "start": 479.525,
+   "end": 479.701,
+   "line": 152,
+   "cap": 194,
+   "who": "nar"
+  },
+  {
+   "word": "kya",
+   "dev": "क्या",
+   "start": 479.712,
+   "end": 479.898,
+   "line": 152,
+   "cap": 194,
+   "who": "nar"
+  },
+  {
+   "word": "sochte",
+   "dev": "सोचते",
+   "start": 479.898,
+   "end": 480.326,
+   "line": 152,
+   "cap": 194,
+   "who": "nar"
+  },
+  {
+   "word": "ho?",
+   "dev": "हो?",
+   "start": 480.326,
+   "end": 480.567,
+   "line": 152,
+   "cap": 194,
+   "who": "nar"
+  },
+  {
+   "word": "Comments",
+   "dev": "कमेंट्स",
+   "start": 481.037,
+   "end": 481.41,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "mein",
+   "dev": "में",
+   "start": 481.41,
+   "end": 481.552,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "batao,",
+   "dev": "बताओ,",
+   "start": 481.552,
+   "end": 482.035,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "aur",
+   "dev": "और",
+   "start": 482.199,
+   "end": 482.353,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "batao",
+   "dev": "बताओ",
+   "start": 482.364,
+   "end": 482.813,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "agla",
+   "dev": "अगला",
+   "start": 482.846,
+   "end": 483.175,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "superpower",
+   "dev": "सुपरपावर",
+   "start": 483.175,
+   "end": 483.822,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "kaunsa",
+   "dev": "कौनसा",
+   "start": 483.833,
+   "end": 484.283,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "ho.",
+   "dev": "हो।",
+   "start": 484.283,
+   "end": 484.535,
+   "line": 153,
+   "cap": 195,
+   "who": "nar"
+  },
+  {
+   "word": "Like",
+   "dev": "लाइक",
+   "start": 485.005,
+   "end": 485.301,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "karo,",
+   "dev": "करो,",
+   "start": 485.301,
+   "end": 485.63,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "aur",
+   "dev": "और",
+   "start": 485.729,
+   "end": 485.893,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "follow",
+   "dev": "फ़ॉलो",
+   "start": 485.893,
+   "end": 486.244,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "karo",
+   "dev": "करो",
+   "start": 486.244,
+   "end": 486.507,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "Part",
+   "dev": "पार्ट",
+   "start": 486.507,
+   "end": 486.814,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "Two",
+   "dev": "टू",
+   "start": 486.825,
+   "end": 486.935,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "ke",
+   "dev": "के",
+   "start": 486.935,
+   "end": 487.11,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  },
+  {
+   "word": "liye",
+   "dev": "लिए।",
+   "start": 487.121,
+   "end": 487.384,
+   "line": 154,
+   "cap": 196,
+   "who": "nar"
+  }
+ ]
+}

@@ -12,7 +12,11 @@ import numpy as np
 import edge_tts
 
 SR = 48000
-FX = {"monster": "aresample=48000,asetrate=45120,aresample=48000,atempo=1.0638,aecho=0.8:0.6:70|140:0.35|0.18,lowpass=f=3800,volume=1.15"}
+FX = {"monster": "aresample=48000,asetrate=45120,aresample=48000,atempo=1.0638,aecho=0.8:0.6:70|140:0.35|0.18,lowpass=f=3800,volume=1.15",
+      "kid": "aresample=48000,asetrate=55200,aresample=48000,atempo=0.8696,highpass=f=170",                       # child: pitch + formants up 15%
+      "phone": "aresample=48000,highpass=f=330,lowpass=f=3300,acompressor=threshold=-20dB:ratio=4:makeup=4,volume=1.2",  # voice on a phone line
+      "far": "aresample=48000,highpass=f=220,lowpass=f=5200,aecho=0.8:0.5:60|115:0.28|0.16",                     # calling from downstairs
+      "inner": "aresample=48000,lowpass=f=6500,aecho=0.8:0.7:90|190:0.34|0.2"}                                  # inner voice / memory
 
 
 async def synth(text, v, path):
