@@ -210,7 +210,10 @@ export function person(g, o) {
   const hy = sh - 30 - RIG.HEAD_R * 0.86, tilt = still * (Math.sin(t * 0.8 + sd) * 0.035 + tk * Math.sin(t * 6.1 + sd) * 0.05) + (o.tilt || 0), nod = still * tk * Math.sin(t * 7.3 + sd) * 5;
   g.save(); g.translate(0, sh - 20); g.rotate(tilt); g.translate(0, -(sh - 20) + nod); head(g, 0, hy, RIG.HEAD_R, { ...o, who, t }); g.restore();
   g.restore(); g.restore();
-  return { hands: [L[2], R[2]].map(([hx, hy2]) => [x + hx * s, y + hy2 * s]), head: [x, y + hy * s, RIG.HEAD_R * s] };
+  // handsW / handAng: wrists in world space with the body lean applied, and the wrist->fingers angle (for props held in the hand)
+  const cl = Math.cos(lean), sl = Math.sin(lean);
+  return { hands: [L[2], R[2]].map(([hx, hy2]) => [x + hx * s, y + hy2 * s]), head: [x, y + hy * s, RIG.HEAD_R * s],
+    handsW: [L[2], R[2]].map(([hx, hy2]) => [x + (hx * cl - hy2 * sl) * s, y + (hx * sl + hy2 * cl) * s]), handAng: [L[3] + lean, R[3] + lean] };
 }
 // head + shoulders only (close-ups): cx, cy = head centre, r = head radius
 export function bust(g, cx, cy, r, o = {}) {

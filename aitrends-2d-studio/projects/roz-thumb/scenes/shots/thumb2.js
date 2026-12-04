@@ -1,7 +1,7 @@
 // thumbnail v2 (warm "just start" layout): golden window light on the wall, he leans in and circles the next day on the
 // calendar with a red marker, teeth clenched, while the Doubt grips his shoulder and pulls him back. Big two-line title on the right.
 import { E, registerShot, alpha, glow, lerp, rng } from '/engine/core.js';
-import { LINE, tube, shape, stroke, person, doubt } from '../lib/toon.js';
+import { LINE, tube, shape, stroke, ell, person, doubt } from '../lib/toon.js';
 import { calendar } from '../lib/sets.js';
 import { darkness, lightPool, texture, windowLight, castShadow } from '../lib/cine.js';
 import { partial } from '../lib/common.js';
@@ -24,9 +24,11 @@ function scene(g, t, l1, l2) {
   windowLight(g, [1260, 10], [1800, -40], [1310, 700], t, { a: 0.45, color: '#ffd9a0', mode: 'screen', rain: false, id: 'thumbB' });
   // hero pose first on a scratch canvas to find his hand, then hang the calendar so the marker lands on DAY 10
   const P = { x: 430, y: 1230, s: 2.0, t, expr: 'grit', legs: 'none', lean: 0.14, turn: 0.55, look: [1, -0.35], arms: { l: [0.3, 1.0], r: [1.9, 0.22], lh: 'fist', rh: 'grip' } };
-  const scratch = new OffscreenCanvas(8, 8).getContext('2d'); const info = person(scratch, P), [hx, hy] = info.hands[1];
-  const mk = [hx + 62, hy - 40];   // marker tip
-  const cw = 420, chh = 560, cell = (cw - 20) / 7, rowH = (chh * 0.78 - 14) / 4, cx = mk[0] - (10 + 2 * cell + cell * 0.5) + 6, cy = mk[1] - (chh * 0.22 + 4 + rowH * 1.5) + 10;
+  const scratch = new OffscreenCanvas(8, 8).getContext('2d'); const info = person(scratch, P), [hx, hy] = info.handsW[1], ha = info.handAng[1];
+  const fc = [hx + Math.cos(ha) * 50, hy + Math.sin(ha) * 50], ma = ha - 1.15, md = [Math.cos(ma), Math.sin(ma)];   // fist centre; the marker goes through it, tip up and forward
+  const mk = [fc[0] + md[0] * 120, fc[1] + md[1] * 120];   // marker tip
+  const cw = 420, chh = 560, cell = (cw - 20) / 7, rowH = (chh * 0.78 - 14) / 4, aEnd = -2.2 + 0.93 * 6.0, ox0 = mk[0] - Math.cos(aEnd) * cell * 0.62, oy0 = mk[1] - Math.sin(aEnd) * rowH * 0.56,   // the circle's last drawn point sits under the tip
+    cx = ox0 - (10 + 2 * cell + cell * 0.5), cy = oy0 - (chh * 0.22 + 4 + rowH * 1.5);
   castShadow(g, (x) => { x.fillStyle = '#000'; x.fillRect(cx, cy, cw, chh); }, { dx: -22, dy: 26, a: 0.35, res: 0.15 });
   calendar(g, cx, cy, cw, chh, t, { ticks: 9, total: 28 });
   { const ox = cx + 10 + 2 * cell + cell / 2, oy = cy + chh * 0.22 + 4 + rowH * 1.5, pts = []; for (let i = 0; i <= 40; i++) { const a = -2.2 + i / 40 * 6.0; pts.push([ox + Math.cos(a) * cell * 0.62, oy + Math.sin(a) * rowH * 0.56]); }
@@ -38,10 +40,12 @@ function scene(g, t, l1, l2) {
   doubt(g, 70, 1260, 610, t, { moodE: 'smug', alpha: 1, density: 1.7, aura: 1.0, look: [0.8, 0.1] });
   g.restore();
   lightPool(g, 250, 230, 280, '#ffb43a', 0.2);   // eye glow spill
+  // red marker gripped in his fist: drawn first, the fist closes over its middle; cap end pokes out below
+  tube(g, [[fc[0] - md[0] * 48, fc[1] - md[1] * 48], [mk[0] - md[0] * 18, mk[1] - md[1] * 18]], 28, '#d93a30', { t, seed: 77, lw: 4, amp: 0.3 });
+  tube(g, [[fc[0] - md[0] * 52, fc[1] - md[1] * 52], [fc[0] - md[0] * 40, fc[1] - md[1] * 40]], 30, '#8f1f1a', { t, seed: 79, lw: 4, amp: 0.2 });
+  tube(g, [[mk[0] - md[0] * 20, mk[1] - md[1] * 20], mk], 13, '#f4efe6', { t, seed: 78, lw: 3, amp: 0.2 }); ell(g, mk[0], mk[1], 6, 6, '#d93a30', { t, line: null });
   // the hero
   person(g, P);
-  // red marker in his fist
-  { const a = Math.atan2(mk[1] - hy, mk[0] - hx); tube(g, [[hx - Math.cos(a) * 30, hy - Math.sin(a) * 30], [mk[0] - Math.cos(a) * 14, mk[1] - Math.sin(a) * 14]], 26, '#d93a30', { t, seed: 77, lw: 4 }); tube(g, [[mk[0] - Math.cos(a) * 16, mk[1] - Math.sin(a) * 16], mk], 14, '#f4efe6', { t, seed: 78, lw: 3 }); }
   // its scribble arm hooks over his near shoulder and pulls
   { const S = [270, 520], Hd = [415, 585], M = [390, 430], r = rng(31); g.save(); g.lineCap = 'round';
     g.strokeStyle = alpha('#1b1620', 0.95); g.lineWidth = 46; g.beginPath(); g.moveTo(...S); g.quadraticCurveTo(...M, ...Hd); g.stroke();
