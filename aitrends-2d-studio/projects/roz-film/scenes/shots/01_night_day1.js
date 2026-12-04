@@ -4,6 +4,7 @@ import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, stroke, hand, sticky, person, head, ARMS, pushup, dayLabel, paper, cam, blinkAt } from '../lib/toon.js';
 import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windowAt, notebook } from '../lib/sets.js';
 import { talkFor, insertArm, partial, birds, speedLines, dustPuff, sparkles } from '../lib/common.js';
+import { emote, pow } from '../lib/comic.js';
 import { HERO, PAL } from '../cast.js';
 
 // a01 — establishing: night bedroom, hero writing at the desk (back view), slow push toward the desk
@@ -62,7 +63,7 @@ registerShot('b01', { draw(g, t, info) {
   veil(g, '#0c1030', 0.25);
   layer(g, c, 1, (g) => { box(g, 380, 760, 1160, 500, '#8a6248', { r: 10, t, seed: 4 }); phoneObj(g, 960 + sh[0], 640 + sh[1] * 0.5, 190, t, { rot: Math.PI / 2 + 0.05 + sh[0] * 0.01, ring: true, glowC: '#bcd4ff', content: (g, w, h) => { g.rotate(-Math.PI / 2); bigClock(g, '5:00', 'ALARM', h, w); } }); });
   dayLabel(g, t, 1, 'DAY', { at: 0.3 });
-  paper(g);
+  pow(g, 'TRRRING!', 1330, 330, t, 0.1, { size: 84, color: '#d64a33', life: 2.1, rot: -0.1 }); paper(g);
 }});
 
 // b02 — jumps out of bed, fists up: "Chalo! Day one!"
@@ -76,7 +77,7 @@ registerShot('b02', { draw(g, t, info) {
       shape(g, [[60, 640], [360, 600 - 60 * clamp(up)], [560, 660], [700, 720], [60, 720]], { fill: '#6f7bc9', t, seed: 9, lw: 5 }); }
   } });
   if (t > 0.2 && t < 0.9) speedLines(g, t, 900, 500, { a: 0.4 });
-  paper(g);
+  emote(g, 'exclaim', 860, 130, 0.9, t, 0.35); paper(g);
 }});
 
 // b03 — rooftop sunrise: push-ups (wide, lateral drift, birds)

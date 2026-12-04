@@ -4,6 +4,7 @@ import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, stroke, tube, hand, sticky, person, head, bust, ARMS, pushup, doubt, dayLabel, paper, cam, blinkAt, boil } from '../lib/toon.js';
 import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windowAt, calendar, sneakers, callRoom } from '../lib/sets.js';
 import { talkFor, speaking, insertArm, partial, speedLines, sparkles, dustPuff } from '../lib/common.js';
+import { emote, pow } from '../lib/comic.js';
 import { HERO, FRIEND, DOUBT, PAL } from '../cast.js';
 
 // e01 — incoming video call: ROHAN
@@ -30,7 +31,7 @@ function call(g, t, info, o) {
 registerShot('e02', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd10');
   call(g, t, info, { layout: 'split', F: { expr: 'smile', talk: tk, arms: ARMS.wave, blink: blinkAt(t, 3) }, H: { expr: 'tired', blink: blinkAt(t, 2.7, 1) } }); paper(g); }});
 registerShot('e03', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd11');
-  call(g, t, info, { layout: 'hero', H: { expr: 'sad', talk: tk, arms: t > 0.6 ? ARMS.shrug : ARMS.down, look: [0, 0.5], blink: blinkAt(t, 3) }, F: { expr: 'worried' } }); paper(g); }});
+  call(g, t, info, { layout: 'hero', H: { expr: 'sad', talk: tk, arms: t > 0.6 ? ARMS.shrug : ARMS.down, look: [0, 0.5], blink: blinkAt(t, 3) }, F: { expr: 'worried' } }); emote(g, 'gloom', 946, 520, 1.4, t, 0.3); paper(g); }});
 registerShot('e04', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd12');
   call(g, t, info, { layout: 'friend', F: { expr: tk > 0 ? 'determined' : 'smile', talk: tk, arms: ARMS.point, blink: blinkAt(t, 3.3) }, H: { expr: 'worried' } }); paper(g); }});
 registerShot('e05', { draw(g, t, info) { const tk = talkFor(info.globalT, 'd13');
@@ -43,7 +44,7 @@ registerShot('e06', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.1, y0: 20, y1: -10 }); const tk = talkFor(info.globalT, 'd14');
   deskFront(g, t, c, { time: 'night', heroS: 2.3, heroX: 960, expr: tk > 0 ? 'surprised' : 'smile', talk: tk, arms: ARMS.down, lampOn: true, window: false, notes: [] });
   sparkles(g, t, 960, 420, 280, { n: 10, a: prog(t, 0.8, 1.4) });
-  paper(g);
+  emote(g, 'idea', 1230, 200, 1.0, t, 0.9); paper(g);
 }});
 
 // f01 — night: he looks at the dusty sneakers; the Doubt behind — "Tumse nahi hoga."
@@ -62,7 +63,7 @@ registerShot('f02', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.14, y0: 0, y1: 30 }); const tk = talkFor(info.globalT, 'd16'); const up = ease.inOut(prog(t, 0.2, 1.0));
   deskFront(g, t, c, { time: 'night', heroS: 1.45, expr: tk > 0 ? 'determined' : 'determined', talk: tk, arms: { l: [0.5, 1.4], r: [0.5, 1.4] }, lampOn: true, notes: [['KAL SE\nPAKKA', 560, 300, -0.07]],
     front: (g) => { sneakers(g, 960, lerp(1300, 980, up), 1.6, t, { dust: 1 - prog(t, 1.0, 1.4) }); dustPuff(g, 960, 960, t, 1.0, { dur: 1.2 }); } });
-  paper(g);
+  emote(g, 'sparkle', 1130, 420, 1.0, t, 0.6); paper(g);
 }});
 
 // f03 — close-up: tying the laces
@@ -96,7 +97,7 @@ registerShot('g01', { draw(g, t, info) {
   const k = key(t, [[0, 0], [1.2, 0.95], [2.6, 0.9], [3.8, 0.1], [9, 0.1]]); const sh = shake(t, 2.5, 18);
   terrace(g, t, c, { time: 'fog', doubt: { R: 120, moodE: sp ? 'sly' : 'smug', look: [-1, 0.5] }, extra: (g) => pushup(g, 760 + sh[0], 925, 1.0, k, { t, expr: 'worried', sweat: 0.4 }) });
   dayLabel(g, t, 10, 'DAY', { at: 0.3, color: '#f6a24a' });
-  paper(g);
+  emote(g, 'sweat', 960, 700, 1.3, t, 0.3); pow(g, 'HHNNGG!', 1150, 560, t, 0.9, { size: 80, color: '#d64a33', life: 1.8, rot: 0.08 }); paper(g);
 }});
 
 // g02 — panting, but smiling — "Bas aaya hoon. Kaafi hai."
@@ -105,7 +106,7 @@ registerShot('g02', { draw(g, t, info) {
   terrace(g, t, { ...c, x: c.x - 300 }, { time: 'fog', matX: -900 });
   layer(g, c, 1, (g) => { person(g, { x: 960, y: 1420, s: 1.75, t, expr: tk > 0 ? 'smile' : 'tired', talk: tk, arms: ARMS.hips, sweat: 1, blink: blinkAt(t, 2.6) });
     const pk = (t * 1.2) % 1; g.save(); g.globalAlpha = 0.5 * (1 - pk); ell(g, 1060 + pk * 80, 520 - pk * 40, 20 + pk * 40, 14 + pk * 24, '#ffffff', { line: null }); g.restore(); });
-  FX.fog(g, 760, 400, '#eef2f7', 0.3); paper(g);
+  FX.fog(g, 760, 400, '#eef2f7', 0.3); emote(g, 'sparkle', 1140, 360, 1.1, t, 1.0); paper(g);
 }});
 
 // g03 — calendar: red ticks filling — DAY 21
@@ -144,7 +145,7 @@ registerShot('g07', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, x0: -40, x1: 30 }); const tk = talkFor(info.globalT, 'd19'); const set = t > info.dur - 1.3;
   deskFront(g, t, c, { time: 'rain', heroS: 1.3, expr: set ? 'determined' : 'tired', talk: tk, arms: set ? ARMS.phone : ARMS.front, lampOn: true, notes: [['1 PAGE\nROZ', 560, 300, -0.07]],
     front: (g) => { phoneObj(g, set ? 960 : 1300, set ? 860 : 920, 120, t, { rot: set ? 0 : 1.4, glowC: '#ffd58a', content: (g, w, h) => hand(g, '5:00', 0, 0, { size: w * 0.32, color: '#fff' }) }); } });
-  veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); paper(g);
+  veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); if (!set) emote(g, 'gloom', 968, 470, 0.9, t, 0.4); else { emote(g, 'exclaim', 968, 420, 0.8, t, info.dur - 1.3); pow(g, 'CHALO!', 1350, 330, t, info.dur - 1.2, { size: 70, color: '#f2b33d', life: 1.2 }); } paper(g);
 }});
 
 // g08 — calendar with no empty box — "ZERO MAT HONE DO"

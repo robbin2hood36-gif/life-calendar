@@ -1,6 +1,6 @@
 {
  "title": "Roz Show Up Karo",
- "duration": 147.53,
+ "duration": 170.75,
  "shots": [
   {
    "id": "a01",
@@ -21,6 +21,45 @@
    "line": ""
   },
   {
+   "id": "a01b",
+   "set": "room",
+   "scene": "Over-the-desk insert: his hand writes the plan in the notebook under the lamp; camera rides the pen",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.0,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.9,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 2.8,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "start": 4.2,
+   "end": 8.0,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
    "id": "a02",
    "set": "room",
    "scene": "Insert: hand sticks notes on the wall: '5 AM GYM', 'PADHAI'",
@@ -36,8 +75,8 @@
      "gain": -12
     }
    ],
-   "start": 4.2,
-   "end": 6.8,
+   "start": 8.0,
+   "end": 10.6,
    "in": {
     "type": "cut"
    },
@@ -50,8 +89,8 @@
    "set": "room",
    "scene": "Medium: HERO leans back, determined little smile",
    "say": "d01",
-   "start": 6.8,
-   "end": 10.2,
+   "start": 10.6,
+   "end": 14.0,
    "in": {
     "type": "cut"
    },
@@ -76,8 +115,8 @@
      "gain": -10
     }
    ],
-   "start": 10.2,
-   "end": 12.4,
+   "start": 14.0,
+   "end": 16.2,
    "in": {
     "type": "cut"
    },
@@ -100,8 +139,8 @@
      "gain": -12
     }
    ],
-   "start": 12.4,
-   "end": 14.8,
+   "start": 16.2,
+   "end": 18.6,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -118,8 +157,8 @@
     }
    ],
    "say": "d02",
-   "start": 14.8,
-   "end": 17.6,
+   "start": 18.6,
+   "end": 21.4,
    "in": {
     "type": "cut"
    },
@@ -146,8 +185,42 @@
      "gain": -12
     }
    ],
-   "start": 17.6,
-   "end": 21.6,
+   "start": 21.4,
+   "end": 25.4,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "b03b",
+   "set": "terrace",
+   "scene": "Ground-level close-up: palms on the mat, face drops in, sweat drips, count 1-2-3",
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.55,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "start": 25.4,
+   "end": 28.6,
+   "in": {
+    "type": "cut"
+   },
    "bars": "none",
    "notes": "",
    "line": ""
@@ -164,8 +237,8 @@
     }
    ],
    "say": "d03",
-   "start": 21.6,
-   "end": 24.6,
+   "start": 28.6,
+   "end": 31.6,
    "in": {
     "type": "cut"
    },
@@ -184,8 +257,8 @@
      "gain": -12
     }
    ],
-   "start": 24.6,
-   "end": 27.0,
+   "start": 31.6,
+   "end": 34.0,
    "in": {
     "type": "cut"
    },
@@ -212,8 +285,8 @@
      "gain": -18
     }
    ],
-   "start": 27.0,
-   "end": 29.8,
+   "start": 34.0,
+   "end": 36.8,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -238,8 +311,8 @@
      "gain": -14
     }
    ],
-   "start": 29.8,
-   "end": 32.2,
+   "start": 36.8,
+   "end": 39.2,
    "in": {
     "type": "cut"
    },
@@ -255,8 +328,8 @@
     "name": "rain",
     "gain": -22
    },
-   "start": 32.2,
-   "end": 34.8,
+   "start": 39.2,
+   "end": 41.8,
    "in": {
     "type": "cut"
    },
@@ -280,12 +353,12 @@
      "gain": -16
     }
    ],
-   "start": 34.8,
-   "end": 37.8,
+   "bars": "scope",
+   "start": 41.8,
+   "end": 44.8,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "notes": "",
    "line": ""
   },
@@ -297,13 +370,13 @@
     "name": "rain",
     "gain": -24
    },
+   "bars": "scope",
    "say": "d04",
-   "start": 37.8,
-   "end": 42.89,
+   "start": 44.8,
+   "end": 50.09,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "sfx": [],
    "notes": "",
    "line": "Bahar baarish hai... aaj rehne do."
@@ -317,8 +390,8 @@
     "gain": -24
    },
    "say": "d05",
-   "start": 42.89,
-   "end": 45.49,
+   "start": 50.09,
+   "end": 52.69,
    "in": {
     "type": "cut"
    },
@@ -339,8 +412,8 @@
     }
    ],
    "say": "d06",
-   "start": 45.49,
-   "end": 48.35,
+   "start": 52.69,
+   "end": 55.67,
    "in": {
     "type": "cut"
    },
@@ -373,8 +446,8 @@
      "gain": -12
     }
    ],
-   "start": 48.35,
-   "end": 50.95,
+   "start": 55.67,
+   "end": 58.27,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -383,8 +456,8 @@
    "id": "d02",
    "set": "room",
    "scene": "Sneakers by the door gather dust and a cobweb",
-   "start": 50.95,
-   "end": 53.15,
+   "start": 58.27,
+   "end": 60.47,
    "in": {
     "type": "cut"
    },
@@ -401,8 +474,8 @@
     "name": "roomtone",
     "gain": -24
    },
-   "start": 53.15,
-   "end": 56.15,
+   "start": 60.47,
+   "end": 63.47,
    "in": {
     "type": "cut"
    },
@@ -422,8 +495,8 @@
      "gain": -12
     }
    ],
-   "start": 56.15,
-   "end": 57.75,
+   "start": 63.47,
+   "end": 65.07,
    "in": {
     "type": "cut"
    },
@@ -442,8 +515,8 @@
      "gain": -12
     }
    ],
-   "start": 57.75,
-   "end": 59.35,
+   "start": 65.07,
+   "end": 66.67,
    "in": {
     "type": "cut"
    },
@@ -455,13 +528,13 @@
    "id": "d06",
    "set": "room",
    "scene": "OTS: the Doubt whispers by his ear",
+   "bars": "scope",
    "say": "d07",
-   "start": 59.35,
-   "end": 62.47,
+   "start": 66.67,
+   "end": 69.99,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "sfx": [],
    "notes": "",
    "line": "Dekha? Sab aage nikal gaye."
@@ -479,8 +552,8 @@
     }
    ],
    "say": "d08",
-   "start": 62.47,
-   "end": 65.47,
+   "start": 69.99,
+   "end": 72.99,
    "in": {
     "type": "cut"
    },
@@ -496,13 +569,13 @@
     "name": "rain",
     "gain": -22
    },
+   "bars": "scope",
    "say": "d09",
-   "start": 65.47,
-   "end": 69.87,
+   "start": 72.99,
+   "end": 77.39,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "sfx": [],
    "notes": "",
    "line": "Shayad... main bana hi nahi iske liye."
@@ -522,8 +595,8 @@
      "gain": -12
     }
    ],
-   "start": 69.87,
-   "end": 72.07,
+   "start": 77.39,
+   "end": 79.59,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -533,8 +606,8 @@
    "set": "call",
    "scene": "Split screen: Rohan left, HERO right",
    "say": "d10",
-   "start": 72.07,
-   "end": 74.67,
+   "start": 79.59,
+   "end": 82.19,
    "in": {
     "type": "cut"
    },
@@ -548,8 +621,8 @@
    "set": "call",
    "scene": "HERO (right panel) sad",
    "say": "d11",
-   "start": 74.67,
-   "end": 78.07,
+   "start": 82.19,
+   "end": 85.59,
    "in": {
     "type": "cut"
    },
@@ -563,8 +636,8 @@
    "set": "call",
    "scene": "Rohan (left panel) leaning in, serious",
    "say": "d12",
-   "start": 78.07,
-   "end": 82.27,
+   "start": 85.59,
+   "end": 89.79,
    "in": {
     "type": "cut"
    },
@@ -578,8 +651,8 @@
    "set": "call",
    "scene": "Rohan holds up ten fingers",
    "say": "d13",
-   "start": 82.27,
-   "end": 85.07,
+   "start": 89.79,
+   "end": 92.59,
    "in": {
     "type": "cut"
    },
@@ -593,8 +666,8 @@
    "set": "room",
    "scene": "Close-up: HERO, a tiny spark",
    "say": "d14",
-   "start": 85.07,
-   "end": 87.47,
+   "start": 92.59,
+   "end": 94.99,
    "in": {
     "type": "cut"
    },
@@ -607,13 +680,13 @@
    "id": "f01",
    "set": "room",
    "scene": "Night: HERO looks at the dusty sneakers by the door; the Doubt behind",
+   "bars": "scope",
    "say": "d15",
-   "start": 87.47,
-   "end": 90.78,
+   "start": 94.99,
+   "end": 98.42,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "sfx": [],
    "notes": "",
    "line": "Tumse nahi hoga."
@@ -630,8 +703,8 @@
     }
    ],
    "say": "d16",
-   "start": 90.78,
-   "end": 93.98,
+   "start": 98.42,
+   "end": 101.62,
    "in": {
     "type": "cut"
    },
@@ -650,8 +723,8 @@
      "gain": -14
     }
    ],
-   "start": 93.98,
-   "end": 96.18,
+   "start": 101.62,
+   "end": 103.82,
    "in": {
     "type": "cut"
    },
@@ -670,8 +743,8 @@
      "gain": -10
     }
    ],
-   "start": 96.18,
-   "end": 98.18,
+   "start": 103.82,
+   "end": 105.82,
    "in": {
     "type": "cut"
    },
@@ -692,8 +765,8 @@
     "gain": -22
    },
    "say": "d17",
-   "start": 98.18,
-   "end": 103.13,
+   "start": 105.82,
+   "end": 111.15,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -704,8 +777,8 @@
    "set": "terrace",
    "scene": "HERO panting but smiling",
    "say": "d18",
-   "start": 103.13,
-   "end": 105.93,
+   "start": 111.15,
+   "end": 113.95,
    "in": {
     "type": "cut"
    },
@@ -739,8 +812,8 @@
      "gain": -12
     }
    ],
-   "start": 105.93,
-   "end": 108.13,
+   "start": 113.95,
+   "end": 116.15,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -756,8 +829,8 @@
      "gain": -14
     }
    ],
-   "start": 108.13,
-   "end": 110.93,
+   "start": 116.15,
+   "end": 118.95,
    "in": {
     "type": "cut"
    },
@@ -780,8 +853,43 @@
      "gain": -14
     }
    ],
-   "start": 110.93,
-   "end": 113.13,
+   "start": 118.95,
+   "end": 121.15,
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "g05b",
+   "set": "room",
+   "scene": "Top-down insert: highlighter over the chapter, CH 7-8-9 DONE",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 0.8,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.5,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 2.0,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "start": 121.15,
+   "end": 123.55,
+   "in": {
+    "type": "cut"
+   },
    "bars": "none",
    "notes": "",
    "line": ""
@@ -797,8 +905,8 @@
      "gain": -10
     }
    ],
-   "start": 113.13,
-   "end": 115.33,
+   "start": 123.55,
+   "end": 125.75,
    "in": {
     "type": "cut"
    },
@@ -815,8 +923,8 @@
     "gain": -22
    },
    "say": "d19",
-   "start": 115.33,
-   "end": 119.33,
+   "start": 125.75,
+   "end": 129.75,
    "in": {
     "type": "cut"
    },
@@ -837,8 +945,8 @@
      "gain": -10
     }
    ],
-   "start": 119.33,
-   "end": 121.93,
+   "start": 129.75,
+   "end": 132.35,
    "in": {
     "type": "cut"
    },
@@ -866,8 +974,8 @@
      "gain": -12
     }
    ],
-   "start": 121.93,
-   "end": 124.33,
+   "start": 132.35,
+   "end": 134.75,
    "bars": "none",
    "notes": "",
    "line": ""
@@ -880,8 +988,8 @@
     "name": "roomtone",
     "gain": -26
    },
-   "start": 124.33,
-   "end": 127.33,
+   "start": 134.75,
+   "end": 137.75,
    "in": {
     "type": "cut"
    },
@@ -895,8 +1003,8 @@
    "set": "room",
    "scene": "The corner: a TINY Doubt squeaks",
    "say": "d20",
-   "start": 127.33,
-   "end": 130.33,
+   "start": 137.75,
+   "end": 140.75,
    "in": {
     "type": "cut"
    },
@@ -916,8 +1024,8 @@
      "gain": -14
     }
    ],
-   "start": 130.33,
-   "end": 132.53,
+   "start": 140.75,
+   "end": 142.95,
    "in": {
     "type": "cut"
    },
@@ -930,8 +1038,8 @@
    "set": "room",
    "scene": "HERO crouches and answers the tiny Doubt",
    "say": "d21",
-   "start": 132.53,
-   "end": 135.33,
+   "start": 142.95,
+   "end": 145.75,
    "in": {
     "type": "cut"
    },
@@ -957,12 +1065,12 @@
      "gain": -8
     }
    ],
-   "start": 135.33,
-   "end": 137.53,
+   "bars": "scope",
+   "start": 145.75,
+   "end": 147.95,
    "in": {
     "type": "cut"
    },
-   "bars": "none",
    "notes": "",
    "line": ""
   },
@@ -982,12 +1090,221 @@
      "gain": -14
     }
    ],
-   "start": 137.53,
-   "end": 140.73,
+   "bars": "scope",
+   "start": 147.95,
+   "end": 151.15,
    "in": {
     "type": "cut"
    },
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "i01",
+   "set": "street",
+   "scene": "Sunrise street: he steps out and stretches, proud sparkle; label 'BAHAR CHALO'",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "start": 151.15,
+   "end": 154.15,
    "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "i02",
+   "set": "street",
+   "scene": "Tracking side shot: he runs down the street, Rohan sprints in and joins him — 'CHAL!'",
+   "bars": "scope",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 0.7,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.9,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.5,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 3.1,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "start": 154.15,
+   "end": 157.75,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "i03",
+   "set": "street",
+   "scene": "Ground-level: sneakers slap the road, dust, speed streaks",
+   "in": {
+    "type": "whip",
+    "dur": 0.25
+   },
+   "bars": "scope",
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 0.15,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 0.43,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 0.71,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.28,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.57,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 1.85,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 2.14,
+     "name": "footstep",
+     "gain": -10
+    }
+   ],
+   "start": 157.75,
+   "end": 160.15,
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "i04",
+   "set": "park",
+   "scene": "Hilltop park at sunrise: CHAPAK! high-five, then both arms up to the sun",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "sfx": [
+    {
+     "at": 0.82,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.85,
+     "name": "shimmer",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "cheer",
+     "gain": -20
+    }
+   ],
+   "start": 160.15,
+   "end": 163.95,
    "notes": "",
    "line": ""
   },
@@ -1000,8 +1317,8 @@
     "dur": 0.6
    },
    "captions": false,
-   "start": 140.73,
-   "end": 144.33,
+   "start": 163.95,
+   "end": 167.55,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1016,8 +1333,8 @@
     "dur": 0.4
    },
    "captions": false,
-   "start": 144.33,
-   "end": 147.53,
+   "start": 167.55,
+   "end": 170.75,
    "bars": "none",
    "sfx": [],
    "notes": "",
@@ -1029,61 +1346,73 @@
    "start": 0.0,
    "mood": "calm",
    "intensity": 0.3,
-   "end": 12.4
+   "end": 16.2
   },
   {
-   "start": 12.4,
+   "start": 16.2,
    "mood": "hopeful",
    "intensity": 0.5,
-   "end": 27.0
+   "end": 34.0
   },
   {
-   "start": 27.0,
+   "start": 34.0,
    "mood": "mystery",
    "intensity": 0.35,
-   "end": 53.15
+   "end": 60.47
   },
   {
-   "start": 53.15,
+   "start": 60.47,
    "mood": "dark",
    "intensity": 0.45,
-   "end": 69.87
+   "end": 77.39
   },
   {
-   "start": 69.87,
+   "start": 77.39,
    "mood": "calm",
    "intensity": 0.3,
-   "end": 90.78
+   "end": 98.42
   },
   {
-   "start": 90.78,
+   "start": 98.42,
    "mood": "hopeful",
    "intensity": 0.45,
-   "end": 105.93
+   "end": 113.95
   },
   {
-   "start": 105.93,
+   "start": 113.95,
    "mood": "triumph",
    "intensity": 0.6,
-   "end": 115.33
+   "end": 125.75
   },
   {
-   "start": 115.33,
+   "start": 125.75,
    "mood": "sad",
    "intensity": 0.3,
-   "end": 121.93
+   "end": 132.35
   },
   {
-   "start": 121.93,
+   "start": 132.35,
    "mood": "triumph",
    "intensity": 0.75,
-   "end": 140.73
+   "end": 151.15
   },
   {
-   "start": 140.73,
+   "start": 151.15,
+   "mood": "hopeful",
+   "intensity": 0.6,
+   "end": 154.15
+  },
+  {
+   "start": 154.15,
+   "mood": "triumph",
+   "intensity": 0.85,
+   "end": 163.95
+  },
+  {
+   "start": 163.95,
    "mood": "calm",
    "intensity": 0.35,
-   "end": 147.53
+   "end": 170.75
   }
  ],
  "sfx": []

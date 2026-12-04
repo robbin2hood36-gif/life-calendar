@@ -4,6 +4,7 @@ import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, stroke, tube, hand, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil } from '../lib/toon.js';
 import { room, deskFront, TIMES, GY, calendar, sneakers, notebook } from '../lib/sets.js';
 import { talkFor, speaking, partial, sparkles } from '../lib/common.js';
+import { emote, pow } from '../lib/comic.js';
 import { HERO, DOUBT, PAL } from '../cast.js';
 
 const confetti = (g, t, t0) => { const r = rng(4); for (let i = 0; i < 60; i++) { const k = t - t0; if (k < 0) return; const x = 960 + (r() - 0.5) * 300 + (r() - 0.5) * 1400 * Math.min(1, k * 1.5), y = 500 - 500 * k + 900 * k * k * (0.5 + r()) ; g.save(); g.translate(x, y); g.rotate(k * 8 * (r() - 0.5)); g.fillStyle = ['#f2b33d', '#d64a33', '#2f9e8f', '#6f7bc9', '#ffb3c1'][i % 5]; g.fillRect(-8, -12, 16, 24); g.restore(); } };
@@ -44,7 +45,7 @@ registerShot('h03', { draw(g, t, info) {
 registerShot('h04', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, y0: 10, y1: -30 });
   deskFront(g, t, c, { time: 'golden', heroS: 2.4, heroX: 960, expr: t < 0.7 ? 'neutral' : t < 1.4 ? 'smile' : 'smirk', arms: ARMS.down, window: false, notes: [], look: [0, 0.6], blink: blinkAt(t, 3, 0.5) });
-  glow(g, 1600, 150, 600, '#fff1c0', 0.3); paper(g);
+  glow(g, 1600, 150, 600, '#fff1c0', 0.3); emote(g, 'sparkle', 1240, 260, 1.2, t, 1.0); paper(g);
 }});
 
 // h05 — he crouches to the tiny Doubt: "Ho raha hai. Roz."
@@ -56,7 +57,7 @@ registerShot('h05', { draw(g, t, info) {
     person(g, { x: 150, y: GY + 80, s: 0.8, t, lean: -0.1, expr: 'smile', talk: tk, shortHem: true, arms: { l: [0.9 + 0.5 * reach, 0.5 - 0.3 * reach], r: [0.6, 1.5] }, legs: 'none', look: [-1, 0.7] });
     for (const sx of [1, -1]) { tube(g, [[150 + sx * 24, GY - 40], [150 + sx * 62, GY - 125], [150 + sx * 52, GY + 2]], 38, HERO.legs, { t, seed: 50 + sx }); ell(g, 150 + sx * 62, GY + 10, 36, 16, HERO.shoes, { t, seed: 52 + sx }); }
   } });
-  paper(g);
+  if (t > 1.0) emote(g, 'sparkle', 440, 320, 1.3, t, 1.0); paper(g);
 }});
 
 // h06 — the Doubt unravels into pencil dust and sparkles

@@ -4,6 +4,7 @@ import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, stroke, tube, hand, sticky, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil } from '../lib/toon.js';
 import { room, burrito, phoneObj, bigClock, TIMES, GY, windowAt, sky, calendar, sneakers } from '../lib/sets.js';
 import { talkFor, speaking, insertArm, partial, speedLines, sparkles } from '../lib/common.js';
+import { emote, pow } from '../lib/comic.js';
 import { HERO, DOUBT, PAL } from '../cast.js';
 
 const rainWall = (g, t, a = 0.18) => { const r = rng(3); g.save(); g.globalAlpha = a; g.fillStyle = '#1a2040'; for (let i = 0; i < 40; i++) { const x = r() * E.W, y = ((r() * E.H + t * 120 * (0.6 + r())) % (E.H + 200)) - 100; g.fillRect(x, y, 6, 40 + r() * 40); } g.restore(); };
@@ -30,7 +31,7 @@ registerShot('c02', { draw(g, t, info) {
     insertArm(g, -100, 900, hx, hy, t, { w: 130, fist: true, bend: 60 });
   });
   if (hit && t < 1.5) speedLines(g, t, 1220, 650, { r0: 140, n: 10, col: '#ffffff', a: 0.6 });
-  rainWall(g, t, 0.08); paper(g);
+  rainWall(g, t, 0.08); pow(g, 'THAP!', 1250, 320, t, 1.3, { size: 100, life: 0.9 }); paper(g);
 }});
 
 // c03 — blanket burrito, cosy (slow push, rain shadows on the wall)
@@ -39,7 +40,7 @@ registerShot('c03', { draw(g, t, info) {
   layer(g, c, 0.6, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); windowAt(g, 1300, 60, 520, 460, T, t, { rain: true }); });
   rainWall(g, t, 0.12);
   layer(g, c, 1, (g) => { box(g, -100, 640, 2200, 600, '#efe6da', { r: 30, t, seed: 5 }); box(g, 120, 470, 560, 230, '#fbf7f0', { r: 80, t, seed: 6 }); burrito(g, 360, 600, 2.1, t, { expr: 'happyClosed' }); });
-  paper(g);
+  emote(g, 'zzz', 430, 380, 1.4, t, 0.2); paper(g);
 }});
 
 // c04 — the dark corner: two yellow eyes open

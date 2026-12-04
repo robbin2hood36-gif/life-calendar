@@ -6,7 +6,7 @@
  "style": "toon",
  "voiceover": "input/voiceover.wav",
  "script": null,
- "duration": 147.53,
+ "duration": 170.75,
  "captions": true,
  "bars": "none",
  "fadeIn": 0.6,
@@ -22,7 +22,7 @@
  "loudness": -14,
  "captionStyle": {
   "mode": "line",
-  "size": 46,
-  "y": 1010
+  "size": 62,
+  "y": 995
  }
 }
