@@ -93,47 +93,47 @@
    "word": "Bahar",
    "dev": "बाहर",
    "start": 45.15,
-   "end": 45.915,
+   "end": 45.584,
    "lid": "d04",
    "who": "doubt"
   },
   {
    "word": "baarish",
    "dev": "बारिश",
-   "start": 45.964,
-   "end": 46.729,
+   "start": 45.612,
+   "end": 46.046,
    "lid": "d04",
    "who": "doubt"
   },
   {
    "word": "hai",
    "dev": "है",
-   "start": 46.778,
-   "end": 47.203,
+   "start": 46.073,
+   "end": 46.315,
    "lid": "d04",
    "who": "doubt"
   },
   {
    "word": "aaj",
    "dev": "आज",
-   "start": 47.73,
-   "end": 48.307,
+   "start": 46.83,
+   "end": 47.137,
    "lid": "d04",
    "who": "doubt"
   },
   {
    "word": "rehne",
    "dev": "रहने",
-   "start": 48.343,
-   "end": 49.085,
+   "start": 47.157,
+   "end": 47.551,
    "lid": "d04",
    "who": "doubt"
   },
   {
    "word": "do.",
    "dev": "दो।",
-   "start": 49.132,
-   "end": 49.544,
+   "start": 47.577,
+   "end": 47.796,
    "lid": "d04",
    "who": "doubt"
   },
@@ -173,23 +173,23 @@
    "word": "Kal",
    "dev": "कल",
    "start": 53.09,
-   "end": 53.735,
+   "end": 53.372,
    "lid": "d06",
    "who": "doubt"
   },
   {
    "word": "se",
    "dev": "से",
-   "start": 53.777,
-   "end": 54.238,
+   "start": 53.39,
+   "end": 53.591,
    "lid": "d06",
    "who": "doubt"
   },
   {
    "word": "pakka.",
    "dev": "पक्का।",
-   "start": 54.267,
-   "end": 55.097,
+   "start": 53.604,
+   "end": 53.967,
    "lid": "d06",
    "who": "doubt"
   },
@@ -197,39 +197,39 @@
    "word": "Dekha?",
    "dev": "देखा?",
    "start": 66.97,
-   "end": 67.415,
+   "end": 67.319,
    "lid": "d07",
    "who": "doubt"
   },
   {
    "word": "Sab",
    "dev": "सब",
-   "start": 67.443,
-   "end": 67.888,
+   "start": 67.341,
+   "end": 67.689,
    "lid": "d07",
    "who": "doubt"
   },
   {
    "word": "aage",
    "dev": "आगे",
-   "start": 67.916,
-   "end": 68.361,
+   "start": 67.712,
+   "end": 68.06,
    "lid": "d07",
    "who": "doubt"
   },
   {
    "word": "nikal",
    "dev": "निकल",
-   "start": 68.389,
-   "end": 68.961,
+   "start": 68.082,
+   "end": 68.531,
    "lid": "d07",
    "who": "doubt"
   },
   {
    "word": "gaye.",
    "dev": "गए।",
-   "start": 68.997,
-   "end": 69.442,
+   "start": 68.559,
+   "end": 68.908,
    "lid": "d07",
    "who": "doubt"
   },
@@ -237,23 +237,23 @@
    "word": "Tumse",
    "dev": "तुमसे",
    "start": 70.34,
-   "end": 71.032,
+   "end": 70.715,
    "lid": "d08",
    "who": "doubt"
   },
   {
    "word": "nahi",
    "dev": "नहीं",
-   "start": 71.076,
-   "end": 71.613,
+   "start": 70.739,
+   "end": 71.031,
    "lid": "d08",
    "who": "doubt"
   },
   {
    "word": "hoga.",
    "dev": "होगा।",
-   "start": 71.648,
-   "end": 72.186,
+   "start": 71.05,
+   "end": 71.341,
    "lid": "d08",
    "who": "doubt"
   },
@@ -533,23 +533,23 @@
    "word": "Tumse",
    "dev": "तुमसे",
    "start": 95.74,
-   "end": 96.535,
+   "end": 96.064,
    "lid": "d15",
    "who": "doubt"
   },
   {
    "word": "nahi",
    "dev": "नहीं",
-   "start": 96.585,
-   "end": 97.203,
+   "start": 96.084,
+   "end": 96.336,
    "lid": "d15",
    "who": "doubt"
   },
   {
    "word": "hoga.",
    "dev": "होगा।",
-   "start": 97.243,
-   "end": 97.861,
+   "start": 96.352,
+   "end": 96.604,
    "lid": "d15",
    "who": "doubt"
   },
@@ -589,47 +589,47 @@
    "word": "Aaj",
    "dev": "आज",
    "start": 106.37,
-   "end": 106.98,
+   "end": 106.737,
    "lid": "d17",
    "who": "doubt"
   },
   {
    "word": "chhod",
    "dev": "छोड़",
-   "start": 107.018,
-   "end": 107.628,
+   "start": 106.761,
+   "end": 107.128,
    "lid": "d17",
    "who": "doubt"
   },
   {
    "word": "do",
    "dev": "दो",
-   "start": 107.667,
-   "end": 108.102,
+   "start": 107.151,
+   "end": 107.413,
    "lid": "d17",
    "who": "doubt"
   },
   {
    "word": "bahut",
    "dev": "बहुत",
-   "start": 108.63,
-   "end": 109.366,
+   "start": 107.93,
+   "end": 108.371,
    "lid": "d17",
    "who": "doubt"
   },
   {
    "word": "sardi",
    "dev": "सर्दी",
-   "start": 109.413,
-   "end": 110.148,
+   "start": 108.4,
+   "end": 108.841,
    "lid": "d17",
    "who": "doubt"
   },
   {
    "word": "hai.",
    "dev": "है।",
-   "start": 110.195,
-   "end": 110.604,
+   "start": 108.869,
+   "end": 109.114,
    "lid": "d17",
    "who": "doubt"
   },
