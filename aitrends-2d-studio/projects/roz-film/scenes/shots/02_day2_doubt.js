@@ -31,7 +31,7 @@ registerShot('c02', { draw(g, t, info) {
     insertArm(g, -100, 900, hx, hy, t, { w: 130, fist: true, bend: 60 });
   });
   if (hit && t < 1.5) speedLines(g, t, 1220, 650, { r0: 140, n: 10, col: '#ffffff', a: 0.6 });
-  rainWall(g, t, 0.08); pow(g, 'THAP!', 1250, 320, t, 1.3, { size: 100, life: 0.9 }); paper(g);
+  rainWall(g, t, 0.08); paper(g);
 }});
 
 // c03 — blanket burrito, cosy (slow push, rain shadows on the wall)

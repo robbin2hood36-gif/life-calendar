@@ -91,7 +91,7 @@ registerShot('i02', { draw(g, t, info) {
     for (let i = 0; i < 8; i++) dustPuff(g, cx + 960 - (t - i * 0.4) * speed * 0.2, SY + 18, t, i * 0.4, { dur: 0.6, seed: i });
   } });
   streaks(g, t, { n: 14, a: 0.3, dir: -1 });
-  if (t > 2.3) { emote(g, 'exclaim', 640, 330, 0.7, t, 2.3); pow(g, 'CHAL!', 760, 260, t, 2.4, { size: 70, color: '#2f9e8f', life: 1.0 }); }
+  if (t > 2.3) { emote(g, 'exclaim', 640, 330, 0.7, t, 2.3); }
   paper(g);
 }});
 
@@ -104,7 +104,7 @@ registerShot('i03', { draw(g, t, info) {
     for (let i = 0; i < 60; i++) { const r = rng(i * 31 + Math.floor(cx / 2000)); stroke(g, [[cx - 600 + r() * 3200, 900 + r() * 300], [cx - 590 + r() * 3200, 902 + r() * 300]], alpha('#4a4652', 0.5), 4, { t }); } });
   const ph = t * 11; runner(g, 900, 905, 2.7, t, { who: HERO, ph });
   for (let i = 0; i < 10; i++) { const tf = (Math.floor(ph / Math.PI) - i) * Math.PI / 11; if (tf > 0) dustPuff(g, 1000 - (t - tf) * 700, 900, t, tf, { dur: 0.7, seed: i }); }
-  streaks(g, t, { n: 24, a: 0.4, dir: -1 }); pow(g, 'TAP TAP TAP', 1440, 330, t, 0.3, { size: 60, color: '#f2b33d', burstC: '#fff', life: 1.6, rot: 0.06 });
+  streaks(g, t, { n: 24, a: 0.4, dir: -1 });
   paper(g);
 }});
 
@@ -119,7 +119,7 @@ registerShot('i04', { draw(g, t, info) {
     person(g, { x: 1140, y: 880, s: 0.95, t, who: FRIEND, expr: 'big', arms: armF, blink: blinkAt(t, 2.9, 0.6), look: [-1, -0.2] });
     person(g, { x: 800, y: 880, s: 1.0, t, who: HERO, expr: hf > 0.5 ? 'big' : 'smile', arms: armH, blink: blinkAt(t, 3.2), look: [1, -0.2] });
   } });
-  if (t > 0.8) { sparkles(g, t, 970, 360, 200, { n: 16, k: ease.out(prog(t, 0.8, 1.4)) }); pow(g, 'CHAPAK!', 975, 290, t, 0.82, { size: 96, color: '#f2b33d', life: 1.4 }); }
+  if (t > 0.8) { sparkles(g, t, 970, 360, 200, { n: 16, k: ease.out(prog(t, 0.8, 1.4)) }); }
   if (up > 0.5) { emote(g, 'sparkle', 800, 260, 1.1, t, 2.4); emote(g, 'heart', 1150, 300, 1.0, t, 2.6); }
   FX.dust(g, t, { count: 50, color: '#fff3d0', a: 0.4 }); FX.lensStreak(g, 960, 650, 1900, '#fff0c8', 0.3);
   paper(g);

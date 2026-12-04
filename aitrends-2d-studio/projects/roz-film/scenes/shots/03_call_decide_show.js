@@ -97,7 +97,7 @@ registerShot('g01', { draw(g, t, info) {
   const k = key(t, [[0, 0], [1.2, 0.95], [2.6, 0.9], [3.8, 0.1], [9, 0.1]]); const sh = shake(t, 2.5, 18);
   terrace(g, t, c, { time: 'fog', doubt: { R: 120, moodE: sp ? 'sly' : 'smug', look: [-1, 0.5] }, extra: (g) => pushup(g, 760 + sh[0], 925, 1.0, k, { t, expr: 'worried', sweat: 0.4 }) });
   dayLabel(g, t, 10, 'DAY', { at: 0.3, color: '#f6a24a' });
-  emote(g, 'sweat', 960, 700, 1.3, t, 0.3); pow(g, 'HHNNGG!', 1150, 560, t, 0.9, { size: 80, color: '#d64a33', life: 1.8, rot: 0.08 }); paper(g);
+  emote(g, 'sweat', 960, 700, 1.3, t, 0.3); paper(g);
 }});
 
 // g02 — panting, but smiling — "Bas aaya hoon. Kaafi hai."
@@ -145,7 +145,7 @@ registerShot('g07', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, x0: -40, x1: 30 }); const tk = talkFor(info.globalT, 'd19'); const set = t > info.dur - 1.3;
   deskFront(g, t, c, { time: 'rain', heroS: 1.3, expr: set ? 'determined' : 'tired', talk: tk, arms: set ? ARMS.phone : ARMS.front, lampOn: true, notes: [['1 PAGE\nROZ', 560, 300, -0.07]],
     front: (g) => { phoneObj(g, set ? 960 : 1300, set ? 860 : 920, 120, t, { rot: set ? 0 : 1.4, glowC: '#ffd58a', content: (g, w, h) => hand(g, '5:00', 0, 0, { size: w * 0.32, color: '#fff' }) }); } });
-  veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); if (!set) emote(g, 'gloom', 968, 470, 0.9, t, 0.4); else { emote(g, 'exclaim', 968, 420, 0.8, t, info.dur - 1.3); pow(g, 'CHALO!', 1350, 330, t, info.dur - 1.2, { size: 70, color: '#f2b33d', life: 1.2 }); } paper(g);
+  veil(g, '#101428', 0.18); FX.rain(g, t, { count: 40, color: '#dfe8ff', a: 0.15 }); if (!set) emote(g, 'gloom', 968, 470, 0.9, t, 0.4); else { emote(g, 'exclaim', 968, 420, 0.8, t, info.dur - 1.3); } paper(g);
 }});
 
 // g08 — calendar with no empty box — "ZERO MAT HONE DO"

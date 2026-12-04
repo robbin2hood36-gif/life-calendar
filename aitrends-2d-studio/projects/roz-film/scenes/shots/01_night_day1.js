@@ -62,8 +62,7 @@ registerShot('b01', { draw(g, t, info) {
   blurLayer(g, 9, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); windowAt(g, 1100, 120, 520, 460, T, t); burrito(g, 200, 560, 1.4, t, { expr: 'sleepy' }); }, c, 0.6);
   veil(g, '#0c1030', 0.25);
   layer(g, c, 1, (g) => { box(g, 380, 760, 1160, 500, '#8a6248', { r: 10, t, seed: 4 }); phoneObj(g, 960 + sh[0], 640 + sh[1] * 0.5, 190, t, { rot: Math.PI / 2 + 0.05 + sh[0] * 0.01, ring: true, glowC: '#bcd4ff', content: (g, w, h) => { g.rotate(-Math.PI / 2); bigClock(g, '5:00', 'ALARM', h, w); } }); });
-  dayLabel(g, t, 1, 'DAY', { at: 0.3 });
-  pow(g, 'TRRRING!', 1330, 330, t, 0.1, { size: 84, color: '#d64a33', life: 2.1, rot: -0.1 }); paper(g);
+  dayLabel(g, t, 1, 'DAY', { at: 0.3 }); paper(g);
 }});
 
 // b02 — jumps out of bed, fists up: "Chalo! Day one!"
