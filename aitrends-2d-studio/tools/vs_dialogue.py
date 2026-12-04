@@ -11,7 +11,9 @@ import numpy as np, torch
 sys.path.insert(0, os.environ.get("VOICESTUDIO_DIR", "/home/user/debpalash/voicestudio"))
 from omnivoice.models.omnivoice import OmniVoice
 SR = 24000
-FX = {"doubt": "asetrate=24000*0.78,aresample=24000,atempo=1.20,bass=g=7:f=120,aecho=0.8:0.5:60|120:0.25|0.12,lowpass=f=3600,volume=1.4",
+# doubt: formants and pitch down ~7 semitones, plus an octave-down layer underneath for a deep, chesty growl
+FX = {"doubt": "asplit=2[m][s];[m]asetrate=24000*0.66,aresample=24000,atempo=1.418[m1];[s]asetrate=24000*0.33,aresample=24000,atempo=1.418,atempo=2.0,lowpass=f=900[s1];"
+               "[m1][s1]amix=inputs=2:weights=1 0.4:normalize=0,bass=g=9:f=100,equalizer=f=2500:t=q:w=1:g=3,aecho=0.8:0.6:70|140:0.3|0.15,lowpass=f=3400,alimiter=limit=0.9",
       "tiny": "asetrate=24000*1.45,aresample=24000,atempo=0.85,highpass=f=300,aecho=0.6:0.4:30:0.2"}
 
 

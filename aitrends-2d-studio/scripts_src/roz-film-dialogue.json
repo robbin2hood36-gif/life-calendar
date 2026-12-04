@@ -6,10 +6,11 @@
    "speed": 0.95
   },
   "doubt": {
-   "ref": "build_vo/roz-show-up-vs/ref_monster.wav",
    "ref_text": "तुम थक गए हो... आज आराम कर लो। कल देखेंगे, कल से पक्का।",
    "speed": 0.85,
-   "fx": "doubt"
+   "fx": "doubt",
+   "instruct": "male, elderly, very low pitch",
+   "seed": 3
   },
   "tiny": {
    "ref": "build_vo/roz-show-up-vs/ref_monster.wav",
