@@ -1,0 +1,22 @@
+{
+ "title": "thumb",
+ "duration": 1.0,
+ "shots": [
+  {
+   "id": "thumb",
+   "set": "room",
+   "scene": "thumbnail",
+   "start": 0,
+   "end": 1.0,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "sfx": [],
+   "notes": "",
+   "line": ""
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
