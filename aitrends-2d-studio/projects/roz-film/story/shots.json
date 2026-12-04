@@ -5,18 +5,161 @@
   {
    "id": "a01",
    "set": "room",
-   "scene": "Night bedroom wide (purple, fairy lights): HERO at the desk under the lamp, writing; label 'RAAT 11:48'",
+   "scene": "Night bedroom wide (purple, fairy lights): HERO at the desk under the lamp, working; label 'RAAT 11:48'",
    "amb": {
     "name": "roomtone",
     "gain": -26
    },
    "start": 0.0,
-   "end": 4.2,
+   "end": 2.0,
    "in": {
     "type": "cut"
    },
    "bars": "none",
    "sfx": [],
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "a01k",
+   "set": "room",
+   "scene": "Over-the-shoulder insert: his hands type on the laptop (keys light up, text grows on the screen), then the left hand turns a page of the open book",
+   "sfx": [
+    {
+     "at": 0.06,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 40,
+     "pitch": 0.9
+    },
+    {
+     "at": 0.263,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 41,
+     "pitch": 1.0
+    },
+    {
+     "at": 0.417,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 42,
+     "pitch": 1.1
+    },
+    {
+     "at": 0.659,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 43,
+     "pitch": 0.9500000000000001
+    },
+    {
+     "at": 0.791,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 44,
+     "pitch": 1.05
+    },
+    {
+     "at": 1.034,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 45,
+     "pitch": 0.9
+    },
+    {
+     "at": 0.165,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 60,
+     "pitch": 0.9
+    },
+    {
+     "at": 0.327,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 61,
+     "pitch": 1.05
+    },
+    {
+     "at": 0.47,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 62,
+     "pitch": 0.9500000000000001
+    },
+    {
+     "at": 0.692,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 63,
+     "pitch": 1.1
+    },
+    {
+     "at": 0.882,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 64,
+     "pitch": 1.0
+    },
+    {
+     "at": 1.014,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 65,
+     "pitch": 0.9
+    },
+    {
+     "at": 1.215,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 66,
+     "pitch": 1.05
+    },
+    {
+     "at": 1.43,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 67,
+     "pitch": 0.9500000000000001
+    },
+    {
+     "at": 1.566,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 68,
+     "pitch": 1.1
+    },
+    {
+     "at": 1.74,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 69,
+     "pitch": 1.0
+    },
+    {
+     "at": 1.967,
+     "name": "keyclick",
+     "gain": -15,
+     "seed": 70,
+     "pitch": 0.9
+    },
+    {
+     "at": 1.45,
+     "name": "pageflip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "start": 2.0,
+   "end": 4.2,
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
    "notes": "",
    "line": ""
   },

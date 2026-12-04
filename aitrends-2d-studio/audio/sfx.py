@@ -88,6 +88,20 @@ def tick(dur=0.12, seed=8, pitch=1.0, **_):
     return normalize(stereo(x, 0.1), -6)
 
 
+@sfx("keyboard key press (single laptop key click)", 0.08)
+def keyclick(dur=0.08, seed=40, pitch=1.0, **_):
+    n = secs(dur); x = bp(noise(n, seed), 2500 * pitch, 7000 * pitch) * expdec(n, 0.004) * 0.7 + bp(noise(n, seed + 1), 250 * pitch, 900 * pitch) * expdec(n, 0.012)
+    return normalize(stereo(x, 0.1 * np.sin(seed)), -6)
+
+
+@sfx("paper page turn (rustle + soft flap)", 0.6)
+def pageflip(dur=0.6, seed=41, pitch=1.0, **_):
+    n = secs(dur); u = np.linspace(0, 1, n)
+    y = sweep_filter(noise(n, seed), 700 * pitch, 4000 * pitch, q=1.2, curve=0.8) * np.sin(np.pi * np.minimum(u / 0.85, 1)) ** 1.5
+    k = secs(dur * 0.8); y[k:] += lp(noise(n - k, seed + 1), 1500) * expdec(n - k, 0.03) * 0.8
+    return normalize(stereo(y, -0.2, 0.3), -4)
+
+
 @sfx("ticking clock loop (tick-tock every 0.5 s)", 4.0)
 def clock(dur=4.0, seed=9, rate=2.0, **_):
     n = secs(dur); out = np.zeros((n, 2), np.float32)

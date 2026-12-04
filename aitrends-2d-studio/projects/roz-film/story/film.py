@@ -14,9 +14,14 @@ SR = 48000
 def sx(*c): return [dict(at=a, name=n, gain=g) for a, n, g in c]
 def S(id, dur, set_, scene, say=None, **k): return dict(id=id, dur=dur, set=set_, scene=scene, say=say, **k)
 CUT = {"type": "cut"}
+# a01k key presses: the same formulas as KEYS_L / KEYS_R in scenes/shots/01_night_day1.js, so every click lands on a visible key press
+import math
+KEYS = [dict(at=round(0.06 + 0.19 * i + 0.03 * math.sin(i * 2.7), 3), name="keyclick", gain=-15, seed=40 + i, pitch=0.9 + 0.2 * ((i * 7) % 5) / 4) for i in range(6)] + \
+       [dict(at=round(0.14 + 0.18 * i + 0.03 * math.sin(i * 1.9 + 1), 3), name="keyclick", gain=-15, seed=60 + i, pitch=0.9 + 0.2 * ((i * 3) % 5) / 4) for i in range(11)]
 PLAN = [
  # A — the night before
- S("a01", 4.2, "room", "Night bedroom wide (purple, fairy lights): HERO at the desk under the lamp, writing; label 'RAAT 11:48'", amb={"name": "roomtone", "gain": -26}),
+ S("a01", 2.0, "room", "Night bedroom wide (purple, fairy lights): HERO at the desk under the lamp, working; label 'RAAT 11:48'", amb={"name": "roomtone", "gain": -26}),
+ S("a01k", 2.2, "room", "Over-the-shoulder insert: his hands type on the laptop (keys light up, text grows on the screen), then the left hand turns a page of the open book", sfx=KEYS + sx((1.45, "pageflip", -10)), amb={"name": "roomtone", "gain": -26}),
  S("a01b", 3.8, "room", "Over-the-desk insert: his hand writes the plan in the notebook under the lamp; camera rides the pen", sfx=sx((0.2, "swish", -16), (1.0, "swish", -16), (1.9, "swish", -16), (2.8, "swish", -16)), amb={"name": "roomtone", "gain": -26}),
  S("a02", 2.6, "room", "Insert: hand sticks notes on the wall: '5 AM GYM', 'PADHAI'", sfx=sx((0.4, "pop", -12), (1.4, "pop", -12))),
  S("a03", 3.4, "room", "Medium: HERO leans back, determined little smile", say=("d01", 0.5)),

@@ -1,7 +1,7 @@
 // shots/01_night_day1.js — A: the night before (plan + "Kal se... sab badlega"), B: Day 1 high.
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, linGrad } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, hand, sticky, person, head, ARMS, pushup, dayLabel, paper, cam, blinkAt, armsTo } from '../lib/toon.js';
+import { LINE, shape, ell, box, stroke, tube, hand, sticky, person, head, ARMS, pushup, dayLabel, paper, cam, blinkAt, armsTo } from '../lib/toon.js';
 import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windowAt, notebook } from '../lib/sets.js';
 import { talkFor, insertArm, partial, birds, speedLines, dustPuff, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
@@ -15,10 +15,9 @@ const DESK_A = { l: [0.5, 1.2], r: [0.5, 1.2] }, DESK_THINK = { l: [0.5, 1.2], r
 
 // a01 — wide establishing at 11:48 PM, then a slow push into the lamp-lit desk where he is writing (pauses to think, writes again)
 registerShot('a01', { draw(g, t, info) {
-  const c = shotCam(t, [[0, { x: -60, y: 0, z: 1.0 }], [0.6, { x: -50, y: 0, z: 1.0 }], [info.dur, { x: 1330 - 960, y: 600 - 540, z: 1.55 }, 'inOut']]);
-  const writing = t < 1.9 || t > 2.9, wr = writing ? Math.sin(t * 9) * 0.08 : 0;
-  const base = t < 2.4 ? armsTo(t, 1.9, DESK_A, DESK_THINK) : armsTo(t, 2.9, DESK_THINK, DESK_A);
-  const arms = { ...base, l: [base.l[0], base.l[1] + wr], r: [base.r[0], base.r[1] - wr] }, tilt = 0.12 * ease.inOut(prog(t, 1.9, 2.3)) * (1 - ease.inOut(prog(t, 2.7, 3.0)));
+  const c = shotCam(t, [[0, { x: -60, y: 0, z: 1.0 }], [0.5, { x: -50, y: 0, z: 1.0 }], [info.dur, { x: 1330 - 960 - 60, y: 600 - 540, z: 1.32 }, 'inOut']]);
+  const wr = Math.sin(t * 11) * 0.07 + Math.sin(t * 17) * 0.03;   // busy elbows: typing
+  const arms = { ...DESK_A, l: [DESK_A.l[0], DESK_A.l[1] + wr], r: [DESK_A.r[0], DESK_A.r[1] - wr] }, tilt = 0.04 * Math.sin(t * 1.3);
   const heroOpts = { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms, tilt, t };
   room(g, t, c, { time: 'night', cine: true, autoLight: false, heroAt: 'desk', notes: [], deskArms: arms, deskTilt: tilt,
     wallFx: (g) => castShadow(g, (x) => person(x, heroOpts), { anchor: [1330, 820], sx: 1.3, sy: 1.15, skewX: -0.28, dx: -150, dy: -30, a: 0.38 }) });
@@ -29,6 +28,86 @@ registerShot('a01', { draw(g, t, info) {
   FX.dust(g, t, { count: 26, color: '#ffe7b8', a: 0.25 });
   dayLabel(g, t, '11:48', 'RAAT', { at: 0.5, size: 78, color: '#f6a24a' });
   paper(g);
+}});
+
+// a01k — over-the-shoulder insert at the desk: both hands type on the laptop (keys light up, text grows on screen),
+// then the left hand leaves the keys and turns a page of the open book. Lamp warm from the right, cool screen light on the hands.
+const KEYS_L = Array.from({ length: 6 }, (_, i) => ({ t: 0.06 + 0.19 * i + 0.03 * Math.sin(i * 2.7), c: [1, 3, 2, 4, 0, 3][i], r: [1, 0, 2, 1, 1, 0][i] }));
+const KEYS_R = Array.from({ length: 11 }, (_, i) => ({ t: 0.14 + 0.18 * i + 0.03 * Math.sin(i * 1.9 + 1), c: 6 + [2, 4, 1, 3, 5, 0, 2, 4, 1, 3, 2][i], r: [0, 1, 2, 1, 0, 2, 1, 0, 1, 2, 1][i] }));
+const keyXY = (c, r) => [774 + c * 60 + 27 + r * 12, 484 + r * 60 + 26];
+const BOOK = { x: 360, y: 660, rot: -0.1, w: 250, h: 230 };
+const bookW = (x, y) => [BOOK.x + x * Math.cos(BOOK.rot) - y * Math.sin(BOOK.rot), BOOK.y + x * Math.sin(BOOK.rot) + y * Math.cos(BOOK.rot)];
+function typingHand(t, P) {   // position glides key to key; dip = 1 at the moment of a press
+  let i = P.findIndex(p => p.t > t + 0.09); if (i < 0) i = P.length; const cur = P[Math.max(0, i - 1)], prev = P[Math.max(0, i - 2)];
+  const nx = i < P.length ? P[i] : cur, k = i < P.length ? ease.inOut(prog(t, nx.t - 0.1, nx.t - 0.02)) : 0;
+  const a = keyXY(cur.c, cur.r), b = keyXY(nx.c, nx.r); let dip = 0; for (const p of P) dip = Math.max(dip, Math.exp(-(((t - p.t) / 0.035) ** 2)));
+  return { x: lerp(a[0], b[0], k), y: lerp(a[1], b[1], k), dip };
+}
+// arm seen from above: sleeve from off-frame (sx, sy) to the wrist, back of the hand, four fingers together toward (tx, ty).
+// fk[i] = reach of each finger (1 = resting; > 1 = pressing forward), side -1 = his left hand (thumb on screen-right)
+function deskArm(g, sx, sy, tx, ty, side, t, fk = [1, 1, 1, 1], k = 1.15) {
+  const ang = Math.atan2(ty - sy, tx - sx), ux = Math.cos(ang), uy = Math.sin(ang), Lh = 215 * k;   // fingertip -> wrist distance
+  const wx = tx - ux * Lh, wy = ty - uy * Lh, mx = lerp(sx, wx, 0.5) - side * 40, my = lerp(sy, wy, 0.5);
+  tube(g, [[sx, sy], [mx, my], [wx - ux * 30, wy - uy * 30]], 150 * k, HERO.topColor, { t, seed: 310 + side, lw: 6 });
+  tube(g, [[wx - ux * 62, wy - uy * 62], [wx - ux * 30, wy - uy * 30]], 156 * k, HERO.topShade, { t, seed: 314 + side, lw: 6, amp: 0.5 });   // cuff
+  g.save(); g.translate(wx, wy); g.rotate(ang - Math.PI / 2); g.scale(k, k);   // local +y = toward the fingertips
+  const ts = side, sk = HERO.skin, sd = HERO.skinShade;
+  tube(g, [[ts * 46, 30], [ts * 78, 92], [ts * 74, 128]], 30, sk, { t, seed: 320, lw: 3.6, amp: 0.4 });   // thumb, tucked toward the spacebar
+  [[-ts * 48, 0.74], [-ts * 16, 0.94], [ts * 16, 1.0], [ts * 48, 0.92]].forEach(([fx, L], i) => { const len = 98 * L * fk[3 - i];   // pinky .. index
+    tube(g, [[fx, 92], [fx * 1.06, 92 + len * 0.55], [fx * 1.1, 92 + len]], 29, sk, { t, seed: 330 + i, lw: 3.6, amp: 0.4 }); });
+  shape(g, [[-62, 0], [62, 0], [72, 60], [64, 104], [-64, 104], [-72, 60]], { fill: sk, t, seed: 340, lw: 4, amp: 0.6 });   // back of the hand
+  for (const fx of [-48, -16, 16, 48]) stroke(g, [[fx - 6, 96], [fx + 6, 96]], alpha(sd, 0.8), 3, { t, amp: 0.3 });           // knuckles
+  stroke(g, [[-30, 34], [-8, 62]], alpha(sd, 0.5), 2.5, { t, amp: 0.3 }); stroke(g, [[22, 30], [10, 60]], alpha(sd, 0.5), 2.5, { t, amp: 0.3 });
+  g.restore();
+}
+const fingersFor = (P, t) => { const f = [1, 1, 1, 1].map((v, i) => v + 0.05 * Math.sin(t * 13 + i * 1.9)); for (const p of P) { const d = Math.exp(-(((t - p.t) / 0.04) ** 2)); const i = p.c % 4; f[i] += 0.22 * d; f[(i + 2) % 4] -= 0.08 * d; } return f; };
+registerShot('a01k', { draw(g, t, info) {
+  const c = shotCam(t, [[0, { x: 70, y: 30, z: 1.1 }], [1.15, { x: 40, y: 40, z: 1.15 }], [1.6, { x: -170, y: 70, z: 1.2 }, 'inOut'], [info.dur, { x: -200, y: 70, z: 1.22 }]]);
+  const flip = ease.inOut(prog(t, 1.45, 2.0)), th = Math.PI * flip;
+  // hands: the right hand types the whole shot; the left types, then travels to the book corner and rides the turning page's edge
+  const R = typingHand(t, KEYS_R), Lk = typingHand(Math.min(t, 1.1), KEYS_L);
+  const corner = bookW(BOOK.w * Math.cos(th) * 0.9, 95 - Math.sin(th) * 45), go = ease.inOut(prog(t, 1.12, 1.45));
+  const L = { x: lerp(Lk.x, corner[0], go), y: lerp(Lk.y, corner[1], go) - Math.sin(go * Math.PI) * 60, dip: t < 1.1 ? Lk.dip : 0 };
+  const fL = t < 1.1 ? fingersFor(KEYS_L, t) : [1, 1, 1, 1].map((v, i) => v + 0.12 * go * (i === 3 ? 1 : 0)), fR = fingersFor(KEYS_R, t);
+  const armL = (g) => deskArm(g, 360, 1500, L.x + 30 * (1 - go), L.y + 20 * (1 - go) + L.dip * 6, -1, t, fL);
+  const armR = (g) => deskArm(g, 1700, 1500, R.x - 30, R.y + 20 + R.dip * 6, 1, t, fR);
+  const typed = KEYS_L.filter(p => p.t <= t).length + KEYS_R.filter(p => p.t <= t).length;
+  layer(g, c, 1, (g) => {
+    g.fillStyle = '#8a5a3c'; g.fillRect(-600, -500, 3100, 2100); for (let i = 0; i < 18; i++) stroke(g, [[-500, i * 120 - 260], [2500, i * 120 - 230]], alpha('#4a2c18', 0.22), 3, { t }); texture(g, -600, -500, 3100, 2100, 0.35);
+    // laptop: screen at the top (text grows with every key press), keyboard deck, trackpad
+    castShadow(g, (x) => { x.fillStyle = '#000'; x.fillRect(700, 40, 820, 870); }, { dx: -26, dy: 24, a: 0.4, res: 0.15 });
+    box(g, 730, 40, 760, 390, '#2a2a36', { r: 14, t, seed: 201, lw: 5 }); box(g, 758, 66, 704, 336, '#dfe8fb', { r: 4, t, seed: 202, lw: 3 });
+    { let n = typed + 46, y = 110; const per = 26; for (let ln = 0; n > 0 && ln < 8; ln++, y += 34) { const k = Math.min(per, n); n -= k; g.fillStyle = alpha('#2a3a6a', ln === 0 ? 0.75 : 0.42); g.fillRect(790, y, k * 23, 13);
+        if (n <= 0 && Math.sin(t * 9) > -0.2) { g.fillStyle = '#2a3a6a'; g.fillRect(790 + k * 23 + 6, y - 6, 4, 26); } } }
+    box(g, 700, 430, 820, 480, '#4a4a5a', { r: 16, t, seed: 203, lw: 5 }); stroke(g, [[712, 434], [1508, 434]], alpha('#000', 0.35), 6, { t });
+    const pressed = [...KEYS_L, ...KEYS_R].filter(p => Math.abs(t - p.t) < 0.07).map(p => p.c + ',' + p.r);
+    for (let r = 0; r < 4; r++) for (let col = 0; col < 12; col++) { const [kx, ky] = keyXY(col, r), on = pressed.includes(col + ',' + r);
+      g.fillStyle = on ? '#9aa6c8' : '#2e2e3a'; g.fillRect(kx - 26, ky - 24 + (on ? 3 : 0), 52, 48); g.fillStyle = on ? '#c4cde6' : '#3c3c4c'; g.fillRect(kx - 26, ky - 24 + (on ? 3 : 0), 52, 8); }
+    g.fillStyle = '#2e2e3a'; g.fillRect(950, 728, 330, 44); box(g, 1010, 800, 200, 90, '#55556a', { r: 8, t, seed: 204, lw: 3 });
+    // open book on the left; its right page turns over to the left
+    g.save(); g.translate(BOOK.x, BOOK.y); g.rotate(BOOK.rot);
+    castShadow(g, (x) => { x.fillStyle = '#000'; x.fillRect(-270, -250, 540, 500); }, { dx: -20, dy: 22, a: 0.4, res: 0.15 });
+    box(g, -270, -250, 540, 500, '#3a6ea5', { r: 10, t, seed: 205, lw: 5 });
+    const page = (x0, x1, seed, a = 0.45) => { box(g, Math.min(x0, x1), -BOOK.h, Math.abs(x1 - x0), BOOK.h * 2, PAL.paper, { r: 4, t, seed, lw: 3 }); const lo = Math.min(x0, x1) + 24, hi = Math.max(x0, x1) - 24;
+      if (hi - lo > 30) for (let y = -190, i = 0; y < 200; y += 30, i++) { const L2 = (hi - lo) * (0.6 + 0.4 * Math.abs(Math.sin(seed * 1.3 + i * 2.1))); g.fillStyle = alpha('#4a4060', a); g.fillRect(lo, y, L2, 7); } };
+    page(-BOOK.w, 0, 11); page(0, BOOK.w, flip > 0.5 ? 13 : 12);   // left page; right page (the next page shows once the turn is half way)
+    if (flip > 0 && flip < 1) { const ex = BOOK.w * Math.cos(th), lift = Math.sin(th) * 40;   // the turning sheet: narrows over the spine, its free edge lifted
+      g.fillStyle = alpha('#000', 0.18 * Math.sin(th)); g.fillRect(Math.min(0, ex) - (ex < 0 ? 40 : 0), -BOOK.h, Math.abs(ex) + 40, BOOK.h * 2);
+      g.save(); g.beginPath(); g.moveTo(0, -BOOK.h); g.quadraticCurveTo(ex * 0.6, -BOOK.h - lift, ex, -BOOK.h - lift * 0.5); g.lineTo(ex, BOOK.h - lift * 0.5); g.quadraticCurveTo(ex * 0.6, BOOK.h - lift, 0, BOOK.h); g.closePath();
+      g.fillStyle = th < Math.PI / 2 ? PAL.paper : '#e9dfcc'; g.fill(); g.lineWidth = 3; g.strokeStyle = LINE; g.stroke();
+      g.clip(); const lo = Math.min(0, ex) + 20, wd = Math.abs(ex) - 40; if (wd > 20) for (let y = -190, i = 0; y < 200; y += 30, i++) { g.fillStyle = alpha('#4a4060', 0.4); g.fillRect(lo, y - lift * 0.5 * (1 - Math.abs(y) / 260), wd * (0.6 + 0.4 * Math.abs(Math.sin(i * 2.1 + (th < Math.PI / 2 ? 15.6 : 18.2)))), 7); } g.restore(); }
+    else if (flip >= 1) page(-BOOK.w, 0, 14);
+    stroke(g, [[0, -BOOK.h], [0, BOOK.h]], alpha('#000', 0.3), 5, { t });
+    g.restore();
+    // arms with their soft shadows (lamp is top-right, so shadows fall down-left); a press tightens the shadow
+    castShadow(g, armL, { dx: -30 + L.dip * 12, dy: 34 - L.dip * 12, a: 0.3 }); castShadow(g, armR, { dx: -30 + R.dip * 12, dy: 34 - R.dip * 12, a: 0.3 });
+    armL(g); armR(g);
+  });
+  const [sx, sy] = toScreen(c, 1110, 250), [lx, ly] = toScreen(c, 1750, 120), [bx, by] = toScreen(c, 380, 650);
+  const [kx, ky] = toScreen(c, 1100, 700);
+  darkness(g, '#1c1236', 0.55, [{ x: sx, y: sy + 120, r: 700, sy: 0.8, k: 0.9 }, { x: kx, y: ky + 80, r: 760, sy: 0.75, k: 0.85 }, { x: lx, y: ly, r: 900, k: 0.85 }, { x: bx, y: by, r: 560, k: 0.75 }]);
+  lightPool(g, lx, ly, 800, '#ffcf7a', 0.24); lightPool(g, kx, ky + 40, 620, '#b8d2ff', 0.2);   // warm lamp, cool screen spill on the hands
+  FX.dust(g, t, { count: 22, color: '#ffe7b8', a: 0.25 }); paper(g);
 }});
 
 // a02 — insert: his hand presses two sticky notes onto the wall; shadows close in at each press; the camera travels note to note
