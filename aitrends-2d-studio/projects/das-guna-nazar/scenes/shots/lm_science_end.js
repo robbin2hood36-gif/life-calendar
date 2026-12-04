@@ -154,5 +154,5 @@ registerShot('m06', { draw(g, t, info) {
   cast.forEach(([o, x, s], i) => fig(g, { x, y: 1050, s, outfit: o, facing: x < 690 ? 1 : -1, pose: i < 2 ? POSES.wave : POSES.stand, t, M, expr: 'happy', seed: i, look: [0, -0.2], rim: { color: '#ffd27a', dir: [0, -1], w: 4 } }));
   const kl = ease.outBack(prog(t, tl, tl + 0.4)); if (kl > 0) { g.save(); g.translate(330, 260); g.scale(kl, kl); circle(g, 0, 0, 80, '#e04a3a'); label(g, '♥', 0, 4, { size: 90, color: '#fff6e6', shadow: false }); g.restore(); label(g, 'LIKE', 330, 380, { size: 44, color: CREAM, t, at: tl }); }
   const kf = ease.outBack(prog(t, tf, tf + 0.4)); if (kf > 0) { g.save(); g.translate(1050, 260); g.scale(kf, kf); rr(g, -150, -55, 300, 110, 55); g.fillStyle = '#3a8ad6'; g.fill(); g.restore(); label(g, '+ FOLLOW', 1050, 262, { size: 46, color: '#fff6e6', a: Math.min(1, kf * 2) }); }
-  label(g, 'PART 2', E.W / 2, 520, { size: 110, color: GOLD, t, at: tp, glowC: 'rgba(255,200,90,.6)' });
+  label(g, 'EPISODE 2', E.W / 2, 520, { size: 104, color: GOLD, t, at: tp, glowC: 'rgba(255,200,90,.6)' });
 } });
