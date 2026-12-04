@@ -20,6 +20,12 @@ ZM = lambda d=0.4: {"type": "zoom", "dur": d}
 FD = lambda d=0.5: {"type": "fade", "dur": d}
 WIND = {"name": "wind", "gain": -30}; CITY = {"name": "city", "gain": -30}; ROOM = {"name": "roomtone", "gain": -30}; CROWD = {"name": "murmur", "gain": -24}; HUM = {"name": "hum", "gain": -34}
 
+# full-frame 9:16: the 1380x1080 stage is scaled to ZOOM x the width fit and fills the whole frame;
+# FRAME reframes single shots (stage units: cx/cy = point at the frame centre, z = extra zoom; [a, b] pans over the shot)
+ZOOM = 1.3
+FRAME = {**{i: {"z": round(1 / ZOOM, 3)} for i in ['a01', 'b03', 'b05', 'd03', 'e04', 'g07', 'g08', 'g10', 'h03', 'h07', 'i01', 'i06', 'i07', 'i09', 'j03', 'j11', 'k08', 'k17', 'k18', 'k31', 'k34', 'k36', 'k38', 'l03', 'l06', 'l07', 'l09', 'l11', 'm05']},  # wide labels/diagrams: show the whole stage width
+         "b06": {"cy": 470}}
+
 PLAN = [
  # A — rooftop at dawn: the hook
  S("a01", 0, 0, "rooftop", "Dawn establishing: Indian city roofs, sun rising, far temple; clock 7:00", amb=CITY, sfx=sx((0.3, "tick", -16), (0.8, "tick", -16))),
@@ -234,6 +240,8 @@ def main():
         if v in CHAR: s.setdefault("params", {})["say"] = [lines[L][0]["start"], lines[L][-1]["end"]]; s["params"]["who"] = v
         s.setdefault("in", {"type": "cut"}); s.setdefault("sfx", []); s.setdefault("notes", "")
         shots.append(s)
+    for s in shots:
+        if s["id"] in FRAME: s["stage"] = FRAME[s["id"]]
     for k, s in enumerate(shots): s["end"] = shots[k + 1]["start"] if k + 1 < len(shots) else total
     for s in shots: assert s["end"] - s["start"] > 0.3, s["id"]
     ids = [s["id"] for s in shots]; music = []
@@ -247,9 +255,10 @@ def main():
                 "voiceover": "input/voiceover.wav", "script": "input/script.txt", "duration": total, "captions": True, "bars": "none",
                 "fadeIn": 0.0, "fadeOut": 1.2, "music": cfg.get("music", {"enabled": True, "gainDb": -15}), "sfx": cfg.get("sfx", {"enabled": True, "gainDb": -5}), "loudness": -14,
                 "stage": {"w": 1380, "h": 1080},
-                "panel": {"y": 540, "h": 845, "titleY": 262, "titleSize": 62, "bleed": 0.42,
-                          "title": [[["KYA HO AGAR TUMHARI", "#f5c518"]], [["AANKHEIN ", "#f5c518"], ["10x TEZ HON?", "#ffffff"]]]},
-                "captionStyle": {"mode": "sentence", "size": 52, "y": 1585}})
+                "full": {"zoom": ZOOM, "titleY": 290, "titleSize": 56,
+                         "title": [[["KYA HO AGAR TUMHARI", "#f5c518"]], [["AANKHEIN ", "#f5c518"], ["10x TEZ HON?", "#ffffff"]]]},
+                "captionStyle": {"mode": "words", "size": 68, "y": 1470, "max": 4}})
+    cfg.pop("panel", None)
     json.dump(cfg, open(cfg_p, "w"), ensure_ascii=False, indent=1)
     durs = sorted(s["end"] - s["start"] for s in shots)
     print(f"{len(shots)} shots, {total:.1f}s ({total / 60:.2f} min), median shot {durs[len(durs) // 2]:.2f}s, min {durs[0]:.2f}s, max {durs[-1]:.2f}s, {cap} caption groups")

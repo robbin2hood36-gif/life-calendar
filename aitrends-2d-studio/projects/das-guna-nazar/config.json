@@ -6,7 +6,7 @@
  "style": "dusk",
  "voiceover": "input/voiceover.wav",
  "script": "input/script.txt",
- "duration": 489.584,
+ "duration": 513.913,
  "captions": true,
  "bars": "none",
  "fadeIn": 0.0,
@@ -24,12 +24,16 @@
   "w": 1380,
   "h": 1080
  },
- "panel": {
-  "y": 540,
-  "h": 845,
-  "titleY": 262,
-  "titleSize": 62,
-  "bleed": 0.42,
+ "captionStyle": {
+  "mode": "words",
+  "size": 68,
+  "y": 1470,
+  "max": 4
+ },
+ "full": {
+  "zoom": 1.3,
+  "titleY": 290,
+  "titleSize": 56,
   "title": [
    [
     [
@@ -48,10 +52,5 @@
     ]
    ]
   ]
- },
- "captionStyle": {
-  "mode": "sentence",
-  "size": 52,
-  "y": 1585
  }
 }

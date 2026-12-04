@@ -12,8 +12,14 @@ P = os.path.normpath(os.path.join(HERE, '..'))
 SRC, PARTS = f'{P}/out/Das_Guna_Nazar.mp4', f'{P}/build/parts'
 os.makedirs(PARTS, exist_ok=True)
 subprocess.run(['node', os.path.join(HERE, 'overlays.mjs'), PARTS], check=True)
-CUTS = [(0.0, 158.05), (158.13, 325.85), (325.91, 489.584)]       # at the g12|h01 and k15|k16 shot boundaries (in the pauses)
-BLACK = {2: 158.333}   # h01 dips from black: hide the out-going shot's last frames
+import json
+SH = json.load(open(f'{P}/story/shots.json', encoding='utf-8')); IDX = {x['id']: x for x in SH['shots']}
+def brk(sid):  # cut in the pause before shot sid: previous part ends a hair earlier, the next one starts on sid
+    s0 = IDX[sid]['start']; return s0 - 0.08, s0
+c1, c2 = brk('h01'), brk('k16')     # "National trials. Agle hafte." | "Lekin asli problem..."   and   "...hi problem hai." | "Phone bajta hai."
+CUTS = [(0.0, c1[0]), (c1[1], c2[0]), (c2[1], SH['duration'])]
+BLACK = {i + 2: IDX[sid]['start'] + IDX[sid]['in'].get('dur', 0.5) / 2 for i, sid in enumerate(['h01', 'k16']) if IDX[sid]['in']['type'] in ('dip', 'dipWhite')}   # dips: hide the out-going shot's last frames
+for i, (a, b) in enumerate(CUTS, 1): assert b - a + 2.5 < 180, f'part {i} is {b - a:.1f}s: over the 3-min Shorts/Reels limit'
 LEAD, END = 0.25, 2.2
 st = SFX.make('stinger', dur=3.0, seed=16)[: int(END * SR)]
 st = st / (np.abs(st).max() + 1e-9) * 0.5; f = int(0.6 * SR); st[-f:] *= np.linspace(1, 0, f)[:, None]
@@ -26,7 +32,7 @@ for i, (a, b) in enumerate(CUTS, 1):
     lead = 0 if i == 1 else LEAD
     tail = 0 if last else END
     total = lead + dur + tail
-    bk = f",drawbox=x=0:y=540:w=1080:h=845:color=black:t=fill:enable='lt(t,{lead + BLACK[i] - a:.3f})'" if i in BLACK else ''
+    bk = f",drawbox=x=0:y=0:w=1080:h=1920:color=black:t=fill:enable='lt(t,{lead + BLACK[i] - a:.3f})'" if i in BLACK else ''
     v = f"[0:v]tpad=start_duration={lead}:start_mode=clone:stop_duration={tail}:stop_mode=clone,setpts=PTS-STARTPTS{bk}[b];"
     v += f"[1:v]format=rgba,fade=in:st=0:d=0.4:alpha=1[pl];[b][pl]overlay=0:0:shortest=0:enable='lte(t,{total - 0.05})'[v1];"
     if not last:

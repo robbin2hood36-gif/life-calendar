@@ -82,6 +82,39 @@ export function endScreen(g, t, o = {}) {
 // Word-level captions (great for 9:16). Shows a 3–4 word phrase, current word highlighted.
 export function captions(g, globalT, o = {}) {
   const words = E.words; if (!words.length) return;
+  if (o.mode === 'words') {   // reels style: ONE line of 1–4 words in sync with the voice, the spoken word lit up
+    const size = o.size || 66, font = o.font || FONTS.ui, maxW = E.W * (o.maxW || 0.8), maxN = o.max || 4;
+    if (!words._chunks) { g.save(); g.font = `900 ${size}px "${font}"`; const sp = g.measureText(' ').width, wd = (ws) => ws.reduce((x, w) => x + g.measureText(w.word).width, 0) + sp * (ws.length - 1);
+      const segs = []; let cur = [];   // phrases: split at sentence/comma ends, caption groups and pauses
+      for (let k = 0; k < words.length; k++) { const w = words[k], pv = cur[cur.length - 1];
+        if (pv && (pv.cap !== w.cap || w.start - pv.end > 0.45)) { segs.push(cur); cur = []; }
+        cur.push(w); if (/[.?!…]$/.test(w.word) || (/,$/.test(w.word) && cur.length >= 2)) { segs.push(cur); cur = []; } }
+      if (cur.length) segs.push(cur);
+      const C = [];   // each phrase -> the fewest balanced one-line chunks (no orphan last word)
+      for (const sg of segs) { let k = Math.ceil(sg.length / maxN), parts;
+        for (;; k++) { parts = []; let i = 0; for (let j = 0; j < k; j++) { const n = Math.round((sg.length - i) / (k - j)); parts.push(sg.slice(i, i + n)); i += n; }
+          if (k >= sg.length || parts.every(p => wd(p) <= maxW)) break; }
+        for (const p of parts) if (p.length) C.push({ ws: p }); }
+      g.restore();
+      C.forEach((c, k) => { c.st = c.ws[0].start - 0.06; }); C.forEach((c, k) => { const nx = C[k + 1], le = c.ws[c.ws.length - 1].end;
+        c.hard = !!nx && nx.st - le < 0.35;   // the next chunk follows straight on: swap without a fade
+        c.en = c.hard ? nx.st : Math.min(le + (o.hold ?? 0.45), nx ? nx.st - 0.02 : 1e9); });
+      words._chunks = C; }
+    const C = words._chunks; let lo = 0, hi2 = C.length - 1, c = null; while (lo <= hi2) { const m = (lo + hi2) >> 1; if (C[m].st <= globalT) { c = C[m]; lo = m + 1; } else hi2 = m - 1; }
+    if (!c || globalT > c.en) return;
+    const a = Math.min(1, (globalT - c.st) / 0.06, c.hard ? 1 : (c.en - globalT) / 0.1), pop = 1 + 0.06 * (1 - ease.out(prog(globalT, c.st, c.st + 0.16)));
+    g.save(); g.font = `900 ${size}px "${font}"`; const sp = g.measureText(' ').width, ws = c.ws.map(w => g.measureText(w.word).width), tot = ws.reduce((x, y) => x + y, 0) + sp * (ws.length - 1);
+    const sz = size * Math.min(1, maxW / tot), k2 = sz / size, y = o.y ?? E.H * 0.73; let x = E.W / 2 - (tot * k2) / 2;
+    g.globalAlpha *= a; g.translate(E.W / 2, y); g.scale(pop, pop); g.translate(-E.W / 2, -y);
+    g.font = `900 ${sz}px "${font}"`; g.textAlign = 'left'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    c.ws.forEach((w, k) => { const next = c.ws[k + 1], on = globalT >= w.start - 0.04 && globalT < (next ? next.start - 0.04 : w.end + 0.3), said = globalT >= w.start - 0.04;
+      const wx = x + (ws[k] * k2) / 2, s2 = on ? 1 + 0.1 * (1 - ease.out(prog(globalT, w.start - 0.04, w.start + 0.12))) : 1;
+      g.save(); g.translate(wx, y); g.scale(s2, s2); g.translate(-wx, -y);
+      g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = sz * 0.25; g.shadowOffsetY = sz * 0.06; g.lineWidth = sz * 0.16; g.strokeStyle = 'rgba(0,0,0,.85)'; g.strokeText(w.word, x, y);
+      g.shadowColor = 'transparent'; g.fillStyle = on ? (o.hi || '#ffd23f') : said ? '#ffffff' : 'rgba(255,255,255,.92)'; g.fillText(w.word, x, y); g.restore();
+      x += (ws[k] + sp) * k2; });
+    g.restore(); return;
+  }
   if (o.mode === 'sentence') {   // reels style: one short sentence at a time, heavy white sans with a soft shadow, wraps to 2 rows
     let grp = null, nextSt = 1e9;
     for (let k = 0; k < words.length; k++) { const w = words[k]; if (w.start - 0.1 > globalT) { nextSt = w.start - 0.1; break; } if (!grp || grp.id !== w.cap) grp = { id: w.cap, ws: [] }; grp.ws.push(w); }

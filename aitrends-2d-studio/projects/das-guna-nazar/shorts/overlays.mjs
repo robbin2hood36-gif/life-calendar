@@ -8,8 +8,8 @@ const OUT = process.argv[2], FONT = path.join(STUDIO, 'node_modules/@fontsource/
 const B64 = (await import('fs')).readFileSync(FONT).toString('base64');
 const css = `@font-face{font-family:N;src:url(data:font/woff2;base64,${B64}) format('woff2');font-weight:900}
 html,body{margin:0;width:1080px;height:1920px;background:transparent;font-family:N;font-weight:900;overflow:hidden}
-.pill{position:absolute;left:50%;top:78px;transform:translateX(-50%);padding:10px 34px;border-radius:40px;background:#d64a33;color:#fff6e6;font-size:40px;letter-spacing:2px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
-.dim{position:absolute;left:0;top:540px;width:1080px;height:845px;background:rgba(5,5,12,.62)}
+.pill{position:absolute;left:50%;top:120px;transform:translateX(-50%);padding:10px 34px;border-radius:40px;background:#d64a33;color:#fff6e6;font-size:40px;letter-spacing:2px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.dim{position:absolute;left:0;top:0;width:1080px;height:1920px;background:rgba(5,5,12,.6)}
 .card{position:absolute;left:90px;top:700px;width:900px;height:520px;border-radius:36px;background:rgba(10,10,22,.88);border:4px solid rgba(255,212,126,.75);box-shadow:0 20px 60px rgba(0,0,0,.6);text-align:center}
 .l1{margin-top:70px;color:#fff6e6;font-size:64px}.l2{margin-top:18px;color:#ffd47e;font-size:96px;text-shadow:0 0 30px rgba(255,190,90,.55)}
 .btn{display:inline-block;margin-top:40px;padding:16px 46px;border-radius:50px;background:#3a8ad6;color:#fff;font-size:52px}`;

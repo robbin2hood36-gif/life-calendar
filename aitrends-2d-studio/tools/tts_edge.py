@@ -4,6 +4,7 @@
 
 Script JSON: {voices:{name:{voice,rate,pitch,fx?}}, lead, lines:[{hi, en, voice?, pause}]}
   hi = text spoken (any language), en = caption text (same number of words, e.g. Hinglish romanisation).
+  say = optional spoken text in another script (e.g. Urdu for the ur-IN/ur-PK voices); caption timings are then mapped by position.
 Writes <out>/voiceover.wav and <out>/words.json ({words:[{word, dev, start, end}]}) for tools/parse_script.py.
 Needs network access to speech.platform.bing.com (uses $HTTPS_PROXY if set).
 """
@@ -13,10 +14,10 @@ import edge_tts
 
 SR = 48000
 FX = {"monster": "aresample=48000,asetrate=45120,aresample=48000,atempo=1.0638,aecho=0.8:0.6:70|140:0.35|0.18,lowpass=f=3800,volume=1.15",
-      "kid": "aresample=48000,asetrate=55200,aresample=48000,atempo=0.8696,highpass=f=170",                       # child: pitch + formants up 15%
+      "kid": "aresample=48000,asetrate=51360,aresample=48000,atempo=0.9346,highpass=f=150",                       # child: formants up 7% (pitch comes from the TTS)
       "phone": "aresample=48000,highpass=f=330,lowpass=f=3300,acompressor=threshold=-20dB:ratio=4:makeup=4,volume=1.2",  # voice on a phone line
       "far": "aresample=48000,highpass=f=220,lowpass=f=5200,aecho=0.8:0.5:60|115:0.28|0.16",                     # calling from downstairs
-      "inner": "aresample=48000,lowpass=f=6500,aecho=0.8:0.7:90|190:0.34|0.2"}                                  # inner voice / memory
+      "inner": "aresample=48000,lowpass=f=7500,aecho=0.8:0.6:80|170:0.22|0.12"}                                  # inner voice / memory
 
 
 async def synth(text, v, path):
@@ -52,18 +53,19 @@ def main():
     pieces, words, t = [np.zeros(int(SR * d.get("lead", 0.5)), np.float32)], [], d.get("lead", 0.5)
     for i, ln in enumerate(d["lines"]):
         v = d["voices"][ln.get("voice", "narrator")]
+        if "rate" in ln: v = dict(v, rate=ln["rate"])   # per-line pace override
         mp3 = os.path.join(a.out, "lines", f"{i + 1:03d}.mp3")
-        cache = mp3[:-4] + ".json"; key = [ln["hi"], v]
+        spoken = ln.get("say", ln["hi"]); cache = mp3[:-4] + ".json"; key = [spoken, v]
         cached = json.load(open(cache, encoding="utf-8")) if os.path.exists(cache) and os.path.exists(mp3) else None
-        for attempt in range(4):
+        for attempt in range(8):
             if cached and cached.get("key") == key:
                 bounds = [tuple(b) for b in cached["bounds"]]; break
             try:
-                bounds = asyncio.run(synth(ln["hi"], v, mp3))
+                bounds = asyncio.run(synth(spoken, v, mp3))
                 json.dump({"key": key, "bounds": bounds}, open(cache, "w", encoding="utf-8"), ensure_ascii=False); break
             except Exception as e:
-                if attempt == 3: raise
-                print("retry", i + 1, e)
+                if attempt == 7: raise
+                print("retry", i + 1, type(e).__name__, flush=True); import time; time.sleep(4 * (attempt + 1))
         audio = decode(mp3, FX.get(v.get("fx")))
         if bounds:  # trim trailing silence to last word + 0.22 s, leading to first word - 0.05 s
             head = max(0.0, bounds[0][0] - 0.05)
@@ -75,13 +77,24 @@ def main():
         if len(bounds) == len(toks):
             for (s, e, _), w, h in zip(bounds, toks, dev):
                 words.append({"word": w, "dev": h, "start": round(t + s, 3), "end": round(t + e, 3), "line": i})
-        else:  # fall back to length-weighted spread across the spoken part
-            print(f"line {i + 1}: {len(bounds)} boundaries vs {len(toks)} caption words -> proportional timing")
-            s0, s1 = (bounds[0][0], bounds[-1][1]) if bounds else (0, dur)
-            wts = [len(x) + 2 for x in toks]; acc = s0
-            for w, h, wt in zip(toks, dev, wts):
-                dd = (s1 - s0) * wt / sum(wts)
-                words.append({"word": w, "dev": h, "start": round(t + acc, 3), "end": round(t + acc + dd * 0.92, 3), "line": i}); acc += dd
+        elif bounds:  # different word count (other script): map each caption word by its relative position in the line
+            print(f"line {i + 1}: {len(bounds)} boundaries vs {len(toks)} caption words -> position-mapped timing")
+            bl = [max(1, len(b[2])) for b in bounds]; bc = [sum(bl[:k]) for k in range(len(bl) + 1)]
+            tl = [len(x.strip(".,!?…")) or 1 for x in toks]; tc = [sum(tl[:k]) for k in range(len(tl) + 1)]
+            def at(f):  # fraction of the spoken characters -> time
+                c = f * bc[-1]
+                for k in range(len(bounds)):
+                    if c <= bc[k + 1] or k == len(bounds) - 1:
+                        u = min(1.0, max(0.0, (c - bc[k]) / bl[k])); s0, e0 = bounds[k][0], bounds[k][1]
+                        if u <= 0 and k: return bounds[k - 1][1] + (s0 - bounds[k - 1][1]) * 0.5 if c <= bc[k] else s0
+                        return s0 + (e0 - s0) * u
+            for k, (w, h) in enumerate(zip(toks, dev + [""] * len(toks))):
+                s0, e0 = at(tc[k] / tc[-1]), at(tc[k + 1] / tc[-1])
+                words.append({"word": w, "dev": h, "start": round(t + s0, 3), "end": round(t + max(s0 + 0.08, e0), 3), "line": i})
+        else:
+            print(f"line {i + 1}: no boundaries -> even timing")
+            for k, (w, h) in enumerate(zip(toks, dev + [""] * len(toks))):
+                words.append({"word": w, "dev": h, "start": round(t + dur * k / len(toks), 3), "end": round(t + dur * (k + 0.9) / len(toks), 3), "line": i})
         pieces += [audio, np.zeros(int(SR * ln.get("pause", 0.5)), np.float32)]
         t += dur + ln.get("pause", 0.5)
     pieces.append(np.zeros(int(SR * 0.8), np.float32))
