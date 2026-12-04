@@ -270,6 +270,12 @@ export function doubt(g, x, y, R, t, o = {}) {
   };
   const reachL = reach && reach[0] < x, reachR = reach && reach[0] >= x;
   arm(-1, reachL ? reach : null); arm(1, reachR ? reach : null);
+  // --- soft smoke aura (no lines outside the body: only soft, low-alpha haze) + wisps rising off head and shoulders ---
+  if (o.aura) { g.save(); g.globalAlpha = A * o.aura; const ar = rng(seed * 13);
+    for (let i = 0; i < 9; i++) { const px = x + (ar() - 0.5) * shw * 2.2, py = lerp(hy, low, ar()), rr = R * (0.28 + ar() * 0.22) * (1 + 0.08 * Math.sin(t * 1.7 + i)); const gr = g.createRadialGradient(px, py, 0, px, py, rr); gr.addColorStop(0, alpha(SH_CORE, 0.22)); gr.addColorStop(1, alpha(SH_CORE, 0)); g.fillStyle = gr; g.beginPath(); g.arc(px, py, rr, 0, 7); g.fill(); }
+    for (let i = 0; i < 7; i++) { const ph = (t * 0.35 + i / 7) % 1, sx = (ar() - 0.5) * shw * 1.6, px = x + sx + Math.sin(t * 1.3 + i * 2) * R * 0.06 * ph, py = lerp(sh, hy - hr * 2.6, ph), rr = R * (0.06 + 0.1 * ph);
+      const gr = g.createRadialGradient(px, py, 0, px, py, rr); gr.addColorStop(0, alpha(SH_CORE, 0.32 * (1 - ph))); gr.addColorStop(1, alpha(SH_CORE, 0)); g.fillStyle = gr; g.beginPath(); g.arc(px, py, rr, 0, 7); g.fill(); }
+    g.restore(); }
   // --- light, slightly see-through core (all texture stays INSIDE the silhouette) ---
   g.save(); g.fillStyle = alpha(SH_CORE, SH_A); sil();
   clipSil();
@@ -292,7 +298,7 @@ export function doubt(g, x, y, R, t, o = {}) {
     for (const sx of [-1, 1]) {
       const cx = hx + sx * ex + ox, yy = ey + oy;
       g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(cx, yy, 0, cx, yy, er * 4); gr.addColorStop(0, alpha(DOUBT.eye, 0.6 * eyes)); gr.addColorStop(1, alpha(DOUBT.eye, 0)); g.fillStyle = gr; g.beginPath(); g.arc(cx, yy, er * 4, 0, 7); g.fill(); g.restore();
-      const hh = blink ? er * 0.12 : er * (moodE === 'sly' ? 0.7 : moodE === 'smug' ? 0.5 : moodE === 'surprised' ? 1.15 : 0.95);
+      const hh = blink ? er * 0.12 : er * (moodE === 'sly' ? 0.7 : moodE === 'smug' ? 0.5 : moodE === 'surprised' ? 1.15 : 0.95) * clamp(o.lid ?? 1, 0.08, 1);
       g.fillStyle = alpha('#fff6d0', eyes); g.beginPath(); g.ellipse(cx, yy, er * 0.9, Math.max(1, hh), sx * (moodE === 'sly' || moodE === 'smug' ? -0.22 : 0), 0, 7); g.fill();
       g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = alpha(DOUBT.eye, 0.5 * eyes); g.beginPath(); g.ellipse(cx, yy, er * 1.1, Math.max(1, hh * 1.2), 0, 0, 7); g.fill(); g.restore();
     }

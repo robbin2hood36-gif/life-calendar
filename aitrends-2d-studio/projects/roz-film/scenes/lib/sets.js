@@ -3,6 +3,7 @@ import { E, layer, blurLayer, veil, clamp, lerp, ease, prog, rng, noise, alpha, 
 import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, tube, stroke, hand, sticky, person, head, ARMS, doubt, boil } from './toon.js';
 import { HERO, FRIEND, PAL } from '../cast.js';
+import { texture } from './cine.js';
 
 export const GY = 880;
 export const TIMES = {
@@ -72,6 +73,7 @@ export function room(g, t, cm, o = {}) {
   const T = TIMES[o.time || 'night'];
   layer(g, cm, 0.98, (g) => {
     g.fillStyle = T.wall; g.fillRect(-900, -600, 4200, GY + 600); wallTexture(g, -900, 3300, -200, GY, T.wall, 3);
+    if (o.cine) texture(g, -900, -600, 4200, GY + 600, 0.32);
     g.fillStyle = T.wall2; g.fillRect(-900, GY - 40, 4200, 40);
     windowAt(g, 140, 190, 380, 360, T, t, { rain: o.time === 'rain' });
     poster(g, 610, 190, 150, 190, t);
@@ -83,9 +85,12 @@ export function room(g, t, cm, o = {}) {
     box(g, 2020, 330, 250, GY - 330, shade(T.trim, 0.35), { r: 6, t, seed: 91 }); ell(g, 2060, 620, 10, 10, '#d6b25a', { t, lw: 3 });
     // shelf above bed
     box(g, 120, 600, 0, 0, null, { line: null });
+    o.wallFx?.(g, T);
   });
   layer(g, cm, 1, (g) => {
     g.fillStyle = T.floor; g.fillRect(-900, GY, 4200, 800); g.strokeStyle = alpha(shade(T.floor, -0.3), 0.6); g.lineWidth = 2; for (let i = -10; i < 40; i++) { g.beginPath(); g.moveTo(i * 110, GY); g.lineTo(i * 110 - 160, GY + 300); g.stroke(); }
+    if (o.cine) { texture(g, -900, GY, 4200, 800, 0.3); for (const [cx, w] of [[400, 820], [855, 170], [1330, 620], [1920, 200]]) { const gr = g.createRadialGradient(cx, GY + 6, 0, cx, GY + 6, w * 0.6); gr.addColorStop(0, alpha('#0c0a18', 0.45)); gr.addColorStop(1, alpha('#0c0a18', 0)); g.save(); g.translate(cx, GY + 6); g.scale(1, 0.09); g.translate(-cx, -GY - 6); g.fillStyle = gr; g.beginPath(); g.arc(cx, GY + 6, w * 0.6, 0, 7); g.fill(); g.restore(); } }   // crayon floor + contact shadows
+    o.behind?.(g, T);
     // bed
     box(g, 40, 690, 720, 120, '#7c5a43', { r: 10, t, seed: 101 }); box(g, 20, 560, 50, 290, '#6a4a36', { r: 8, t, seed: 102 });
     box(g, 60, 650, 690, 70, '#efe6da', { r: 18, t, seed: 103 });
@@ -109,7 +114,7 @@ export function room(g, t, cm, o = {}) {
       const wr = Math.sin(t * 9) * 0.08; person(g, { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms: { l: [0.5, 1.2 + wr], r: [0.5, 1.2 - wr] }, t, who: HERO });
       box(g, 1250, 700, 170, 120, '#5a3e2c', { r: 10, t, seed: 114 }); box(g, 1262, 810, 18, GY - 810, '#4a3222', { r: 3, t }); box(g, 1392, 810, 18, GY - 810, '#4a3222', { r: 3, t }); }
     if (H === 'stand') person(g, { x: o.heroX ?? 960, y: GY + 20, s: o.heroS ?? 1.05, t, expr: o.expr || 'neutral', arms: o.arms || ARMS.down, look: o.look, talk: o.talk || 0, blink: o.blink, thumb: o.thumb });
-    if (H === 'bed') burrito(g, 170, 640, 1, t, { expr: o.expr || 'sleepy', blink: o.blink, phone: o.bedPhone });
+    if (H === 'bed') burrito(g, 170, 640, 1, t, { expr: o.expr || 'sleepy', blink: o.blink, phone: o.bedPhone, tuck: o.tuck, tilt: o.headTilt, talk: o.talk });
     if (o.doubt) { const d = o.doubt; doubt(g, d.x ?? -60, d.y ?? GY, d.R ?? 140, t, d); }
     o.extra?.(g, T);
   });
@@ -120,9 +125,10 @@ export function room(g, t, cm, o = {}) {
 // hero in a blanket burrito (on the bed): head on the pillow, blanket covering
 export function burrito(g, x, y, s, t, o = {}) {
   g.save(); g.translate(x, y); g.scale(s, s);
-  head(g, 20, -12, 62, { t, expr: o.expr || 'sleepy', blink: o.blink, tilt: -0.35, who: HERO });
-  const br = Math.sin(t * 1.6) * 4;
-  shape(g, [[60, -70 + br], [280, -80 + br], [520, -60], [580, 20], [560, 70], [40, 70], [30, 0]], { fill: '#6f7bc9', t, seed: 120, lw: 5 });
+  head(g, 20, -12 + Math.sin(t * 1.6 - 0.6) * 1.5, 62, { t, expr: o.expr || 'sleepy', blink: o.blink, tilt: o.tilt ?? -0.35, talk: o.talk || 0, who: HERO });
+  const br = Math.sin(t * 1.6) * 4, tk = o.tuck || 0;   // breathing lifts the blanket; tuck pulls its edge up over the shoulder to the chin
+  shape(g, [[lerp(60, 66, tk), lerp(-70, -40, tk) + br], [lerp(120, 130, tk), lerp(-76, -92, tk) + br], [280, lerp(-80, -88, tk) + br * 1.2], [520, -60 + br * 0.5], [580, 20], [560, 70], [40, 70], [lerp(30, 40, tk), lerp(0, 40, tk)]], { fill: '#6f7bc9', t, seed: 120, lw: 5 });
+  if (tk > 0) { stroke(g, [[70, -36 + br], [140, -84 + br]], alpha('#ffffff', 0.28 * tk), 5, { t }); stroke(g, [[150, -70 + br], [200, 10]], alpha(LINE, 0.35 * tk), 3, { t }); }
   stroke(g, [[150, -40 + br], [200, 40]], alpha(LINE, 0.4), 3, { t }); stroke(g, [[340, -40 + br], [380, 50]], alpha(LINE, 0.4), 3, { t });
   if (o.phone) { o.phone(g); }
   g.restore();

@@ -31,7 +31,7 @@ PLAN = [
  # C — Day 2 (rain + the Doubt)
  S("c01", 2.8, "room", "Window: rain on the glass, grey; label 'DAY 2'", **{"in": {"type": "dip", "dur": 0.5}}, amb={"name": "rain", "gain": -18}, sfx=sx((0.6, "thunder", -18))),
  S("c02", 2.4, "room", "Phone ringing 5:00, a hand from the blanket hits snooze", amb={"name": "rain", "gain": -22}, sfx=sx((0.0, "phonering", -14), (1.3, "hit", -14))),
- S("c03", 2.6, "room", "HERO a blanket burrito, cosy, eyes closed", amb={"name": "rain", "gain": -22}),
+ S("c03", 2.6, "room", "Wide, dark rainy room at 5 AM: rain light crawls over the blanket; lightning briefly reveals a shape in the corner", amb={"name": "rain", "gain": -22}, sfx=sx((1.4, "thunder", -16))),
  S("c04", 3.0, "room", "Dark corner: scribble shadow, two yellow eyes open", amb={"name": "rain", "gain": -24}, sfx=sx((0.0, "riser", -16)), bars="scope"),
  S("c05", 3.2, "room", "The Doubt leans over the bed, whispering", say=("d04", 0.3), amb={"name": "rain", "gain": -24}, bars="scope"),
  S("c06", 2.6, "room", "Close-up: HERO sleepy, mumbles", say=("d05", 0.25), amb={"name": "rain", "gain": -24}),

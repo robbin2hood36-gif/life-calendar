@@ -323,18 +323,24 @@
   {
    "id": "c03",
    "set": "room",
-   "scene": "HERO a blanket burrito, cosy, eyes closed",
+   "scene": "Wide, dark rainy room at 5 AM: rain light crawls over the blanket; lightning briefly reveals a shape in the corner",
    "amb": {
     "name": "rain",
     "gain": -22
    },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "thunder",
+     "gain": -16
+    }
+   ],
    "start": 39.2,
    "end": 41.8,
    "in": {
     "type": "cut"
    },
    "bars": "none",
-   "sfx": [],
    "notes": "",
    "line": ""
   },

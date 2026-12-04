@@ -6,6 +6,7 @@ import { room, burrito, phoneObj, bigClock, TIMES, GY, windowAt, sky, calendar, 
 import { talkFor, speaking, insertArm, partial, speedLines, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
 import { HERO, DOUBT, PAL } from '../cast.js';
+import { shotCam, toScreen, darkness, lightPool, windowLight, castShadow, texture, rainOnFace } from '../lib/cine.js';
 
 const rainWall = (g, t, a = 0.18) => { const r = rng(3); g.save(); g.globalAlpha = a; g.fillStyle = '#1a2040'; for (let i = 0; i < 40; i++) { const x = r() * E.W, y = ((r() * E.H + t * 120 * (0.6 + r())) % (E.H + 200)) - 100; g.fillRect(x, y, 6, 40 + r() * 40); } g.restore(); };
 
@@ -34,40 +35,88 @@ registerShot('c02', { draw(g, t, info) {
   rainWall(g, t, 0.08); paper(g);
 }});
 
-// c03 — blanket burrito, cosy (slow push, rain shadows on the wall)
+// ---- Day-2 bedroom (cinematic pass): window rain-light, night falloff, the Doubt's arrival told in beats ----
+const NIGHT = '#151a3c', SHC = '#2a2432';
+const bedPhone = (g, x, y, t) => { box(g, x - 34, y - 8, 68, 12, '#2a2430', { r: 4, t, lw: 3 }); g.fillStyle = '#9fc8ff'; g.fillRect(x - 28, y - 7, 56, 5); glow(g, x, y - 6, 70, '#9fc8ff', 0.35); };
+// the Doubt's long arm/claw as a separate overlay (so it can rest ON the blanket): soft core stroke + inner lines + claw fingers
+function claw(g, S, Hd, R, t, o = {}) { const E2 = [lerp(S[0], Hd[0], 0.5) + (o.bend ?? R * 0.12), lerp(S[1], Hd[1], 0.5) - R * 0.22], aw = R * 0.064; const r = rng(boil(t) + 21);
+  g.save(); g.lineCap = 'round'; g.strokeStyle = alpha(SHC, 0.66); g.lineWidth = aw; g.beginPath(); g.moveTo(...S); g.quadraticCurveTo(...E2, ...Hd); g.stroke();
+  for (let i = 0; i < 4; i++) { const j = () => (r() - 0.5) * aw * 0.4; g.strokeStyle = alpha(DOUBT.ink, 0.35 + r() * 0.25); g.lineWidth = Math.max(1, aw * 0.14); g.beginPath(); g.moveTo(S[0] + j(), S[1] + j()); g.quadraticCurveTo(E2[0] + j(), E2[1] + j(), Hd[0] + j(), Hd[1] + j()); g.stroke(); }
+  const ang = Math.atan2(Hd[1] - E2[1], Hd[0] - E2[0]); g.strokeStyle = alpha(SHC, 0.8); g.lineWidth = R * 0.017;
+  for (let f = -2; f <= 2; f++) { const a = ang + f * 0.3 + (o.curl || 0) * 0.5, L = R * (0.17 + r() * 0.05) * (Math.abs(f) === 2 ? 0.7 : 1); g.beginPath(); g.moveTo(...Hd); g.quadraticCurveTo(Hd[0] + Math.cos(a) * L * 0.6, Hd[1] + Math.sin(a) * L * 0.6, Hd[0] + Math.cos(a + 0.5 + (o.curl || 0)) * L, Hd[1] + Math.sin(a + 0.5 + (o.curl || 0)) * L); g.stroke(); }
+  g.restore(); }
+// the Doubt with a lean/stretch about its feet (weight, anticipation) — o.lean radians, o.st stretch (+ taller/thinner)
+function doubtPose(g, x, y, R, t, o = {}) { g.save(); g.translate(x, y); g.rotate(o.lean || 0); g.scale(1 - (o.st || 0) * 0.12, 1 + (o.st || 0) * 0.12); g.translate(-x, -y); doubt(g, x, y, R, t, o); g.restore(); }
+const doubtHead = (x, y, R, lean = 0, pose = 'stand') => { const h = (pose === 'lurk' ? 1.52 : 1.74) * R; return [x + Math.sin(lean) * h, y - Math.cos(lean) * h]; };
+const chairFG = (g, t) => { const C = '#0d0a16'; g.fillStyle = C; g.beginPath(); g.moveTo(330, 1300); g.lineTo(350, 470); g.quadraticCurveTo(470, 420, 590, 470); g.lineTo(610, 1300); g.lineTo(568, 1300); g.lineTo(556, 520); g.quadraticCurveTo(470, 488, 384, 520); g.lineTo(372, 1300); g.closePath(); g.fill(); for (const sx of [430, 470, 510]) g.fillRect(sx - 9, 505, 18, 260); g.fillRect(360, 750, 220, 34); };
+const winLight = (g, t, a = 0.5) => windowLight(g, [190, 560], [700, 560], [90, 900], t, { a: a * 0.75, color: '#c4d6ff', mode: 'screen' });
+
+// c03 — establishing: the dark rainy room at 5 AM. Rain light crawls over the blanket; lightning briefly shows something in the corner.
 registerShot('c03', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.08, x0: -30, x1: 10 }); const T = TIMES.rain;
-  layer(g, c, 0.6, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); windowAt(g, 1300, 60, 520, 460, T, t, { rain: true }); });
-  rainWall(g, t, 0.12);
-  layer(g, c, 1, (g) => { box(g, -100, 640, 2200, 600, '#efe6da', { r: 30, t, seed: 5 }); box(g, 120, 470, 560, 230, '#fbf7f0', { r: 80, t, seed: 6 }); burrito(g, 360, 600, 2.1, t, { expr: 'happyClosed' }); });
-  emote(g, 'zzz', 430, 380, 1.4, t, 0.2); paper(g);
+  const c = shotCam(t, [[0, { x: -600, y: 10, z: 1.02 }], [info.dur, { x: -560, y: 30, z: 1.12 }, 'inOut']]);
+  const fl = Math.max(0, 1 - Math.abs(t - 1.45) / 0.09) + 0.55 * Math.max(0, 1 - Math.abs(t - 1.68) / 0.07);   // double lightning flicker
+  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: 'sleepy', headTilt: -0.35 + 0.06 * ease.inOut(prog(t, 1.9, 2.5)), phone: (g, x, y) => bedPhone(g, x, y, t),
+    behind: (g) => { if (fl > 0.02) doubtPose(g, -90, GY, 215, t, { eyes: 0, alpha: 0.9 * Math.min(1, fl), aura: 0.6 }); },
+    wallFx: (g) => { if (fl > 0.02) castShadow(g, (x) => doubt(x, -90, GY, 215, t, { eyes: 0 }), { anchor: [-90, GY], sx: 1.5, sy: 1.25, skewX: 0.35, a: 0.5 * fl }); } });
+  const [wx, wy] = toScreen(c, 330, 370), [px, py] = toScreen(c, 855, 700);
+  layer(g, c, 1, (g) => winLight(g, t, 0.45));
+  darkness(g, NIGHT, 0.72 * (1 - 0.8 * Math.min(1, fl)), [{ x: wx, y: wy + 120, r: 620, sy: 0.8, k: 0.75 }, { x: px, y: py, r: 260, k: 0.8 }]);
+  rainOnFace(g, t, { a: 0.18 });
+  blurLayer(g, 9, (g) => chairFG(g, t), { ...c, x: c.x * 1.35 - 560, z: c.z * 1.35 }, 1);   // foreground chair (out of focus) — parallax depth cue
+  if (fl > 0) veil(g, '#e8f0ff', 0.4 * fl);
+  emote(g, 'zzz', toScreen(c, 260, 520)[0], toScreen(c, 260, 520)[1], 1.0, t, 0.3);
+  paper(g);
 }});
 
-// c04 — the dark corner: two yellow eyes open
+// c04 — the camera drifts off his sleeping face, across the room, into the dark corner — then two eyes open.
 registerShot('c04', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.18, z1: 1.5, x0: -540, x1: -640, y0: 110, y1: 150, r: 0.035 });
-  room(g, t, c, { time: 'rain', notes: [], doubt: { x: -90, R: 215, eyes: ease.out(prog(t, 0.7, 1.3)), moodE: 'sly', look: [1, 0] } });
-  veil(g, '#0c0a18', 0.62);
-  const ex = E.W * 0.45, ey = E.H * 0.52; glow(g, ex, ey, 240, '#ffd54a', 0.12 * prog(t, 0.7, 1.4));
-  rainWall(g, t, 0.1); paper(g);
+  const c = shotCam(t, [[0, { x: 190 - 960, y: 600 - 540, z: 1.7 }], [0.45, { x: 190 - 960, y: 600 - 540, z: 1.7 }], [1.9, { x: -90 - 960, y: 600 - 540, z: 1.62 }], [2.05, { x: -90 - 960, y: 600 - 540, z: 1.62 }], [info.dur, { x: -90 - 960, y: 590 - 540, z: 1.8 }, 'out']]);
+  const lid = ease.out(prog(t, 2.0, 2.45)), on = prog(t, 1.95, 2.15);
+  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: 'sleepy', phone: (g, x, y) => bedPhone(g, x, y, t),
+    behind: (g) => doubtPose(g, -90, GY, 215, t, { eyes: on, lid: Math.max(0.08, lid), moodE: 'sly', look: [1, 0.1], aura: 0.5 + 0.4 * on, lean: 0.03 * Math.sin(t * 1.2), st: 0.03 * Math.sin(t * 1.7) }) });
+  const [ex, ey] = toScreen(c, -90, GY - 1.74 * 215), [wx, wy] = toScreen(c, 330, 370);
+  layer(g, c, 1, (g) => winLight(g, t, 0.35));
+  darkness(g, NIGHT, 0.8, [{ x: wx, y: wy + 150, r: 700, sy: 0.8, k: 0.6 }, { x: ex, y: ey, r: 380 * on, k: 0.55 * on }]);
+  lightPool(g, ex, ey, 300, '#ffd54a', 0.14 * on);
+  rainOnFace(g, t, { a: 0.22 });
+  blurLayer(g, 12, (g) => chairFG(g, t), { ...c, x: c.x * 2.0 + 1375, z: c.z * 1.3 }, 1);
+  paper(g);
 }});
 
-// c05 — the Doubt leans over the bed: "Bahar baarish hai... aaj rehne do."
+// c05 — it glides out of the corner, its shadow climbs the wall; leans over him, whispers, and tucks the blanket up to his chin.
 registerShot('c05', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.3, z1: 1.42, x0: -470, x1: -430, y0: 90, y1: 70 }); const sp = speaking(info.globalT, 'd04');
-  room(g, t, c, { time: 'rain', notes: [], heroAt: 'bed', expr: 'sleepy', doubt: { x: 60, y: 760, R: 230, moodE: sp ? 'sly' : 'smug', reach: [230 + Math.sin(t * 2) * 10, 600], look: [1, 0.3] } });
-  veil(g, '#0c0a18', 0.25);
-  if (sp) FX.rings(g, E.W * 0.36, E.H * 0.3, t, { color: '#ffd54a', a: 0.25, r0: 30, r1: 120 });
-  rainWall(g, t, 0.08); paper(g);
+  const sp = speaking(info.globalT, 'd04');
+  const mv = ease.inOut(prog(t, 0.15, 1.5)), dx = lerp(-90, -30, mv), bob = Math.sin(prog(t, 0.15, 1.5) * Math.PI * 3) * 8 * (mv > 0 && mv < 1 ? 1 : 0);
+  const lean = lerp(0, 0.32, ease.inOut(prog(t, 1.2, 2.4))) + 0.02 * Math.sin(t * 1.3), R = 230;
+  const tuck = ease.inOut(prog(t, 2.9, 3.9)), [hx, hy] = doubtHead(dx, GY, R, lean);
+  const c = shotCam(t, [[0, { x: 120 - 960, y: 560 - 540, z: 1.28 }], [1.5, { x: 100 - 960, y: 560 - 540, z: 1.3 }], [3.0, { x: 150 - 960, y: 575 - 540, z: 1.7 }], [info.dur, { x: 165 - 960, y: 580 - 540, z: 1.78 }, 'out']]);
+  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: tuck > 0.6 ? 'happyClosed' : 'sleepy', tuck, headTilt: -0.35 - 0.08 * tuck, phone: (g, x, y) => bedPhone(g, x, y, t),
+    behind: (g) => doubtPose(g, dx, GY + bob, R, t, { eyes: 1, moodE: sp ? 'sly' : 'smug', look: [1, 0.6], aura: 0.8, lean, st: 0.05 * Math.sin(prog(t, 0.15, 1.5) * Math.PI * 3), pose: mv < 1 ? 'lurk' : 'stand' }),
+    wallFx: (g) => castShadow(g, (x) => doubtPose(x, dx, GY, R, t, { eyes: 0, lean }), { anchor: [dx, GY], sx: 1.55, sy: 1.3, skewX: -0.45, dx: -40, a: 0.42 }),
+    extra: (g) => { const S = [hx + 24, hy + R * 0.32], tip = [lerp(330, 300, tuck), lerp(556, 574, tuck) + Math.sin(t * 1.6) * 4]; if (t > 2.2) claw(g, S, [lerp(S[0] + 40, tip[0], ease.out(prog(t, 2.2, 2.9))), lerp(S[1] + 40, tip[1], ease.out(prog(t, 2.2, 2.9)))], R, t, { curl: tuck * 0.6 });
+      if (sp) for (let i = 0; i < 9; i++) { const ph = (t * 0.7 + i / 9) % 1, px = lerp(hx + 30, 205, ph) + Math.sin(ph * 9 + t * 2) * 16, py = lerp(hy + 20, 600, ph) + Math.cos(ph * 7) * 12, rr = 10 + 14 * ph; const gr = g.createRadialGradient(px, py, 0, px, py, rr); gr.addColorStop(0, alpha(SHC, 0.35 * Math.sin(ph * Math.PI))); gr.addColorStop(1, alpha(SHC, 0)); g.fillStyle = gr; g.beginPath(); g.arc(px, py, rr, 0, 7); g.fill(); } } });
+  const [ex, ey] = toScreen(c, hx, hy), [wx, wy] = toScreen(c, 330, 370), [px, py] = toScreen(c, 855, 700);
+  layer(g, c, 1, (g) => winLight(g, t, 0.35));
+  darkness(g, NIGHT, 0.7, [{ x: wx, y: wy + 160, r: 700, sy: 0.8, k: 0.6 }, { x: ex, y: ey, r: 420, k: 0.5 }, { x: px, y: py, r: 300, k: 0.7 }]);
+  lightPool(g, ex, ey, 360, '#ffd54a', 0.12);
+  rainOnFace(g, t, { a: 0.2 });
+  paper(g);
 }});
 
-// c06 — close-up: sleepy mumble "Bas paanch minute aur..."
+// c06 — close on his face: "Bas paanch minute aur..." — the yellow eye-glow on his cheek, a claw resting on the blanket, he snuggles deeper.
 registerShot('c06', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.16, y0: 0, y1: 25, r: 0.02 }); const tk = talkFor(info.globalT, 'd05');
-  layer(g, c, 0.7, (g) => { g.fillStyle = '#fbf7f0'; g.fillRect(-300, -300, 2600, 1800); box(g, -100, -100, 2200, 520, '#e9e1d4', { r: 120, t, seed: 7 }); });
-  layer(g, c, 1, (g) => { head(g, 900, 470, 260, { t, expr: 'sleepy', talk: tk * 0.6, tilt: -0.3, blink: true }); shape(g, [[-200, 640], [600, 600], [1300, 640], [2200, 600], [2200, 1300], [-200, 1300]], { fill: '#6f7bc9', t, seed: 8, lw: 7 }); stroke(g, [[500, 700], [560, 1000]], alpha(LINE, 0.35), 5, { t }); });
-  hand(g, 'z', 1350 + Math.sin(t * 2) * 10, 260 - t * 30, { size: 70, color: alpha('#6f7bc9', 0.8), t }); hand(g, 'z', 1430, 180 - t * 30, { size: 50, color: alpha('#6f7bc9', 0.6), t });
-  veil(g, '#1a1a3a', 0.12); rainWall(g, t, 0.06); paper(g);
+  const tk = talkFor(info.globalT, 'd05'), sn = ease.inOut(prog(t, 1.7, 2.4));
+  const c = shotCam(t, [[0, { x: 0, y: 10, z: 1.0, r: 0.02 }], [1.8, { x: -10, y: 26, z: 1.12, r: 0.02 }], [info.dur, { x: -14, y: 30, z: 1.14, r: 0.02 }]]);
+  layer(g, c, 0.7, (g) => { g.fillStyle = '#dcd3e6'; g.fillRect(-300, -300, 2600, 1800); texture(g, -300, -300, 2600, 1800, 0.35); box(g, -100, -100, 2200, 520, '#e9e1d4', { r: 120, t, seed: 7 }); texture(g, -100, -100, 2200, 520, 0.3); });
+  layer(g, c, 1, (g) => { head(g, 900, 470 + sn * 18 + Math.sin(t * 1.6 - 0.6) * 3, 260, { t, expr: t < 0.35 ? 'tired' : 'sleepy', talk: tk * 0.6, tilt: -0.3 - 0.06 * sn, blink: t >= 0.35 });
+    const br = Math.sin(t * 1.6) * 6, top = lerp(640, 600, sn);
+    shape(g, [[-200, top + 10 + br], [600, top - 30 + br], [1300, top + 10 + br], [2200, top - 20 + br], [2200, 1300], [-200, 1300]], { fill: '#6f7bc9', t, seed: 8, lw: 7 }); texture(g, -200, top - 40, 2400, 800, 0.25);
+    stroke(g, [[500, top + 60], [560, top + 360]], alpha(LINE, 0.35), 5, { t }); stroke(g, [[1200, top + 50], [1260, top + 340]], alpha(LINE, 0.3), 5, { t }); });
+  blurLayer(g, 10, (g) => claw(g, [-200, 1300], [380 + Math.sin(t * 1.2) * 8, 720], 900, t, { bend: 160, curl: 0.3 }), { ...c, z: c.z * 1.1 }, 1);   // foreground claw (out of focus)
+  lightPool(g, 260, 420, 700, '#ffd54a', 0.16 + 0.04 * Math.sin(t * 2));   // the Doubt's eye-glow on his cheek
+  darkness(g, NIGHT, 0.62, [{ x: 960, y: 470, r: 700, sy: 0.75, k: 0.75 }]);
+  rainOnFace(g, t, { a: 0.35 });
+  paper(g);
 }});
 
 // c07 — a scribble tendril crosses out "5 AM GYM" and writes "KAL SE PAKKA"
