@@ -6,41 +6,64 @@ import { room, deskFront, terrace, burrito, phoneObj, bigClock, TIMES, GY, windo
 import { talkFor, insertArm, partial, birds, speedLines, dustPuff, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
 import { HERO, PAL } from '../cast.js';
+import { shotCam, toScreen, darkness, lightPool, castShadow, texture } from '../lib/cine.js';
 
-// a01 — establishing: night bedroom, hero writing at the desk (back view), slow push toward the desk
+// ---- the night before (cinematic pass): warm lamp vs. purple night, the camera moves in on the work ----
+const NIGHTP = '#140f2e';
+const bokeh = (g, t, c, n = 9, y = 40, a = 0.22) => layer(g, c, 1.6, (g) => { for (let i = 0; i < n; i++) { const x = -200 + i * 290 + Math.sin(i * 2.3) * 60, yy = y + Math.sin(i * 1.7) * 30, tw = 0.8 + 0.2 * Math.sin(t * 2 + i); lightPool(g, x, yy, 70 + (i % 3) * 18, '#ffcf7a', a * tw); } });
+const DESK_A = { l: [0.5, 1.2], r: [0.5, 1.2] }, DESK_THINK = { l: [0.5, 1.2], r: [0.28, 2.0] };
+
+// a01 — wide establishing at 11:48 PM, then a slow push into the lamp-lit desk where he is writing (pauses to think, writes again)
 registerShot('a01', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.16, x0: -40, x1: 210, y0: 10, y1: -30 });
-  room(g, t, c, { time: 'night', heroAt: 'desk', notes: [] });
-  FX.dust(g, t, { count: 40, color: '#ffe7b8', a: 0.3 });
+  const c = shotCam(t, [[0, { x: -60, y: 0, z: 1.0 }], [0.6, { x: -50, y: 0, z: 1.0 }], [info.dur, { x: 1330 - 960, y: 600 - 540, z: 1.55 }, 'inOut']]);
+  const writing = t < 1.9 || t > 2.9, wr = writing ? Math.sin(t * 9) * 0.08 : 0;
+  const base = t < 2.4 ? armsTo(t, 1.9, DESK_A, DESK_THINK) : armsTo(t, 2.9, DESK_THINK, DESK_A);
+  const arms = { ...base, l: [base.l[0], base.l[1] + wr], r: [base.r[0], base.r[1] - wr] }, tilt = 0.12 * ease.inOut(prog(t, 1.9, 2.3)) * (1 - ease.inOut(prog(t, 2.7, 3.0)));
+  const heroOpts = { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms, tilt, t };
+  room(g, t, c, { time: 'night', cine: true, heroAt: 'desk', notes: [], deskArms: arms, deskTilt: tilt,
+    wallFx: (g) => castShadow(g, (x) => person(x, heroOpts), { anchor: [1330, 820], sx: 1.3, sy: 1.15, skewX: -0.28, dx: -150, dy: -30, a: 0.38 }) });
+  const [lx, ly] = toScreen(c, 1470, 560), [wx, wy] = toScreen(c, 330, 370), [fx, fy] = toScreen(c, 960, 100, 0.98);
+  darkness(g, NIGHTP, 0.66, [{ x: lx, y: ly, r: 640 * c.z, sy: 0.85, k: 0.95 }, { x: wx, y: wy, r: 340 * c.z, k: 0.45 }, { x: fx, y: fy, r: 1500, sy: 0.12, k: 0.35 }]);
+  lightPool(g, lx, ly, 420 * c.z, '#ffcf7a', 0.2);
+  bokeh(g, t, c);
+  FX.dust(g, t, { count: 26, color: '#ffe7b8', a: 0.25 });
   dayLabel(g, t, '11:48', 'RAAT', { at: 0.5, size: 78, color: '#f6a24a' });
   paper(g);
 }});
 
-// a02 — insert: hand slaps two sticky notes onto the wall
+// a02 — insert: his hand presses two sticky notes onto the wall; shadows close in at each press; the camera travels note to note
 registerShot('a02', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.04, z1: 1.1, x0: -20, x1: 30 }); const T = TIMES.night;
-  layer(g, c, 0.8, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1700); for (let i = 0; i < 14; i++) stroke(g, [[i * 150 + 40, -100], [i * 150 + 52, 1200]], alpha('#000', 0.05), 3, { t }); glow(g, 1500, 900, 700, '#ffd58a', 0.25); });
+  const c = shotCam(t, [[0, { x: -250, y: 0, z: 1.12 }], [0.75, { x: -240, y: 0, z: 1.12 }], [1.3, { x: 225, y: -10, z: 1.14 }], [info.dur, { x: 240, y: -10, z: 1.2 }, 'out']]); const T = TIMES.night;
   const n1 = ease.outBack(prog(t, 0.35, 0.6)), n2 = ease.outBack(prog(t, 1.35, 1.6));
+  const hx = key(t, [[0, 900], [0.25, 790], [0.35, 760], [0.9, 860], [1.25, 1190], [1.35, 1210], [1.9, 1300], [2.6, 1500]]), hy = key(t, [[0, 1300], [0.25, 600], [0.35, 560], [0.9, 760], [1.25, 540], [1.35, 520], [1.9, 800], [2.6, 1400]]);
+  const lift = clamp(Math.min(Math.abs(t - 0.38), Math.abs(t - 1.38)) / 0.35);   // 0 = pressing on the wall
+  const notes = (g) => { if (n1 > 0) { g.save(); g.translate(720, 500); g.scale(n1, n1); sticky(g, 0, 0, 330, '5 AM\nGYM', { t, rot: -0.07 + 0.04 * Math.sin(prog(t, 0.35, 1.2) * 12) * (1 - prog(t, 0.35, 1.2)), size: 74 }); g.restore(); }
+    if (n2 > 0) { g.save(); g.translate(1190, 470); g.scale(n2, n2); sticky(g, 0, 0, 330, 'PADHAI', { t, rot: 0.06, color: PAL.stickyPink, size: 74 }); g.restore(); } };
+  const arm = (g) => insertArm(g, 1500, 1400, hx, hy, t, { w: 150, bend: -80, pose: lift < 0.3 ? 'spread' : 'open' });
+  layer(g, c, 0.8, (g) => { g.fillStyle = T.wall; g.fillRect(-500, -300, 3000, 1800); texture(g, -500, -300, 3000, 1800, 0.34); for (let i = 0; i < 14; i++) stroke(g, [[i * 150 + 40, -100], [i * 150 + 52, 1200]], alpha('#000', 0.05), 3, { t }); });
   layer(g, c, 1, (g) => {
-    if (n1 > 0) { g.save(); g.translate(720, 500); g.scale(n1, n1); sticky(g, 0, 0, 330, '5 AM\nGYM', { t, rot: -0.07 + 0.04 * Math.sin(prog(t, 0.35, 1.2) * 12) * (1 - prog(t, 0.35, 1.2)), size: 74 }); g.restore(); }
-    if (n2 > 0) { g.save(); g.translate(1190, 470); g.scale(n2, n2); sticky(g, 0, 0, 330, 'PADHAI', { t, rot: 0.06, color: PAL.stickyPink, size: 74 }); g.restore(); }
-    // the hand: reaches note 1, pulls back, reaches note 2
-    const hx = key(t, [[0, 900], [0.35, 760], [0.9, 860], [1.35, 1210], [1.9, 1300], [2.6, 1500]]), hy = key(t, [[0, 1300], [0.35, 560], [0.9, 760], [1.35, 520], [1.9, 800], [2.6, 1400]]);
-    insertArm(g, 1500, 1400, hx, hy, t, { w: 150, bend: -80 });
+    castShadow(g, notes, { dx: -16, dy: -20, a: 0.4 });
+    notes(g);
+    castShadow(g, arm, { dx: -24 - lift * 60, dy: -30 - lift * 70, a: 0.22 + 0.08 * lift });
+    arm(g);
   });
-  blurLayer(g, 10, (g) => { shape(g, [[1600, 760], [1820, 700], [1900, 880], [1700, 960]], { fill: '#f2c25a', t }); glow(g, 1720, 900, 300, '#ffd58a', 0.5); }, c, 1.6);
+  const [lx, ly] = toScreen(c, 1780, 1000); darkness(g, NIGHTP, 0.6, [{ x: lx, y: ly, r: 1300, sy: 0.8, k: 0.95 }]); lightPool(g, lx, ly, 900, '#ffcf7a', 0.25);
   paper(g);
 }});
 
-// a03 — medium (front): leans back, determined smile — "Kal se... sab badlega."
+// a03 — medium (front): eyes down on the plan, then up — "Kal se... sab badlega." — the camera punches in on the fist pump
 registerShot('a03', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.12, y0: 40, y1: -10, x0: 20, x1: -20 });
   const tk = talkFor(info.globalT, 'd01');
   const tf = (E.words.find(w => w.lid === 'd01' && w.word.startsWith('badlega'))?.start ?? 1e9) - (info.globalT - t);
   const arms = armsTo(t, tf - 0.1, ARMS.front, { l: [0.35, 1.5], r: [0.6, 2.6], lh: 'open', rh: 'fist' }, 0.28);   // fist pump on 'badlega'
-  deskFront(g, t, c, { time: 'night', expr: tk > 0 ? 'determined' : (t > 2.2 ? 'smile' : 'determined'), talk: tk, arms, blink: blinkAt(t, 3.2, 1.1), lampOn: true,
+  const c = shotCam(t, [[0, { x: 30, y: 60, z: 1.4 }], [Math.max(0.5, tf - 0.08), { x: 10, y: 70, z: 1.52 }], [tf + 0.22, { x: 20, y: 60, z: 1.72 }, 'out'], [info.dur + 0.5, { x: 22, y: 58, z: 1.75 }]]);
+  const down = t < 0.45, look = down ? [0.25, 0.9] : [0, 0.05];
+  deskFront(g, t, c, { time: 'night', cine: true, bgBlur: 3, expr: down ? 'neutral' : tk > 0 ? 'determined' : (t > tf + 0.6 ? 'smile' : 'determined'), talk: tk, look, arms, blink: blinkAt(t, 3.2, 1.1) || (t > 0.42 && t < 0.5), lampOn: true,
     front: (g) => { box(g, 1180, 790, 300, 120, '#ece6dc', { r: 6, t, seed: 3 }); stroke(g, [[1200, 830], [1440, 828]], alpha(LINE, 0.5), 3, { t }); stroke(g, [[1200, 860], [1380, 858]], alpha(LINE, 0.5), 3, { t }); } });
-  FX.dust(g, t, { count: 30, color: '#ffe7b8', a: 0.3 });
+  const [fx, fy] = toScreen(c, 960, 640), [lx, ly] = toScreen(c, 1440, 730);
+  darkness(g, NIGHTP, 0.58, [{ x: fx, y: fy, r: 620 * c.z, sy: 0.9, k: 0.75 }, { x: lx, y: ly, r: 520 * c.z, k: 0.95 }]);
+  lightPool(g, (fx + lx) / 2, fy, 360 * c.z, '#ffcf7a', 0.16);   // warm key on the lamp side of his face
+  FX.dust(g, t, { count: 24, color: '#ffe7b8', a: 0.25 });
   paper(g);
 }});
 

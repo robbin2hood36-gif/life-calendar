@@ -7,29 +7,39 @@ import { insertArm, partial, sparkles, dustPuff, birds } from '../lib/common.js'
 import { street, park, runner, SY } from '../lib/outdoor.js';
 import { emote, pow, streaks } from '../lib/comic.js';
 import { HERO, FRIEND, PAL } from '../cast.js';
+import { shotCam, toScreen, darkness, lightPool, castShadow, texture } from '../lib/cine.js';
 
 // ---- top-down desk insert: notebook + a hand writing line by line; the camera follows the pen
 function deskWrite(g, t, info, o) {
-  const L = o.lines; let pen = [L[0].x, L[0].y], active = false;
-  // where is the pen right now?
-  for (const l of L) { const k = prog(t, l.t0, l.t0 + l.d); if (k > 0 && k < 1) { pen = [l.x + l.w * k, l.y + Math.sin(t * 38) * 8]; active = true; } else if (k >= 1) pen = [l.x + l.w + 20, l.y + 10]; }
+  const L = o.lines;
+  // pen path: writing loops along each line, then an eased lift-and-travel to the next line (no teleports)
+  const penAt = (tt) => { let p = [L[0].x - 60, L[0].y + 60], lift = 1;
+    for (let i = 0; i < L.length; i++) { const l = L[i], k = prog(tt, l.t0, l.t0 + l.d);
+      if (tt < l.t0) { const pe = i ? [L[i - 1].x + L[i - 1].w + 20, L[i - 1].y + 10] : [l.x - 60, l.y + 60], st = i ? L[i - 1].t0 + L[i - 1].d : 0, e = ease.inOut(prog(tt, st, l.t0));
+        p = [lerp(pe[0], l.x, e), lerp(pe[1], l.y, e) - Math.sin(e * Math.PI) * 40]; lift = 1; break; }
+      if (k < 1) { p = [l.x + l.w * k + Math.sin(tt * 16 + 1) * 6, l.y + Math.sin(tt * 16) * 9]; lift = 0; break; }
+      p = [l.x + l.w + 20, l.y + 10]; lift = 1; }
+    return [p, lift]; };
+  const [pen, lift] = penAt(t); let fx = 0, fy = 0; for (let k = 0; k < 5; k++) { const [q] = penAt(t - k * 0.08); fx += q[0] / 5; fy += q[1] / 5; }   // camera follows a smoothed pen
   const base = cam(t, info.dur, o.cam || { z0: 1.12, z1: 1.32 });
-  const c = { ...base, x: lerp(0, pen[0] - 960, 0.45), y: lerp(0, pen[1] - 540, 0.4) + base.y };
+  const c = { ...base, x: lerp(0, fx - 960, 0.45), y: lerp(0, fy - 540, 0.4) + base.y };
+  const armPen = (g) => { const hx = pen[0] + 120, hy = pen[1] + 120 - lift * 24;
+    insertArm(g, 1900, 1400, hx, hy, t, { w: 104, bend: 70, pose: 'grip', side: 1 });
+    tube(g, [[pen[0], pen[1] - lift * 14], [pen[0] + 190, pen[1] + 110 - lift * 14]], 16, o.penC || '#3a6ea5', { t, seed: 70, lw: 4 }); shape(g, [[pen[0] - 4, pen[1] - 2 - lift * 14], [pen[0] + 22, pen[1] + 4 - lift * 14], [pen[0] + 14, pen[1] + 16 - lift * 14]], { fill: '#e9e1d2', t, lw: 3 }); };
   layer(g, c, 1, (g) => {
-    g.fillStyle = o.wood || '#8a5a3c'; g.fillRect(-500, -500, 2900, 2100); for (let i = 0; i < 16; i++) stroke(g, [[-400, i * 120 - 200], [2400, i * 120 - 180]], alpha('#4a2c18', 0.22), 3, { t });
-    box(g, 280, 90, 1360, 940, '#2c4a7a', { r: 18, t, seed: 5, lw: 6 }); box(g, 310, 110, 640, 900, PAL.paper, { r: 6, t, seed: 6 }); box(g, 970, 110, 640, 900, PAL.paper, { r: 6, t, seed: 7 });
+    g.fillStyle = o.wood || '#8a5a3c'; g.fillRect(-500, -500, 2900, 2100); for (let i = 0; i < 16; i++) stroke(g, [[-400, i * 120 - 200], [2400, i * 120 - 180]], alpha('#4a2c18', 0.22), 3, { t }); texture(g, -500, -500, 2900, 2100, 0.35);
+    castShadow(g, (x) => { x.fillStyle = '#000'; x.fillRect(280, 90, 1360, 940); }, { dx: 14, dy: 18, a: 0.35, res: 0.15 });   // notebook sits on the desk
+    box(g, 280, 90, 1360, 940, '#2c4a7a', { r: 18, t, seed: 5, lw: 6 }); box(g, 310, 110, 640, 900, PAL.paper, { r: 6, t, seed: 6 }); box(g, 970, 110, 640, 900, PAL.paper, { r: 6, t, seed: 7 }); texture(g, 310, 110, 1300, 900, 0.22);
     for (let y = 190; y < 990; y += 58) { stroke(g, [[320, y], [940, y]], alpha(PAL.paperLine, 0.8), 2, { t, amp: 0.3 }); stroke(g, [[980, y], [1600, y]], alpha(PAL.paperLine, 0.8), 2, { t, amp: 0.3 }); }
     stroke(g, [[392, 120], [392, 1000]], alpha('#e58a8a', 0.6), 2.5, { t });
     o.left?.(g, t);
     for (const l of L) { const k = prog(t, l.t0, l.t0 + l.d); if (k <= 0) continue; g.save(); g.beginPath(); g.rect(l.x - 20, l.y - 80, l.w * k + 30, 160); g.clip(); hand(g, l.s, l.x, l.y, { size: l.size || 70, color: l.col || '#2a3a6a', align: 'left', rot: l.rot || 0 }); g.restore();
       if (l.under) partial(g, [[l.x, l.y + 44], [l.x + l.w, l.y + 40]], prog(t, l.t0 + l.d, l.t0 + l.d + 0.3), l.col || '#d64a33', 8, { t }); }
     o.props?.(g, t);
-    // arm from the bottom right, then the pen on top of the fingers (tip on the paper)
-    const hx = pen[0] + 120, hy = pen[1] + 120 - (active ? 0 : 30);
-    insertArm(g, 1900, 1400, hx, hy, t, { w: 104, bend: 70, pose: 'grip', side: 1 });
-    tube(g, [[pen[0], pen[1]], [pen[0] + 190, pen[1] + 110]], 16, o.penC || '#3a6ea5', { t, seed: 70, lw: 4 }); shape(g, [[pen[0] - 4, pen[1] - 2], [pen[0] + 22, pen[1] + 4], [pen[0] + 14, pen[1] + 16]], { fill: '#e9e1d2', t, lw: 3 });
+    castShadow(g, armPen, { dx: 34 + lift * 16, dy: 40 + lift * 20, a: 0.32 });   // soft shadow of hand + pen (lamp is top-left)
+    armPen(g);
   });
-  if (o.lamp) { glow(g, 420, 140, 900, '#ffd58a', 0.45); g.fillStyle = linGrad(g, 0, 0, E.W, E.H, [alpha('#000', 0), alpha('#0a0818', 0.45)]); g.fillRect(0, 0, E.W, E.H); }
+  if (o.lamp) { const [lx, ly] = toScreen(c, 640, 260); darkness(g, '#1c1236', 0.62, [{ x: lx, y: ly, r: 1100, sy: 0.75, k: 0.95 }]); lightPool(g, lx, ly, 900, '#ffcf7a', 0.28); }
   if (o.light) glow(g, 1500, 100, 900, '#fff1c0', 0.35);
 }
 

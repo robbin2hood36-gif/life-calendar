@@ -111,7 +111,7 @@ export function room(g, t, cm, o = {}) {
     // hero
     const H = o.heroAt || 'none';
     if (H === 'desk') { box(g, 1240, 545, 190, 110, '#4a4a5a', { r: 8, t, seed: 113 }); glow(g, 1335, 600, 160, '#a8c8ff', 0.18);
-      const wr = Math.sin(t * 9) * 0.08; person(g, { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms: { l: [0.5, 1.2 + wr], r: [0.5, 1.2 - wr] }, t, who: HERO });
+      const wr = Math.sin(t * 9) * 0.08 * (o.deskWrite ?? 1); person(g, { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms: o.deskArms || { l: [0.5, 1.2 + wr], r: [0.5, 1.2 - wr] }, tilt: o.deskTilt || 0, lean: o.deskLean || 0, t, who: HERO });
       box(g, 1250, 700, 170, 120, '#5a3e2c', { r: 10, t, seed: 114 }); box(g, 1262, 810, 18, GY - 810, '#4a3222', { r: 3, t }); box(g, 1392, 810, 18, GY - 810, '#4a3222', { r: 3, t }); }
     if (H === 'stand') person(g, { x: o.heroX ?? 960, y: GY + 20, s: o.heroS ?? 1.05, t, expr: o.expr || 'neutral', arms: o.arms || ARMS.down, look: o.look, talk: o.talk || 0, blink: o.blink, thumb: o.thumb });
     if (H === 'bed') burrito(g, 170, 640, 1, t, { expr: o.expr || 'sleepy', blink: o.blink, phone: o.bedPhone, tuck: o.tuck, tilt: o.headTilt, talk: o.talk });
@@ -136,8 +136,8 @@ export function burrito(g, x, y, s, t, o = {}) {
 // front desk view (medium): hero behind the desk facing camera, laptop/book in front
 export function deskFront(g, t, cm, o = {}) {
   const T = TIMES[o.time || 'night'];
-  layer(g, cm, 0.6, (g) => {
-    g.fillStyle = T.wall; g.fillRect(-600, -400, 3200, 1900); wallTexture(g, -600, 2600, -100, 1100, T.wall, 5);
+  (o.bgBlur ? (fn) => blurLayer(g, o.bgBlur, fn, cm, 0.6) : (fn) => layer(g, cm, 0.6, fn))((g) => {
+    g.fillStyle = T.wall; g.fillRect(-600, -400, 3200, 1900); wallTexture(g, -600, 2600, -100, 1100, T.wall, 5); if (o.cine) texture(g, -600, -400, 3200, 1900, 0.3);
     if (T.fairy) fairyLights(g, t, -300, 2300, 70, 1);
     if (o.window !== false) windowAt(g, 1360, 160, 340, 330, T, t, { rain: o.time === 'rain' });
     poster(g, 230, 170, 160, 200, t, '#e0703a');
