@@ -13,12 +13,9 @@ html,body{margin:0;width:1080px;height:1920px;background:transparent;font-family
 .card{position:absolute;left:90px;top:700px;width:900px;height:520px;border-radius:36px;background:rgba(10,10,22,.88);border:4px solid rgba(255,212,126,.75);box-shadow:0 20px 60px rgba(0,0,0,.6);text-align:center}
 .l1{margin-top:70px;color:#fff6e6;font-size:64px}.l2{margin-top:18px;color:#ffd47e;font-size:96px;text-shadow:0 0 30px rgba(255,190,90,.55)}
 .btn{display:inline-block;margin-top:40px;padding:16px 46px;border-radius:50px;background:#3a8ad6;color:#fff;font-size:52px}`;
-const shots = [
-  ['pill1', `<div class="pill">PART 1/3</div>`], ['pill2', `<div class="pill">PART 2/3</div>`], ['pill3', `<div class="pill">PART 3/3</div>`],
-  ['end1', `<div class="dim"></div><div class="card"><div class="l1">AAGE KYA HUA?</div><div class="l2">PART 2/3 DEKHO</div><div class="btn">+ FOLLOW KARO</div></div>`],
-  ['endc', `<div class="dim"></div><div class="card"><div class="l1">POORI KAHANI DEKHO</div><div class="l2">PART 1 SE</div><div class="btn">+ FOLLOW KARO</div></div>`],
-  ['end2', `<div class="dim"></div><div class="card"><div class="l1">AAGE KYA HUA?</div><div class="l2">PART 3/3 DEKHO</div><div class="btn">+ FOLLOW KARO</div></div>`],
-];
+const N = +(process.argv[3] || 3), card = (l1, l2) => `<div class="dim"></div><div class="card"><div class="l1">${l1}</div><div class="l2">${l2}</div><div class="btn">+ FOLLOW KARO</div></div>`;
+const shots = [];   // pill1..N "PART n/N" and end1..N-1 "PART n+1/N DEKHO"
+for (let n = 1; n <= N; n++) { shots.push([`pill${n}`, `<div class="pill">PART ${n}/${N}</div>`]); if (n < N) shots.push([`end${n}`, card('AAGE KYA HUA?', `PART ${n + 1}/${N} DEKHO`)]); }
 const b = await chromium.launch({ ...(require('fs').existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {}), args: ['--allow-file-access-from-files'] }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 for (const [name, html] of shots) { await p.setContent(`<!doctype html><style>${css}</style>${html}`); await p.evaluate(async () => { await document.fonts.load('900 40px N'); await document.fonts.ready; }); await p.waitForTimeout(150); await p.screenshot({ path: `${OUT}/${name}.png`, omitBackground: true }); }
 await b.close(); console.log('overlays ok');

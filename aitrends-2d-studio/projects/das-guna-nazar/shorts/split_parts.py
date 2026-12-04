@@ -1,5 +1,5 @@
 """Usage: python3 projects/das-guna-nazar/shorts/split_parts.py  (after audio/mix.py wrote out/Das_Guna_Nazar.mp4)
-Cut the full 9:16 master into three <3-min Shorts/Reels parts at story breaks (narration untouched):
+Cut the full 9:16 master into four <3-min Shorts/Reels parts at story breaks (narration untouched):
 0.25 s lead-in freeze, PART n/3 pill, and a 2.2 s 'next part' end card with a stinger on parts 1-2."""
 import os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -11,14 +11,16 @@ from dsp import SR, write_wav
 P = os.path.normpath(os.path.join(HERE, '..'))
 SRC, PARTS = f'{P}/out/Das_Guna_Nazar.mp4', f'{P}/build/parts'
 os.makedirs(PARTS, exist_ok=True)
-subprocess.run(['node', os.path.join(HERE, 'overlays.mjs'), PARTS], check=True)
 import json
 SH = json.load(open(f'{P}/story/shots.json', encoding='utf-8')); IDX = {x['id']: x for x in SH['shots']}
 def brk(sid):  # cut in the pause before shot sid: previous part ends a hair earlier, the next one starts on sid
     s0 = IDX[sid]['start']; return s0 - 0.08, s0
-c1, c2 = brk('h01'), brk('k16')     # "National trials. Agle hafte." | "Lekin asli problem..."   and   "...hi problem hai." | "Phone bajta hai."
-CUTS = [(0.0, c1[0]), (c1[1], c2[0]), (c2[1], SH['duration'])]
-BLACK = {i + 2: IDX[sid]['start'] + IDX[sid]['in'].get('dur', 0.5) / 2 for i, sid in enumerate(['h01', 'k16']) if IDX[sid]['in']['type'] in ('dip', 'dipWhite')}   # dips: hide the out-going shot's last frames
+# story breaks (each in a pause):  1 | "Lekin asli problem..."   2 | "Dussehra. Shaam ke..."   3 | "Tum use utha lete ho."   4
+BREAKS = ['h01', 'k01', 'k33']; N = len(BREAKS) + 1
+cs = [brk(sid) for sid in BREAKS]
+CUTS = [(0.0, cs[0][0])] + [(cs[k][1], cs[k + 1][0]) for k in range(len(cs) - 1)] + [(cs[-1][1], SH['duration'])]
+BLACK = {i + 2: IDX[sid]['start'] + IDX[sid]['in'].get('dur', 0.5) / 2 for i, sid in enumerate(BREAKS) if IDX[sid]['in']['type'] in ('dip', 'dipWhite')}   # dips: hide the out-going shot's last frames
+subprocess.run(['node', os.path.join(HERE, 'overlays.mjs'), PARTS, str(N)], check=True)
 for i, (a, b) in enumerate(CUTS, 1): assert b - a + 2.5 < 180, f'part {i} is {b - a:.1f}s: over the 3-min Shorts/Reels limit'
 LEAD, END = 0.25, 2.2
 st = SFX.make('stinger', dur=3.0, seed=16)[: int(END * SR)]
@@ -26,7 +28,7 @@ st = st / (np.abs(st).max() + 1e-9) * 0.5; f = int(0.6 * SR); st[-f:] *= np.lins
 write_wav(f'{PARTS}/stinger.wav', st)
 for i, (a, b) in enumerate(CUTS, 1):
     dur, last = b - a, i == len(CUTS)
-    out = f'{P}/out/Das_Guna_Nazar_Part{i}_of_3.mp4'
+    out = f'{P}/out/Das_Guna_Nazar_Part{i}_of_{N}.mp4'
     cmd = ['ffmpeg', '-y', '-v', 'error', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-loop', '1', '-i', f'{PARTS}/pill{i}.png']
     if not last: cmd += ['-loop', '1', '-i', f'{PARTS}/end{i}.png', '-i', f'{PARTS}/stinger.wav']
     lead = 0 if i == 1 else LEAD
