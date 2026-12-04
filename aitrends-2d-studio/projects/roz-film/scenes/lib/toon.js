@@ -51,7 +51,7 @@ export function face(g, x, y, r, o = {}) {
   const closed = blink || expr === 'sleepy' || expr === 'happyClosed';
   // brows
   const bw = 6 * k; const brow = (sx, tilt, dy = 0) => stroke(g, [[x + sx * ex - 11 * k, y - 26 * k + dy - tilt * sx * 5 * k], [x + sx * ex + 11 * k, y - 26 * k + dy + tilt * sx * 5 * k]].map(([a, b]) => [a, b]), who.brow || LINE, bw, { t, amp: 0.4 });
-  const T = { determined: 1, angry: 1.4, sad: -1, worried: -1.1, tired: -0.6, cry: -1.2 }[expr] ?? 0; brow(-1, T * (1), expr === 'surprised' ? -8 * k : 0); brow(1, T * (1), expr === 'surprised' ? -8 * k : 0);
+  const T = { determined: 1, angry: 1.4, grit: 1.5, sad: -1, worried: -1.1, tired: -0.6, cry: -1.2 }[expr] ?? 0; brow(-1, -T, expr === 'surprised' ? -8 * k : 0); brow(1, -T, expr === 'surprised' ? -8 * k : 0);   // T > 0: inner ends down (angry / determined); T < 0: inner ends up (sad / worried)
   // eyes
   for (const sx of [-1, 1]) {
     const cx = x + sx * ex + lx, cy = y + ey + ly;
@@ -78,6 +78,8 @@ export function face(g, x, y, r, o = {}) {
     tired: () => stroke(g, [[x - 9 * k, my + 3 * k], [x + 9 * k, my + 2 * k]], LINE, 3.5 * k, { t, amp: 0.4 }),
     surprised: () => ell(g, x, my + 2 * k, 7 * k, 9 * k, '#5a2a26', { lw: 3 * k, t, amp: 0.3 }),
     cry: () => stroke(g, [[x - 12 * k, my + 6 * k], [x, my - 2 * k], [x + 12 * k, my + 6 * k]], LINE, 4 * k, { t, amp: 0.4 }),
+    grit: () => { shape(g, [[x - 19 * k, my - 6 * k], [x + 19 * k, my - 7 * k], [x + 17 * k, my + 8 * k], [x - 17 * k, my + 9 * k]], { fill: '#fbf6ee', lw: 3.5 * k, t, amp: 0.4 });   // clenched teeth
+      stroke(g, [[x - 17 * k, my + 1 * k], [x + 17 * k, my]], LINE, 2.4 * k, { t, amp: 0.2 }); for (const tx of [-9, 0, 9]) stroke(g, [[x + tx * k, my - 6 * k], [x + tx * k, my + 8 * k]], LINE, 2 * k, { t, amp: 0.2 }); },
   };
   (M[expr] || M[{ big: 'big', happy: 'big', happyClosed: 'smile', angry: 'determined' }[expr]] || M.neutral)();
 }

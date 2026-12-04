@@ -20,7 +20,7 @@ registerShot('thumb', { draw(g, t) {
   doubt(g, 600, 1330, 570, t, { moodE: 'smug', alpha: 0.97, density: 1.25, aura: 1.0, look: [0.75, 0.3] });
   g.restore();
   // the hero: big, front, determined, warm lamp light from the right
-  person(g, { x: 1430, y: 1230, s: 2.55, t, expr: 'worried', arms: ARMS.down, legs: 'none', look: [-0.55, 0.05], turn: -0.25, sweat: 1 });
+  person(g, { x: 1430, y: 1230, s: 2.55, t, expr: 'determined', arms: ARMS.down, legs: 'none', look: [-0.55, 0.05], turn: -0.25, sweat: 1 });
   // its long scribble arm comes over and its claw closes on his shoulder
   { const S = [860, 560], Hd = [1235, 545], M = [1060, 380], r = rng(21); g.save(); g.lineCap = 'round';
     g.strokeStyle = alpha('#2a2432', 0.85); g.lineWidth = 40; g.beginPath(); g.moveTo(...S); g.quadraticCurveTo(...M, ...Hd); g.stroke();
