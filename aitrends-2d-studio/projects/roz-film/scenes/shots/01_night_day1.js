@@ -20,7 +20,7 @@ registerShot('a01', { draw(g, t, info) {
   const base = t < 2.4 ? armsTo(t, 1.9, DESK_A, DESK_THINK) : armsTo(t, 2.9, DESK_THINK, DESK_A);
   const arms = { ...base, l: [base.l[0], base.l[1] + wr], r: [base.r[0], base.r[1] - wr] }, tilt = 0.12 * ease.inOut(prog(t, 1.9, 2.3)) * (1 - ease.inOut(prog(t, 2.7, 3.0)));
   const heroOpts = { x: 1330, y: GY - 60, s: 0.82, back: true, legs: 'none', arms, tilt, t };
-  room(g, t, c, { time: 'night', cine: true, heroAt: 'desk', notes: [], deskArms: arms, deskTilt: tilt,
+  room(g, t, c, { time: 'night', cine: true, autoLight: false, heroAt: 'desk', notes: [], deskArms: arms, deskTilt: tilt,
     wallFx: (g) => castShadow(g, (x) => person(x, heroOpts), { anchor: [1330, 820], sx: 1.3, sy: 1.15, skewX: -0.28, dx: -150, dy: -30, a: 0.38 }) });
   const [lx, ly] = toScreen(c, 1470, 560), [wx, wy] = toScreen(c, 330, 370), [fx, fy] = toScreen(c, 960, 100, 0.98);
   darkness(g, NIGHTP, 0.66, [{ x: lx, y: ly, r: 640 * c.z, sy: 0.85, k: 0.95 }, { x: wx, y: wy, r: 340 * c.z, k: 0.45 }, { x: fx, y: fy, r: 1500, sy: 0.12, k: 0.35 }]);
@@ -58,7 +58,7 @@ registerShot('a03', { draw(g, t, info) {
   const arms = armsTo(t, tf - 0.1, ARMS.front, { l: [0.35, 1.5], r: [0.6, 2.6], lh: 'open', rh: 'fist' }, 0.28);   // fist pump on 'badlega'
   const c = shotCam(t, [[0, { x: 30, y: 60, z: 1.4 }], [Math.max(0.5, tf - 0.08), { x: 10, y: 70, z: 1.52 }], [tf + 0.22, { x: 20, y: 60, z: 1.72 }, 'out'], [info.dur + 0.5, { x: 22, y: 58, z: 1.75 }]]);
   const down = t < 0.45, look = down ? [0.25, 0.9] : [0, 0.05];
-  deskFront(g, t, c, { time: 'night', cine: true, bgBlur: 3, expr: down ? 'neutral' : tk > 0 ? 'determined' : (t > tf + 0.6 ? 'smile' : 'determined'), talk: tk, look, arms, blink: blinkAt(t, 3.2, 1.1) || (t > 0.42 && t < 0.5), lampOn: true,
+  deskFront(g, t, c, { time: 'night', cine: true, autoLight: false, bgBlur: 3, expr: down ? 'neutral' : tk > 0 ? 'determined' : (t > tf + 0.6 ? 'smile' : 'determined'), talk: tk, look, arms, blink: blinkAt(t, 3.2, 1.1) || (t > 0.42 && t < 0.5), lampOn: true,
     front: (g) => { box(g, 1180, 790, 300, 120, '#ece6dc', { r: 6, t, seed: 3 }); stroke(g, [[1200, 830], [1440, 828]], alpha(LINE, 0.5), 3, { t }); stroke(g, [[1200, 860], [1380, 858]], alpha(LINE, 0.5), 3, { t }); } });
   const [fx, fy] = toScreen(c, 960, 640), [lx, ly] = toScreen(c, 1440, 730);
   darkness(g, NIGHTP, 0.58, [{ x: fx, y: fy, r: 620 * c.z, sy: 0.9, k: 0.75 }, { x: lx, y: ly, r: 520 * c.z, k: 0.95 }]);
@@ -92,7 +92,7 @@ registerShot('b01', { draw(g, t, info) {
 registerShot('b02', { draw(g, t, info) {
   const up = prog(t, 0.15, 0.55), land = t > 0.55; const tk = talkFor(info.globalT, 'd02');
   const sh = land && t < 0.8 ? shake(t, 10, 20) : [0, 0];
-  const c = { ...cam(t, info.dur, { z0: 1.12, z1: 1.2, x0: -260, x1: -230, y0: 40, y1: 20 }), x: -250 + sh[0], y: 30 + sh[1] };
+  const jy0 = -Math.sin(Math.PI * clamp(up)) * 160; const c = { ...cam(t, info.dur, { z0: 1.12, z1: 1.2, x0: -260, x1: -230, y0: 40, y1: 20 }), x: lerp(-300, -200, ease.inOut(up)) + sh[0], y: 30 + jy0 * 0.45 + sh[1] };   // camera follows the jump
   room(g, t, c, { time: 'dawn', notes: [], extra: (g) => {
     if (t < 0.15) burrito(g, 170, 640, 1, t, { expr: 'surprised' });
     else { const jy = -Math.sin(Math.PI * clamp(up)) * 160; const sqz = t < 0.3 ? -Math.sin(Math.PI * clamp(up / 0.4)) * 0.9 : t > 0.55 ? Math.exp(-(t - 0.55) * 9) * Math.cos((t - 0.55) * 22) * 1.1 : 0; person(g, { x: lerp(300, 560, ease.out(up)), y: GY + 20 + jy, s: 1.1, t, squash: sqz, expr: tk > 0 ? 'big' : 'big', talk: tk, arms: ARMS.cheer, lean: (1 - clamp(up)) * -0.25 });

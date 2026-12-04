@@ -3,7 +3,7 @@ import { E, layer, blurLayer, veil, clamp, lerp, ease, prog, rng, noise, alpha, 
 import * as FX from '/engine/fx2d.js';
 import { LINE, shape, ell, box, tube, stroke, hand, sticky, person, head, ARMS, doubt, boil } from './toon.js';
 import { HERO, FRIEND, PAL } from '../cast.js';
-import { texture } from './cine.js';
+import { texture, darkness, lightPool, toScreen, windowLight } from './cine.js';
 
 export const GY = 880;
 export const TIMES = {
@@ -73,7 +73,7 @@ export function room(g, t, cm, o = {}) {
   const T = TIMES[o.time || 'night'];
   layer(g, cm, 0.98, (g) => {
     g.fillStyle = T.wall; g.fillRect(-900, -600, 4200, GY + 600); wallTexture(g, -900, 3300, -200, GY, T.wall, 3);
-    if (o.cine) texture(g, -900, -600, 4200, GY + 600, 0.32);
+    if (o.cine !== false) texture(g, -900, -600, 4200, GY + 600, 0.32);
     g.fillStyle = T.wall2; g.fillRect(-900, GY - 40, 4200, 40);
     windowAt(g, 140, 190, 380, 360, T, t, { rain: o.time === 'rain' });
     poster(g, 610, 190, 150, 190, t);
@@ -89,7 +89,7 @@ export function room(g, t, cm, o = {}) {
   });
   layer(g, cm, 1, (g) => {
     g.fillStyle = T.floor; g.fillRect(-900, GY, 4200, 800); g.strokeStyle = alpha(shade(T.floor, -0.3), 0.6); g.lineWidth = 2; for (let i = -10; i < 40; i++) { g.beginPath(); g.moveTo(i * 110, GY); g.lineTo(i * 110 - 160, GY + 300); g.stroke(); }
-    if (o.cine) { texture(g, -900, GY, 4200, 800, 0.3); for (const [cx, w] of [[400, 820], [855, 170], [1330, 620], [1920, 200]]) { const gr = g.createRadialGradient(cx, GY + 6, 0, cx, GY + 6, w * 0.6); gr.addColorStop(0, alpha('#0c0a18', 0.45)); gr.addColorStop(1, alpha('#0c0a18', 0)); g.save(); g.translate(cx, GY + 6); g.scale(1, 0.09); g.translate(-cx, -GY - 6); g.fillStyle = gr; g.beginPath(); g.arc(cx, GY + 6, w * 0.6, 0, 7); g.fill(); g.restore(); } }   // crayon floor + contact shadows
+    if (o.cine !== false) { texture(g, -900, GY, 4200, 800, 0.3); for (const [cx, w] of [[400, 820], [855, 170], [1330, 620], [1920, 200]]) { const gr = g.createRadialGradient(cx, GY + 6, 0, cx, GY + 6, w * 0.6); gr.addColorStop(0, alpha('#0c0a18', 0.45)); gr.addColorStop(1, alpha('#0c0a18', 0)); g.save(); g.translate(cx, GY + 6); g.scale(1, 0.09); g.translate(-cx, -GY - 6); g.fillStyle = gr; g.beginPath(); g.arc(cx, GY + 6, w * 0.6, 0, 7); g.fill(); g.restore(); } }   // crayon floor + contact shadows
     o.behind?.(g, T);
     // bed
     box(g, 40, 690, 720, 120, '#7c5a43', { r: 10, t, seed: 101 }); box(g, 20, 560, 50, 290, '#6a4a36', { r: 8, t, seed: 102 });
@@ -118,9 +118,25 @@ export function room(g, t, cm, o = {}) {
     if (o.doubt) { const d = o.doubt; doubt(g, d.x ?? -60, d.y ?? GY, d.R ?? 140, t, d); }
     o.extra?.(g, T);
   });
-  // night: everything a bit darker away from lamp/fairy lights
-  if (T.light < 1) { veil(g, '#14102a', (1 - T.light) * 0.22); }
+  if (o.autoLight === false) return T;
+  roomLight(g, t, cm, o.time || 'night', o);
   return T;
+}
+// automatic light for the bedroom: night falloff with holes where light falls (lamp, window, fairy lights, phone), sunlight patches by day
+export function roomLight(g, t, cm, tm, o = {}) {
+  const S = (x, y, d = 1) => toScreen(cm, x, y, d), z = cm.z || 1, lampOn = o.lampOn ?? TIMES[tm].lamp;
+  const [wx, wy] = S(330, 370, 0.98), [lx, ly] = S(1470, 560), [fx, fy] = S(960, 100, 0.98), [px, py] = S(855, 712);
+  const holes = [], P = { night: ['#140f2e', 0.62], dawn: ['#121a3c', 0.58], rain: ['#151a3c', 0.5], day: ['#4a2a1e', 0.2], golden: ['#5a2a14', 0.2] }[tm] || ['#140f2e', 0.5];
+  if (tm === 'night') { holes.push({ x: wx, y: wy, r: 340 * z, k: 0.45 }, { x: fx, y: fy, r: 1500 * z, sy: 0.12, k: 0.35 }); }
+  else if (tm === 'dawn' || tm === 'rain') holes.push({ x: wx, y: wy + 80 * z, r: 560 * z, sy: 0.85, k: 0.6 });
+  else holes.push({ x: wx, y: wy + 200 * z, r: 1000 * z, sy: 0.8, k: 1 });
+  if (lampOn) holes.push({ x: lx, y: ly, r: 640 * z, sy: 0.85, k: 0.95 });
+  if (o.phone) holes.push({ x: px, y: py, r: 240 * z, k: 0.6 });
+  for (const [hx, hy, r, k] of o.holes || []) { const [sx, sy] = S(hx, hy); holes.push({ x: sx, y: sy, r: r * z, k }); }
+  if (o.heroAt && o.heroAt !== 'none') { const [hx, hy] = o.heroAt === 'bed' ? S(200, 620) : o.heroAt === 'desk' ? S(1330, 600) : S(o.heroX ?? 960, 560); holes.push({ x: hx, y: hy, r: 420 * z, k: 0.4 }); }
+  if (tm === 'day' || tm === 'golden') layer(g, cm, 1, (g) => windowLight(g, [300, 890], [760, 890], [60, 1160], t, { rain: false, a: 0.5, color: tm === 'golden' ? '#ffcf8a' : '#fff1c8', id: 'sun' }));
+  darkness(g, P[0], P[1], holes);
+  if (lampOn) lightPool(g, lx, ly, 420 * z, '#ffcf7a', 0.2);
 }
 // hero in a blanket burrito (on the bed): head on the pillow, blanket covering
 export function burrito(g, x, y, s, t, o = {}) {
@@ -136,21 +152,24 @@ export function burrito(g, x, y, s, t, o = {}) {
 // front desk view (medium): hero behind the desk facing camera, laptop/book in front
 export function deskFront(g, t, cm, o = {}) {
   const T = TIMES[o.time || 'night'];
-  (o.bgBlur ? (fn) => blurLayer(g, o.bgBlur, fn, cm, 0.6) : (fn) => layer(g, cm, 0.6, fn))((g) => {
-    g.fillStyle = T.wall; g.fillRect(-600, -400, 3200, 1900); wallTexture(g, -600, 2600, -100, 1100, T.wall, 5); if (o.cine) texture(g, -600, -400, 3200, 1900, 0.3);
+  const bgb = o.bgBlur ?? 2.5; (bgb ? (fn) => blurLayer(g, bgb, fn, cm, 0.6) : (fn) => layer(g, cm, 0.6, fn))((g) => {
+    g.fillStyle = T.wall; g.fillRect(-600, -400, 3200, 1900); wallTexture(g, -600, 2600, -100, 1100, T.wall, 5); if (o.cine !== false) texture(g, -600, -400, 3200, 1900, 0.3);
     if (T.fairy) fairyLights(g, t, -300, 2300, 70, 1);
     if (o.window !== false) windowAt(g, 1360, 160, 340, 330, T, t, { rain: o.time === 'rain' });
     poster(g, 230, 170, 160, 200, t, '#e0703a');
     (o.notes ?? [['5 AM\nGYM', 560, 300, -0.07], ['PADHAI', 720, 280, 0.05]]).forEach(([s, x, y, r], i) => sticky(g, x, y, 130, s, { t, rot: r, color: i % 2 ? PAL.stickyPink : PAL.sticky }));
   });
   const L = layer(g, cm, 1, (g) => {
-    const info = person(g, { x: o.heroX ?? 960, y: 1180, s: o.heroS ?? 1.25, t, expr: o.expr || 'neutral', arms: o.arms || ARMS.write, look: o.look, talk: o.talk || 0, blink: o.blink, sweat: o.sweat, prop: o.prop, legs: 'none' });
+    const info = person(g, { x: o.heroX ?? 960, y: 1180, s: o.heroS ?? 1.25, t, expr: o.expr || 'neutral', arms: o.arms || ARMS.write, look: o.look, talk: o.talk || 0, blink: o.blink, sweat: o.sweat, prop: o.prop, turn: o.turn, legs: 'none' });
     g.fillStyle = shade('#9a6b4b', 0); box(g, -100, 900, 2200, 300, '#9a6b4b', { r: 0, t, seed: 130 }); stroke(g, [[-100, 905], [2100, 905]], alpha(LINE, 0.5), 4, { t });
     if (o.lamp ?? true) { stroke(g, [[1500, 900], [1500, 760], [1440, 700]], '#3a3346', 9, { t }); shape(g, [[1390, 680], [1470, 640], [1510, 710], [1430, 745]], { fill: '#f2c25a', t, seed: 131 }); if (T.lamp || o.lampOn) glow(g, 1440, 730, 420, '#ffd58a', 0.32); }
     if (o.front) o.front(g);
     return info;
   });
-  if (T.light < 1) veil(g, '#14102a', (1 - T.light) * 0.18);
+  if (o.autoLight !== false) { const tm = o.time || 'night', z = cm.z || 1, [fx, fy] = toScreen(cm, o.heroX ?? 960, 640), [lx, ly] = toScreen(cm, 1440, 730), lampOn = o.lampOn ?? T.lamp;
+    const P = { night: ['#140f2e', 0.55], dawn: ['#121a3c', 0.5], rain: ['#151a3c', 0.48], day: ['#4a2a1e', 0.18], golden: ['#5a2a14', 0.18] }[tm] || ['#140f2e', 0.5];
+    const holes = [{ x: fx, y: fy, r: 640 * z * (o.heroS ?? 1.25) / 1.25, sy: 0.9, k: 0.75 }]; if (lampOn) holes.push({ x: lx, y: ly, r: 520 * z, k: 0.95 }); if (tm === 'day' || tm === 'golden') holes.push({ x: toScreen(cm, 1530, 330, 0.6)[0], y: toScreen(cm, 1530, 330, 0.6)[1], r: 700 * z, k: 1 });
+    darkness(g, P[0], P[1], holes); if (lampOn) lightPool(g, (fx + lx) / 2, fy, 360 * z, '#ffcf7a', 0.14); }
   return T;
 }
 
@@ -168,9 +187,13 @@ export function terrace(g, t, cm, o = {}) {
   });
   layer(g, cm, 1, (g) => { g.fillStyle = tm === 'fog' ? '#8f8e9a' : '#b98a6c'; g.fillRect(-600, 880, 3200, 400); wallTexture(g, -600, 2600, 880, 1100, tm === 'fog' ? '#8f8e9a' : '#b98a6c', 8);
     box(g, -600, 760, 3200, 130, tm === 'fog' ? '#a5a3ad' : '#d9a984', { r: 0, t, seed: 160 }); for (let i = -5; i < 30; i++) stroke(g, [[i * 120, 770], [i * 120, 880]], alpha(LINE, 0.25), 2, { t });
+    texture(g, -600, 760, 3200, 520, 0.32);
     box(g, o.matX ?? 560, 920, 700, 40, '#d9534f', { r: 10, t, seed: 161 });
     o.extra?.(g);
   });
+  if (o.autoLight !== false) { const [sx, sy] = toScreen(cm, 1380, 560, 0.15), z = cm.z || 1;
+    if (tm !== 'fog') { FX.godRays(g, sx, sy, { angle: Math.PI * 0.72, spread: 1.2, len: 1700, color: '#fff0c8', a: 0.07, t }); darkness(g, '#6a3a2a', 0.2, [{ x: sx, y: sy, r: 1300 * z, sy: 0.8, k: 1 }]); }
+    else darkness(g, '#2a3450', 0.22, [{ x: 960, y: 420, r: 1100, sy: 0.7, k: 0.8 }]); }
   if (tm === 'fog') FX.fog(g, 700, 500, '#eef2f7', 0.35);
   FX.dust(g, t, { count: 30, color: '#fff3d0', a: 0.25 });
 }

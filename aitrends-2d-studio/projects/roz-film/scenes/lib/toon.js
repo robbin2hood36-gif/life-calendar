@@ -84,10 +84,11 @@ export function face(g, x, y, r, o = {}) {
 
 // ---------- head (front 3/4) — adult proportions: longer jaw, nose, light stubble ----------
 export function head(g, x, y, r, o = {}) {
-  const { who = HERO, t = 0, tilt = 0, sweat = 0 } = o; const k = r / 70;
+  const { who = HERO, t = 0, tilt = 0, sweat = 0 } = o; const k = r / 70, tn = clamp(o.turn || 0, -1, 1);
   g.save(); g.translate(x, y); g.rotate(tilt);
-  // ears
-  ell(g, -r * 0.96, 8 * k, 12 * k, 17 * k, who.skin, { t, seed: 3, lw: 4 * k }); ell(g, r * 0.96, 8 * k, 12 * k, 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
+  // ears (a head turn hides the far ear and shows more of the near one)
+  if (tn < 0.7) ell(g, -r * (0.96 - Math.max(0, tn) * 0.12) - Math.max(0, -tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, -tn) * 0.4), 17 * k, who.skin, { t, seed: 3, lw: 4 * k });
+  if (tn > -0.7) ell(g, r * (0.96 - Math.max(0, -tn) * 0.12) + Math.max(0, tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, tn) * 0.4), 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
   stroke(g, [[-r * 0.98, 2 * k], [-r * 0.9, 12 * k]], who.skinShade, 3 * k, { t }); stroke(g, [[r * 0.98, 2 * k], [r * 0.9, 12 * k]], who.skinShade, 3 * k, { t });
   // face: longer, defined jaw + chin
   const F = [[-r * 0.97, -12 * k], [-r * 0.9, -r * 0.62], [-r * 0.55, -r * 0.95], [0, -r * 1.02], [r * 0.55, -r * 0.95], [r * 0.9, -r * 0.62], [r * 0.97, -12 * k], [r * 0.9, r * 0.55], [r * 0.62, r * 0.95], [r * 0.25, r * 1.14], [0, r * 1.17], [-r * 0.25, r * 1.14], [-r * 0.62, r * 0.95], [-r * 0.9, r * 0.55]];
@@ -106,7 +107,7 @@ export function head(g, x, y, r, o = {}) {
     if (!o.back) { stroke(g, [[-r * 0.3, -r * 1.12], [r * 0.25, -r * 0.82]], alpha('#ffffff', 0.18), 5 * k, { t }); stroke(g, [[r * 0.1, -r * 1.22], [r * 0.6, -r * 0.92]], alpha('#ffffff', 0.12), 4 * k, { t }); }
   }
   if (o.back) { ell(g, 0, -r * 0.1, r * 1.04, r * 1.08, who.hair, { t, seed: 15, lw: 4.5 * k }); g.restore(); return; }
-  face(g, 0, 0, r, { ...o, who });
+  face(g, tn * r * 0.3, 0, r, { ...o, who, look: [(o.look?.[0] || 0) + tn * 0.5, o.look?.[1] || 0] });
   if (sweat > 0) { g.save(); g.globalAlpha *= sweat; ell(g, r * 0.86, -r * 0.3, 7 * k, 11 * k, '#bfe6ff', { lw: 3 * k, t }); ell(g, -r * 0.8, -r * 0.1, 5 * k, 8 * k, '#bfe6ff', { lw: 3 * k, t, seed: 2 }); g.restore(); }
   g.restore();
 }
@@ -155,16 +156,22 @@ export const RIG = { HEAD_R: 58, SH: -400, HIP: -243, LIFT: 94 };   // LIFT: sit
 export function person(g, o) {
   const { x, y, s = 1, who = HERO, t = 0, legs = 'stand', arms = ARMS.down, lean = 0, bob = true, prop = null, hood = true } = o;
   const by = bob ? Math.sin(t * 2.1 + (o.seed || 0)) * 3 : 0; // breathing
-  const sq = o.squash || 0; g.save(); g.translate(x, y); g.scale(s * (1 + sq * 0.14), s * (1 - sq * 0.14)); g.rotate(lean);
+  const sq = o.squash || 0; g.save(); g.translate(x, y - (legs === 'walk' ? Math.abs(Math.cos(o.walkPh ?? t * 7)) * 10 * s : 0)); g.scale(s * (1 + sq * 0.14), s * (1 - sq * 0.14)); g.rotate(lean);
   const lw = 4.5, up = legs === 'stand' ? 0 : RIG.LIFT, HIP = RIG.HIP + up;
   const sd = (o.seed || 0) + (who.name === 'rohan' ? 1.7 : 0), tk = o.talk || 0, still = o.still ? 0 : 1;   // "life": idle weight shift + talk energy
   // legs + sneakers (knee joint, trouser crease)
   const shoe = (sx, cx, cy) => { shape(g, [[cx - sx * 30, cy - 22], [cx + sx * 14, cy - 26], [cx + sx * 40, cy - 14], [cx + sx * 44, cy + 2], [cx - sx * 34, cy + 4], [cx - sx * 38, cy - 10]], { fill: who.shoes, t, seed: 12 + sx, lw });
     stroke(g, [[cx - sx * 36, cy], [cx + sx * 42, cy - 1]], who.shoeAccent, 5, { t }); stroke(g, [[cx - sx * 8, cy - 22], [cx + sx * 4, cy - 15]], alpha(LINE, 0.6), 2.5, { t }); stroke(g, [[cx - sx * 14, cy - 18], [cx - sx * 2, cy - 11]], alpha(LINE, 0.6), 2.5, { t }); };
+  if (legs === 'stand' && !o.noShadow) { const gr = g.createRadialGradient(0, 0, 0, 0, 0, 130); gr.addColorStop(0, 'rgba(12,10,24,.32)'); gr.addColorStop(1, 'rgba(12,10,24,0)'); g.save(); g.scale(1, 0.16); g.fillStyle = gr; g.beginPath(); g.arc(0, 0, 130, 0, 7); g.fill(); g.restore(); }
   if (legs === 'stand') {
     for (const sx of [-1, 1]) { const K = [sx * 42, -136];   // thigh (wider) + shin (tapered), knee hint, jeans hem
       tube(g, [[sx * 38, -246], [sx * 41, -190], K], 56, who.legs, { t, seed: 10 + sx }); tube(g, [K, [sx * 42, -80], [sx * 43, -36]], 46, who.legs, { t, seed: 16 + sx });
       stroke(g, [[sx * 30, -146], [sx * 40, -140], [sx * 52, -144]], alpha('#000', 0.22), 3, { t }); stroke(g, [[sx * 48, -228], [sx * 48, -160]], alpha('#000', 0.16), 3, { t }); stroke(g, [[sx * 22, -44], [sx * 64, -44]], alpha('#ffffff', 0.18), 5, { t }); shoe(sx, sx * 46, -14); }
+  } else if (legs === 'walk') {
+    const ph = o.walkPh ?? t * 7;
+    for (const sx of [-1, 1]) { const lift = Math.max(0, Math.sin(ph + (sx > 0 ? Math.PI : 0))), K = [sx * (42 + lift * 6), -136 - lift * 34], F = [sx * 44, -lift * 42];
+      tube(g, [[sx * 38, -246], [sx * 41, -190], K], 56, who.legs, { t, seed: 10 + sx }); tube(g, [K, [lerp(K[0], F[0], 0.5), lerp(K[1], F[1] - 36, 0.5)], [F[0], F[1] - 36]], 46, who.legs, { t, seed: 16 + sx });
+      stroke(g, [[sx * 22, F[1] - 44], [sx * 64, F[1] - 44]], alpha('#ffffff', 0.18), 5, { t }); shoe(sx, sx * 46, F[1] - 14); }
   } else if (legs === 'sit') {
     for (const sx of [-1, 1]) { tube(g, [[sx * 36, HIP], [sx * 48, HIP + 36], [sx * 50, -100], [sx * 50, -34]], 50, who.legs, { t, seed: 10 + sx }); shoe(sx, sx * 54, -14); }
   }
@@ -271,7 +278,7 @@ export function doubt(g, x, y, R, t, o = {}) {
   const reachL = reach && reach[0] < x, reachR = reach && reach[0] >= x;
   arm(-1, reachL ? reach : null); arm(1, reachR ? reach : null);
   // --- soft smoke aura (no lines outside the body: only soft, low-alpha haze) + wisps rising off head and shoulders ---
-  if (o.aura) { g.save(); g.globalAlpha = A * o.aura; const ar = rng(seed * 13);
+  const aura = o.aura ?? 0.45; if (aura) { g.save(); g.globalAlpha = A * aura; const ar = rng(seed * 13);
     for (let i = 0; i < 9; i++) { const px = x + (ar() - 0.5) * shw * 2.2, py = lerp(hy, low, ar()), rr = R * (0.28 + ar() * 0.22) * (1 + 0.08 * Math.sin(t * 1.7 + i)); const gr = g.createRadialGradient(px, py, 0, px, py, rr); gr.addColorStop(0, alpha(SH_CORE, 0.22)); gr.addColorStop(1, alpha(SH_CORE, 0)); g.fillStyle = gr; g.beginPath(); g.arc(px, py, rr, 0, 7); g.fill(); }
     for (let i = 0; i < 7; i++) { const ph = (t * 0.35 + i / 7) % 1, sx = (ar() - 0.5) * shw * 1.6, px = x + sx + Math.sin(t * 1.3 + i * 2) * R * 0.06 * ph, py = lerp(sh, hy - hr * 2.6, ph), rr = R * (0.06 + 0.1 * ph);
       const gr = g.createRadialGradient(px, py, 0, px, py, rr); gr.addColorStop(0, alpha(SH_CORE, 0.32 * (1 - ph))); gr.addColorStop(1, alpha(SH_CORE, 0)); g.fillStyle = gr; g.beginPath(); g.arc(px, py, rr, 0, 7); g.fill(); }
@@ -349,4 +356,5 @@ export function cam(t, dur, o = {}) { const k = ease.inOut(clamp(t / dur)), hh =
 export function armsTo(t, t0, A, B, dur = 0.32) { const k = prog(t, t0, t0 + dur); if (k <= 0) return A; if (k >= 1 && t > t0 + dur + 0.25) return B;
   const e = k >= 1 ? 1 + Math.sin((t - t0 - dur) * 25) * 0.06 * (1 - (t - t0 - dur) / 0.25) : ease.outBack(k);
   const m = (a, b) => [lerp(a[0], b[0], e), lerp(a[1], b[1], e)]; return { l: m(A.l, B.l), r: m(A.r, B.r), lh: k > 0.45 ? B.lh : A.lh, rh: k > 0.45 ? B.rh : A.rh }; }
+export const walkArms = (ph, a = 0.32) => ({ l: [0.16 + a * Math.sin(ph), 0.18 + 0.1 * Math.max(0, Math.sin(ph))], r: [0.16 - a * Math.sin(ph), 0.18 + 0.1 * Math.max(0, -Math.sin(ph))] });
 export const blinkAt = (t, per = 3.1, off = 0) => ((t + off) % per) > per - 0.12;

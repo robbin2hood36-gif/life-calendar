@@ -55,7 +55,7 @@ const winLight = (g, t, a = 0.5) => windowLight(g, [190, 560], [700, 560], [90, 
 registerShot('c03', { draw(g, t, info) {
   const c = shotCam(t, [[0, { x: -600, y: 10, z: 1.02 }], [info.dur, { x: -560, y: 30, z: 1.12 }, 'inOut']]);
   const fl = Math.max(0, 1 - Math.abs(t - 1.45) / 0.09) + 0.55 * Math.max(0, 1 - Math.abs(t - 1.68) / 0.07);   // double lightning flicker
-  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: 'sleepy', headTilt: -0.35 + 0.06 * ease.inOut(prog(t, 1.9, 2.5)), phone: (g, x, y) => bedPhone(g, x, y, t),
+  room(g, t, c, { time: 'rain', cine: true, autoLight: false, notes: [], heroAt: 'bed', expr: 'sleepy', headTilt: -0.35 + 0.06 * ease.inOut(prog(t, 1.9, 2.5)), phone: (g, x, y) => bedPhone(g, x, y, t),
     behind: (g) => { if (fl > 0.02) doubtPose(g, -90, GY, 215, t, { eyes: 0, alpha: 0.9 * Math.min(1, fl), aura: 0.6 }); },
     wallFx: (g) => { if (fl > 0.02) castShadow(g, (x) => doubt(x, -90, GY, 215, t, { eyes: 0 }), { anchor: [-90, GY], sx: 1.5, sy: 1.25, skewX: 0.35, a: 0.5 * fl }); } });
   const [wx, wy] = toScreen(c, 330, 370), [px, py] = toScreen(c, 855, 700);
@@ -72,7 +72,7 @@ registerShot('c03', { draw(g, t, info) {
 registerShot('c04', { draw(g, t, info) {
   const c = shotCam(t, [[0, { x: 190 - 960, y: 600 - 540, z: 1.7 }], [0.45, { x: 190 - 960, y: 600 - 540, z: 1.7 }], [1.9, { x: -90 - 960, y: 600 - 540, z: 1.62 }], [2.05, { x: -90 - 960, y: 600 - 540, z: 1.62 }], [info.dur, { x: -90 - 960, y: 590 - 540, z: 1.8 }, 'out']]);
   const lid = ease.out(prog(t, 2.0, 2.45)), on = prog(t, 1.95, 2.15);
-  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: 'sleepy', phone: (g, x, y) => bedPhone(g, x, y, t),
+  room(g, t, c, { time: 'rain', cine: true, autoLight: false, notes: [], heroAt: 'bed', expr: 'sleepy', phone: (g, x, y) => bedPhone(g, x, y, t),
     behind: (g) => doubtPose(g, -90, GY, 215, t, { eyes: on, lid: Math.max(0.08, lid), moodE: 'sly', look: [1, 0.1], aura: 0.5 + 0.4 * on, lean: 0.03 * Math.sin(t * 1.2), st: 0.03 * Math.sin(t * 1.7) }) });
   const [ex, ey] = toScreen(c, -90, GY - 1.74 * 215), [wx, wy] = toScreen(c, 330, 370);
   layer(g, c, 1, (g) => winLight(g, t, 0.35));
@@ -90,7 +90,7 @@ registerShot('c05', { draw(g, t, info) {
   const lean = lerp(0, 0.32, ease.inOut(prog(t, 1.2, 2.4))) + 0.02 * Math.sin(t * 1.3), R = 230;
   const tuck = ease.inOut(prog(t, 2.9, 3.9)), [hx, hy] = doubtHead(dx, GY, R, lean);
   const c = shotCam(t, [[0, { x: 120 - 960, y: 560 - 540, z: 1.28 }], [1.5, { x: 100 - 960, y: 560 - 540, z: 1.3 }], [3.0, { x: 150 - 960, y: 575 - 540, z: 1.7 }], [info.dur, { x: 165 - 960, y: 580 - 540, z: 1.78 }, 'out']]);
-  room(g, t, c, { time: 'rain', cine: true, notes: [], heroAt: 'bed', expr: tuck > 0.6 ? 'happyClosed' : 'sleepy', tuck, headTilt: -0.35 - 0.08 * tuck, phone: (g, x, y) => bedPhone(g, x, y, t),
+  room(g, t, c, { time: 'rain', cine: true, autoLight: false, notes: [], heroAt: 'bed', expr: tuck > 0.6 ? 'happyClosed' : 'sleepy', tuck, headTilt: -0.35 - 0.08 * tuck, phone: (g, x, y) => bedPhone(g, x, y, t),
     behind: (g) => doubtPose(g, dx, GY + bob, R, t, { eyes: 1, moodE: sp ? 'sly' : 'smug', look: [1, 0.6], aura: 0.8, lean, st: 0.05 * Math.sin(prog(t, 0.15, 1.5) * Math.PI * 3), pose: mv < 1 ? 'lurk' : 'stand' }),
     wallFx: (g) => castShadow(g, (x) => doubtPose(x, dx, GY, R, t, { eyes: 0, lean }), { anchor: [dx, GY], sx: 1.55, sy: 1.3, skewX: -0.45, dx: -40, a: 0.42 }),
     extra: (g) => { const S = [hx + 24, hy + R * 0.32], tip = [lerp(330, 300, tuck), lerp(556, 574, tuck) + Math.sin(t * 1.6) * 4]; if (t > 2.2) claw(g, S, [lerp(S[0] + 40, tip[0], ease.out(prog(t, 2.2, 2.9))), lerp(S[1] + 40, tip[1], ease.out(prog(t, 2.2, 2.9)))], R, t, { curl: tuck * 0.6 });
@@ -137,26 +137,29 @@ registerShot('c07', { draw(g, t, info) {
 
 // d01 — calendar: empty boxes; DAY 3 → 5 → 9
 registerShot('d01', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.0, z1: 1.12, x0: -20, x1: 20 }); const T = TIMES.night; const n = t < 0.8 ? 3 : t < 1.5 ? 5 : 9;
-  layer(g, c, 1, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); calendar(g, 560, 170, 800, 820, t, { ticks: 1, crosses: n - 1, highlight: n - 1, total: 28 }); });
+  const T = TIMES.night; const n = t < 0.8 ? 3 : t < 1.5 ? 5 : 9; const P = [[848.6, 432.6], [1071.4, 432.6], [737, 589]];   // circled empty boxes: DAY 3, 5, 9 (cell centres from calendar())
+  const k = (p, dx = 0, z, off = 70) => ({ x: p[0] - 960 + dx, y: p[1] - 540 - off / z, z });   // circle sits just below frame centre, under the DAY title
+  const c = shotCam(t, [[0, k(P[0], -10, 1.32)], [0.74, k(P[0], 10, 1.36)], [0.92, k(P[1], -10, 1.36), 'out'], [1.44, k(P[1], 10, 1.4)], [1.62, k(P[2], -10, 1.28, 230), 'out'], [info.dur, k(P[2], 10, 1.36, 230)]]);
+  layer(g, c, 1, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); texture(g, -300, -300, 2600, 1800, 0.32); castShadow(g, (x) => { x.fillStyle = '#000'; x.fillRect(560, 170, 800, 820); }, { dx: 18, dy: 22, a: 0.4, res: 0.15 }); calendar(g, 560, 170, 800, 820, t, { ticks: 1, crosses: n - 1, highlight: n - 1, total: 28 }); });
+  { const [hx, hy] = toScreen(c, ...P[n === 3 ? 0 : n === 5 ? 1 : 2]); darkness(g, '#140f2e', 0.55, [{ x: hx, y: hy, r: 560, k: 0.9 }]); }
   const ch = t < 0.8 ? 0 : t < 1.5 ? 0.8 : 1.5; dayLabel(g, t - ch + 0.05, n, 'DAY', { at: 0.05, y: 110 });
-  veil(g, '#14102a', 0.12); paper(g);
+  paper(g);
 }});
 
 // d02 — sneakers by the door gather dust + a cobweb (low floor angle)
 registerShot('d02', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.24, y0: 40, y1: 60 }); const T = TIMES.night;
   layer(g, c, 0.7, (g) => { g.fillStyle = T.wall; g.fillRect(-300, -300, 2600, 1800); box(g, 900, -100, 700, 900, shade2(T.trim), { r: 8, t, seed: 9 }); ell(g, 980, 420, 18, 18, '#d6b25a', { t }); });
-  layer(g, c, 1, (g) => { g.fillStyle = T.floor; g.fillRect(-300, 780, 2600, 800); sneakers(g, 960, 900, 3.2, t, { dust: ease.inOut(prog(t, 0.1, 1.8)), cobweb: prog(t, 0.8, 1.8) }); });
-  veil(g, '#14102a', 0.15); paper(g);
+  layer(g, c, 1, (g) => { g.fillStyle = T.floor; g.fillRect(-300, 780, 2600, 800); texture(g, -300, 780, 2600, 800, 0.3); { const gr = g.createRadialGradient(960, 905, 0, 960, 905, 330); gr.addColorStop(0, 'rgba(12,10,24,.45)'); gr.addColorStop(1, 'rgba(12,10,24,0)'); g.save(); g.translate(960, 905); g.scale(1, 0.12); g.translate(-960, -905); g.fillStyle = gr; g.beginPath(); g.arc(960, 905, 330, 0, 7); g.fill(); g.restore(); } sneakers(g, 960, 900, 3.2, t, { dust: ease.inOut(prog(t, 0.1, 1.8)), cobweb: prog(t, 0.8, 1.8) }); });
+  { const [sx, sy] = toScreen(c, 960, 820); const [lx, ly] = toScreen(c, 1250, 400, 0.7); darkness(g, '#140f2e', 0.62, [{ x: sx, y: sy, r: 620, sy: 0.6, k: 0.85 }, { x: lx, y: ly, r: 260, sy: 2.2, k: 0.4 }]); } paper(g);
 }});
 const shade2 = (c) => c;
 
 // d03 — night: scrolling on the bed, the Doubt bigger on the wall behind
 registerShot('d03', { draw(g, t, info) {
-  const c = cam(t, info.dur, { z0: 1.15, z1: 1.22, x0: -420, x1: -380, y0: 40, y1: 30 });
-  room(g, t, c, { time: 'night', notes: [], lampOn: false, extra: (g) => {
-    doubt(g, 420, 790, 300, t, { moodE: 'smug', alpha: 0.95, look: [-0.5, 0.6] });
+  const c = shotCam(t, [[0, { x: -470, y: 50, z: 1.18 }], [info.dur, { x: -430, y: 10, z: 1.36 }]]);
+  room(g, t, c, { time: 'night', notes: [], lampOn: false, holes: [[250, 600, 320, 0.85]], extra: (g) => {
+    doubt(g, 420, 790, lerp(280, 330, ease.inOut(prog(t, 0.2, info.dur))), t, { moodE: 'smug', alpha: 0.95, look: [-0.5, 0.6], aura: 0.7 });
     box(g, 40, 690, 720, 120, '#7c5a43', { r: 10, t, seed: 101 }); box(g, 60, 650, 690, 70, '#efe6da', { r: 18, t, seed: 103 });
     burrito(g, 170, 640, 1, t, { expr: 'tired', phone: (g) => { phoneObj(g, 150, -20, 60, t, { rot: -0.4, glowC: '#9fc8ff' }); } });
     glow(g, 260, 600, 160, '#9fc8ff', 0.3);
@@ -215,10 +218,10 @@ const shade3 = (c) => '#2e2650';
 registerShot('d08', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.22, z1: 1.02, x0: 0, x1: 0, y0: 60, y1: 0 }); const tk = talkFor(info.globalT, 'd09');
   room(g, t, c, { time: 'rain', notes: [['KAL SE\nPAKKA', 1180, 400, -0.06]], lampOn: false, extra: (g) => {
-    doubt(g, 960, GY + 30, 320, t, { moodE: 'smug', alpha: 0.92, density: 1.2, look: [0, 0.8] });
+    doubt(g, 960, GY + 30, 320, t, { moodE: 'smug', alpha: 0.92, density: 1.2, look: [0, 0.8], aura: 0.8, reach: [lerp(1260, 1090, ease.inOut(prog(t, 0.6, 2.6))), lerp(560, 700, ease.inOut(prog(t, 0.6, 2.6)))] });
     person(g, { x: 960, y: GY + 40, s: 0.85, t, expr: 'sad', talk: tk, arms: ARMS.hug, legs: 'none', look: [0, 0.4] });
     for (const sx of [-1, 1]) { ell(g, 960 + sx * 34, GY - 90, 42, 70, HERO.legs, { t, seed: 50 + sx }); ell(g, 960 + sx * 44, GY + 26, 38, 18, HERO.shoes, { t, seed: 52 + sx }); }
     ell(g, 960 - 40, GY - 150, 20, 20, HERO.skin, { t }); ell(g, 960 + 40, GY - 150, 20, 20, HERO.skin, { t });
   } });
-  veil(g, '#0c0a18', 0.2); rainWall(g, t, 0.1); paper(g);
+  rainWall(g, t, 0.1); paper(g);
 }});

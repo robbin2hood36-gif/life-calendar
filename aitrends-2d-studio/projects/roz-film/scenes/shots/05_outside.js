@@ -1,7 +1,7 @@
 // shots/05_outside.js — action-focus inserts (hands doing the work) + the new outdoor ending (street run, park sunrise).
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, rng, linGrad } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, tube, hand, person, ARMS, pushup, dayLabel, paper, cam, blinkAt, drawHand } from '../lib/toon.js';
+import { LINE, shape, ell, box, stroke, tube, hand, person, ARMS, pushup, dayLabel, paper, cam, blinkAt, drawHand, walkArms } from '../lib/toon.js';
 import { TIMES } from '../lib/sets.js';
 import { insertArm, partial, sparkles, dustPuff, birds } from '../lib/common.js';
 import { street, park, runner, SY } from '../lib/outdoor.js';
@@ -84,7 +84,8 @@ registerShot('g05b', { draw(g, t, info) {
 registerShot('i01', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.14, x0: -60, x1: 20, y0: 40, y1: 10 }); const st = ease.inOut(prog(t, 0.6, 1.6));
   street(g, t, c, { time: 'sunrise', extra: (g) => {
-    person(g, { x: 900, y: SY + 6, s: 1.0, t, expr: st > 0.5 ? 'big' : 'smile', arms: st > 0.1 ? { l: [lerp(0.14, 2.6, st), lerp(0.12, 0.5, st)], r: [lerp(0.14, 2.6, st), lerp(0.12, 0.5, st)], lh: 'fist', rh: 'fist' } : ARMS.down, blink: blinkAt(t, 3, 0.4) });
+    const wk = t < 0.6, ph = t * 7.5, px = lerp(780, 900, ease.out(prog(t, 0, 0.62)));   // two steps out onto the street, then the stretch
+    person(g, { x: px, y: SY + 6, s: 1.0, t, legs: wk ? 'walk' : 'stand', walkPh: ph, expr: st > 0.5 ? 'big' : 'smile', arms: wk ? walkArms(ph) : st > 0.1 ? { l: [lerp(0.14, 2.6, st), lerp(0.12, 0.5, st)], r: [lerp(0.14, 2.6, st), lerp(0.12, 0.5, st)], lh: 'fist', rh: 'fist' } : ARMS.down, blink: blinkAt(t, 3, 0.4) });
   } });
   if (st > 0.9) emote(g, 'sparkle', 1080, 260, 1.2, t, 1.6);
   dayLabel(g, t, 'BAHAR', 'CHALO', { at: 0.3, size: 70, color: '#f2b33d' });

@@ -1,7 +1,8 @@
 // shots/04_day100_end.js — H: Day 100 (mirror, tiny Doubt, "Ho raha hai. Roz."), Z: end cards.
 import { E, registerShot, layer, blurLayer, veil, ease, prog, key, clamp, lerp, shake, alpha, glow, rng } from '/engine/core.js';
 import * as FX from '/engine/fx2d.js';
-import { LINE, shape, ell, box, stroke, tube, hand, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil, armsTo } from '../lib/toon.js';
+import { shotCam, toScreen, darkness, lightPool, castShadow, texture } from '../lib/cine.js';
+import { LINE, shape, ell, box, stroke, tube, hand, person, head, ARMS, doubt, dayLabel, paper, cam, blinkAt, boil, armsTo, walkArms } from '../lib/toon.js';
 import { room, deskFront, TIMES, GY, calendar, sneakers, notebook } from '../lib/sets.js';
 import { talkFor, speaking, partial, sparkles } from '../lib/common.js';
 import { emote, pow } from '../lib/comic.js';
@@ -44,7 +45,7 @@ registerShot('h03', { draw(g, t, info) {
 // h04 — close-up: he slowly smiles
 registerShot('h04', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.0, z1: 1.18, y0: 10, y1: -30 });
-  deskFront(g, t, c, { time: 'golden', heroS: 2.4, heroX: 960, expr: t < 0.7 ? 'neutral' : t < 1.4 ? 'smile' : 'smirk', arms: ARMS.down, window: false, notes: [], look: [0, 0.6], blink: blinkAt(t, 3, 0.5) });
+  deskFront(g, t, c, { time: 'golden', heroS: 2.4, heroX: 960, turn: 0.45 * (1 - ease.inOut(prog(t, 0.15, 0.85))), expr: t < 0.7 ? 'neutral' : t < 1.4 ? 'smile' : 'smirk', arms: ARMS.down, window: false, notes: [], look: [0, 0.6], blink: blinkAt(t, 3, 0.5) });
   glow(g, 1600, 150, 600, '#fff1c0', 0.3); emote(g, 'sparkle', 1240, 260, 1.2, t, 1.0); paper(g);
 }});
 
@@ -78,8 +79,9 @@ registerShot('h07', { draw(g, t, info) {
     box(g, 700, 160, 520, 760, '#fff3d0', { r: 6, t, seed: 3, lw: 6 }); glow(g, 960, 520, 900, '#fff1c0', 0.55);
     g.fillStyle = alpha('#fff3d0', 0.35); g.beginPath(); g.moveTo(700, 920); g.lineTo(1220, 920); g.lineTo(1700, 1300); g.lineTo(220, 1300); g.fill();
     box(g, 1210, 160, 70, 760, '#8a5a3c', { r: 4, t, seed: 4 });
-    const s = lerp(1.25, 0.55, k), x = lerp(1150, 960, k), y = lerp(1250, 900, k), bob = Math.abs(Math.sin(t * 7)) * 14 * (1 - k * 0.5);
-    person(g, { x, y: y - bob, s, t, back: true, arms: { l: [0.25 + Math.sin(t * 7) * 0.3, 0.2], r: [0.25 - Math.sin(t * 7) * 0.3, 0.2] }, legs: 'stand' });
+    const s = lerp(1.25, 0.55, k), x = lerp(1150, 960, k), y = lerp(1250, 900, k), ph = t * 6.5;
+    castShadow(g, (gg) => person(gg, { x, y, s, t, back: true, arms: walkArms(ph), legs: 'walk', walkPh: ph, noShadow: true }), { anchor: [x, y], sy: -0.35, skewX: 0.6, a: 0.3 });   // long shadow thrown back by the sunrise
+    person(g, { x, y, s, t, back: true, arms: walkArms(ph), legs: 'walk', walkPh: ph });
   });
   FX.dust(g, t, { count: 60, color: '#fff3d0', a: 0.45 }); FX.lensStreak(g, 960, 520, 1800, '#fff0c8', 0.25);
   paper(g);

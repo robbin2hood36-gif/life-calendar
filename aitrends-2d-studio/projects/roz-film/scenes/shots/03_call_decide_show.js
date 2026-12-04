@@ -51,8 +51,8 @@ registerShot('e06', { draw(g, t, info) {
 registerShot('f01', { draw(g, t, info) {
   const c = cam(t, info.dur, { z0: 1.35, z1: 1.45, x0: 700, x1: 760, y0: 120, y1: 110 }); const sp = speaking(info.globalT, 'd15');
   room(g, t, c, { time: 'night', notes: [], lampOn: true, shoes: { dust: 1, cobweb: 1 }, extra: (g) => {
-    doubt(g, 1450, GY + 10, 210, t, { moodE: sp ? 'sly' : 'smug', look: [1, 0] });
-    person(g, { x: 1720, y: GY + 20, s: 0.9, t, expr: 'worried', arms: ARMS.down, look: [1, 1], blink: blinkAt(t, 3) });
+    { const ln = 0.16 * ease.inOut(prog(t, 0.6, 1.4)); g.save(); g.translate(1450, GY + 10); g.rotate(ln); g.translate(-1450, -GY - 10); doubt(g, 1450, GY + 10, 210, t, { moodE: sp ? 'sly' : 'smug', look: [1, 0], aura: 0.7 }); g.restore(); }
+    person(g, { x: 1720, y: GY + 20, s: 0.9, t, expr: t > 1.2 ? 'sad' : 'worried', arms: ARMS.down, turn: -0.55 * ease.inOut(prog(t, 0.1, 0.6)) + 0.35 * ease.inOut(prog(t, 2.2, 2.8)), look: [-0.4, t > 1.2 ? 1 : 0.6], blink: blinkAt(t, 3) });
   } });
   if (sp) FX.rings(g, 900, 560, t, { color: '#ffd54a', a: 0.2 });
   paper(g);
