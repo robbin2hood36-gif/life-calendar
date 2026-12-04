@@ -23,7 +23,7 @@ function scene(g, t, l1, l2) {
   windowLight(g, [700, 80], [1250, 20], [760, 760], t, { a: 0.55, color: '#ffd9a0', mode: 'screen', rain: false, id: 'thumbA' });
   windowLight(g, [1260, 10], [1800, -40], [1310, 700], t, { a: 0.45, color: '#ffd9a0', mode: 'screen', rain: false, id: 'thumbB' });
   // hero pose first on a scratch canvas to find his hand, then hang the calendar so the marker lands on DAY 10
-  const P = { x: 430, y: 1230, s: 2.0, t, expr: 'grit', legs: 'none', lean: 0.14, turn: 0.55, look: [1, -0.35], arms: { l: [0.3, 1.0], r: [1.9, 0.22], lh: 'fist', rh: 'grip' } };
+  const P = { x: 430, y: 1230, s: 2.0, t, expr: 'grit', legs: 'none', lean: 0.14, turn: 0.95, look: [1, -0.1], tilt: -0.06, arms: { l: [0.3, 1.0], r: [1.9, 0.22], lh: 'fist', rh: 'grip' } };
   const scratch = new OffscreenCanvas(8, 8).getContext('2d'); const info = person(scratch, P), [hx, hy] = info.handsW[1], ha = info.handAng[1];
   const fc = [hx + Math.cos(ha) * 50, hy + Math.sin(ha) * 50], ma = ha - 1.15, md = [Math.cos(ma), Math.sin(ma)];   // fist centre; the marker goes through it, tip up and forward
   const mk = [fc[0] + md[0] * 120, fc[1] + md[1] * 120];   // marker tip

@@ -58,7 +58,7 @@ export function face(g, x, y, r, o = {}) {
     if (closed) stroke(g, [[cx - 9 * k, cy], [cx, cy + (expr === 'sleepy' ? 2 : 4) * k], [cx + 9 * k, cy]], ink, 4 * k, { t, amp: 0.3 });
     else if (expr === 'big' || expr === 'happy') stroke(g, [[cx - 9 * k, cy + 3 * k], [cx, cy - 6 * k], [cx + 9 * k, cy + 3 * k]], ink, 4.5 * k, { t, amp: 0.3 });
     else if (expr === 'tired') { ell(g, cx, cy + 2 * k, 7 * k, 5 * k, ink, { line: null, amp: 0.3, t }); stroke(g, [[cx - 10 * k, cy - 4 * k], [cx + 10 * k, cy - 2 * k]], who.skinShade || LINE, 3 * k, { t, amp: 0.3 }); }
-    else { const er = (expr === 'surprised' ? 10 : 7.5) * k; ell(g, cx, cy, er * 0.85, er, ink, { line: null, amp: 0.4, t }); ell(g, cx + 2.5 * k, cy - 3 * k, 2.4 * k, 2.4 * k, '#fff', { line: null, amp: 0, n: 8 }); }
+    else { const er = (expr === 'surprised' ? 10 : 7.5) * k, fw = 1 - Math.max(0, sx * clamp(o.turn || 0, -1, 1)) * 0.3; ell(g, cx, cy, er * 0.85 * fw, er, ink, { line: null, amp: 0.4, t }); ell(g, cx + 2.5 * k, cy - 3 * k, 2.4 * k, 2.4 * k, '#fff', { line: null, amp: 0, n: 8 }); }
   }
   if (expr === 'cry' || expr === 'sad') { g.save(); g.globalAlpha *= expr === 'cry' ? 0.9 : 0.0; ell(g, x - ex, y + 22 * k, 4 * k, 7 * k, '#9fd4ff', { line: null, t }); g.restore(); }
   // nose
@@ -89,8 +89,9 @@ export function head(g, x, y, r, o = {}) {
   const { who = HERO, t = 0, tilt = 0, sweat = 0 } = o; const k = r / 70, tn = clamp(o.turn || 0, -1, 1);
   g.save(); g.translate(x, y); g.rotate(tilt);
   // ears (a head turn hides the far ear and shows more of the near one)
-  if (tn < 0.7) ell(g, -r * (0.96 - Math.max(0, tn) * 0.12) - Math.max(0, -tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, -tn) * 0.4), 17 * k, who.skin, { t, seed: 3, lw: 4 * k });
-  if (tn > -0.7) ell(g, r * (0.96 - Math.max(0, -tn) * 0.12) + Math.max(0, tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, tn) * 0.4), 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
+  // turning toward screen-right (tn > 0) brings the screen-left ear round and hides the screen-right one behind the head
+  if (tn > -0.7) ell(g, -r * (0.96 - Math.max(0, -tn) * 0.12) - Math.max(0, tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, tn) * 0.4), 17 * k, who.skin, { t, seed: 3, lw: 4 * k });
+  if (tn < 0.7) ell(g, r * (0.96 - Math.max(0, tn) * 0.12) + Math.max(0, -tn) * r * 0.04, 8 * k, 12 * k * (1 + Math.max(0, -tn) * 0.4), 17 * k, who.skin, { t, seed: 4, lw: 4 * k });
   stroke(g, [[-r * 0.98, 2 * k], [-r * 0.9, 12 * k]], who.skinShade, 3 * k, { t }); stroke(g, [[r * 0.98, 2 * k], [r * 0.9, 12 * k]], who.skinShade, 3 * k, { t });
   // face: longer, defined jaw + chin
   const F = [[-r * 0.97, -12 * k], [-r * 0.9, -r * 0.62], [-r * 0.55, -r * 0.95], [0, -r * 1.02], [r * 0.55, -r * 0.95], [r * 0.9, -r * 0.62], [r * 0.97, -12 * k], [r * 0.9, r * 0.55], [r * 0.62, r * 0.95], [r * 0.25, r * 1.14], [0, r * 1.17], [-r * 0.25, r * 1.14], [-r * 0.62, r * 0.95], [-r * 0.9, r * 0.55]];
