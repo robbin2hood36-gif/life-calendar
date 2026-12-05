@@ -1,0 +1,23 @@
+{
+ "title": "99% vs 1%: Same Parchhai, Alag Choice",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "nightink",
+ "voiceover": "input/voiceover.wav",
+ "script": null,
+ "duration": 41.0,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.4,
+ "music": {
+  "enabled": true,
+  "gainDb": -4
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

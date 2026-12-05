@@ -94,6 +94,8 @@ python3 ../.claude/skills/parchhai-video/scripts/place_lines.py --project projec
 ```
 This writes `input/voiceover.wav`, which has silence between lines, and sets `config.voiceover`.
 
+**No-voice episode** (music and SFX only): leave `story/voice.json` as `{"lines": []}` and still run `place_lines.py`. It writes a silent voice track, which `mix.py` needs. Then raise the music in `config.json` to `"music": {"enabled": true, "gainDb": -4}`, because there is no voice to sit under.
+
 ### 8. Sound
 Run `python3 audio/mix.py --project projects/<slug>`. It adds generated music (moods: `mystery tension action wonder hopeful sad triumph playful calm dark epic`), SFX cues from shots.json, ducking and −14 LUFS loudness. It writes `out/<title>.mp4`. It needs numpy and scipy (`pip install scipy` if the import fails). The `aitrends-2d-studio:video-sound` skill explains the music and SFX plan in detail.
 

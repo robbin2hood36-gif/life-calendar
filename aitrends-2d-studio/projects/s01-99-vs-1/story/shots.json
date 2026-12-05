@@ -1,0 +1,284 @@
+{
+ "title": "99% vs 1%: Same Parchhai, Alag Choice",
+ "duration": 41,
+ "music": [
+  {
+   "start": 0,
+   "end": 29,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 29,
+   "end": 41,
+   "mood": "hopeful",
+   "intensity": 0.65
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "set": "split-bedroom",
+   "scene": "hook + round 1: 6:00 AM alarm",
+   "start": 0,
+   "end": 12,
+   "sfx": [
+    {
+     "at": 0.12,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 0.5,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 0.6,
+     "name": "riser",
+     "gain": -14,
+     "dur": 2.4
+    },
+    {
+     "at": 3.0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 3.3,
+     "name": "audio/sfx/alarm.wav",
+     "gain": -8
+    },
+    {
+     "at": 4.15,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 4.75,
+     "name": "keyclick",
+     "gain": -2
+    },
+    {
+     "at": 4.9,
+     "name": "keyclick",
+     "gain": -4,
+     "seed": 41
+    },
+    {
+     "at": 5.3,
+     "name": "hit",
+     "gain": -4
+    },
+    {
+     "at": 5.5,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 7.0,
+     "name": "whoosh",
+     "gain": -16,
+     "seed": 5
+    },
+    {
+     "at": 8.5,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "s02",
+   "set": "split-desk",
+   "scene": "round 2: 11:47 PM phone",
+   "start": 12,
+   "end": 20.5,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.4,
+     "name": "phonebuzz",
+     "gain": -16
+    },
+    {
+     "at": 1.5,
+     "name": "counter",
+     "gain": -12,
+     "dur": 2.5
+    },
+    {
+     "at": 1.2,
+     "name": "clock",
+     "gain": -18,
+     "dur": 3.0
+    },
+    {
+     "at": 4.3,
+     "name": "hit",
+     "gain": -4
+    },
+    {
+     "at": 4.35,
+     "name": "ding",
+     "gain": -8,
+     "seed": 3
+    },
+    {
+     "at": 5.2,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "s03",
+   "set": "split-room",
+   "scene": "round 3: result fail",
+   "start": 20.5,
+   "end": 29,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "pageflip",
+     "gain": -8
+    },
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -8,
+     "seed": 7
+    },
+    {
+     "at": 3.15,
+     "name": "kick",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 3.8,
+     "name": "hit",
+     "gain": -4
+    },
+    {
+     "at": 4.0,
+     "name": "ding",
+     "gain": -8
+    },
+    {
+     "at": 4.6,
+     "name": "pop",
+     "gain": -8,
+     "seed": 12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "s04",
+   "set": "split-scorecard",
+   "scene": "3 din baad scorecard",
+   "start": 29,
+   "end": 35,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 1.2,
+     "name": "shimmer",
+     "gain": -8
+    },
+    {
+     "at": 1.25,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  },
+  {
+   "id": "s05",
+   "set": "full-night",
+   "scene": "ending question + loop",
+   "start": 35,
+   "end": 41,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 2.3,
+     "name": "powerup",
+     "gain": -14
+    },
+    {
+     "at": 4.3,
+     "name": "pop",
+     "gain": -6
+    },
+    {
+     "at": 5.6,
+     "name": "riser",
+     "gain": -16,
+     "dur": 0.6
+    }
+   ],
+   "in": {
+    "type": "cut"
+   },
+   "bars": "none",
+   "notes": "",
+   "line": ""
+  }
+ ]
+}
