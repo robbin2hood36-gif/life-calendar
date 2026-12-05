@@ -48,6 +48,12 @@ export const STYLES = {
     grade: { contrast: 1.04, sat: 1.04, lift: [0.02, 0.015, 0.03], gamma: [1.03, 1.02, 1.0], gain: [1.02, 1.0, 0.97], vignette: 0.26, grain: 0.05, bloom: 0.3 },
     moods: {},
   },
+  nightink: {
+    name: 'Night Ink', desc: 'Hand-drawn chalk lines on near-black, one coloured character, glowing shadows. No grain, so videos stay small (low MB).',
+    ink: '#0e0d12', inkFar: '#2a2733', feature: '#f4efe6', rimWidth: 3, ui: { ...UI, card: 'rgba(20,18,28,.92)', accent: '#ff6a5a', gold: '#f2b33d' },
+    grade: { contrast: 1.03, sat: 1.02, lift: [0, 0, 0.01], gamma: [1, 1, 1], gain: [1, 1, 1], vignette: 0.45, grain: 0, bloom: 0.35 },
+    moods: {},
+  },
   storybook: {
     name: 'Soft Storybook', desc: 'Lighter pastel palette, lower contrast, lavender shadows, gentle paper grain — friendlier, family tone.',
     ink: '#1a1622', inkFar: '#4a4258', feature: '#fffaf0', rimWidth: 5, ui: { ...UI, card: 'rgba(40,36,60,.9)', accent: '#ff8a7a', gold: '#ffd98a' },

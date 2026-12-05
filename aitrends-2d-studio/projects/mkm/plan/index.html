@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mann Ke Monster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Kalam:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a creator's series bible, warm and direct, in the user's Hinglish
+   IDEA the animation studio's pitch book: character sheets on squared paper, storyboard strips, a cricket scorecard
+   PICTURE the rendered villain sheet, full width, then the cast, the scoreboard frame and the Ep 1 thumbnail
+   COLOUR paper #f4ead8 and charcoal ink by day; the night bedroom #17131d by night; mustard #f2b33d (Arjun), pencil red #d64a33
+   TYPE Fredoka for titles (same as the sheets), Nunito for text, Kalam only for the monsters' lines
+   LAYOUT title and three facts across the top, sheet under it; sections alternate image beside text; tables scroll on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f4ead8,#17131d);--card:light-dark(#fffaf0,#221c2a);--ink:light-dark(#2a1d18,#efe6d6);--soft:light-dark(#6b5a50,#b8aec2);--line:light-dark(#dcccb2,#3a3146);--mus:#f2b33d;--red:light-dark(#c2412f,#ff7a63);--grid:light-dark(rgba(120,150,190,.18),rgba(180,160,220,.07))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,76px);color:var(--mus);-webkit-text-stroke:2px #2a1d18;paint-order:stroke fill;text-shadow:4px 5px 0 rgba(42,29,24,.25)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+h3{font-size:22px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:clamp(18px,2vw,21px);max-width:60ch;margin:12px 0 22px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-bottom:22px}
+.fact{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:12px 16px}
+.fact b{display:block;font-family:Fredoka,sans-serif;font-size:20px}
+.fact span{color:var(--soft);font-size:15px}
+figure{margin:0}
+.shot{display:block;width:100%;height:auto;border:3px solid #2a1d18;border-radius:18px;box-shadow:6px 8px 0 rgba(42,29,24,.18)}
+figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.two.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vert{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.35fr);gap:clamp(14px,2.4vw,32px);align-items:start}
+.vert .shot{border-radius:22px}
+.vert ol{margin:0 0 12px;padding-left:1.2em;display:grid;gap:8px}
+ul.why{padding:0;margin:0;list-style:none;display:grid;gap:12px}
+ul.why li{background:var(--card);border-left:6px solid var(--red);border-radius:10px;padding:12px 16px}
+ul.why b{font-family:Fredoka,sans-serif;font-size:19px;font-weight:600}
+.scroll{overflow-x:auto;border:2px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:Fredoka,sans-serif;font-weight:600;font-size:16px;background:color-mix(in srgb,var(--mus) 22%,var(--card))}
+tr:last-child td{border-bottom:0}
+td.m{font-family:Fredoka,sans-serif;font-size:17px;white-space:nowrap}
+.say{font-family:Kalam,cursive;color:var(--red);font-size:17px}
+.board{display:grid;gap:10px}
+.beat{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:14px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px}
+.beat time{font-family:Fredoka,sans-serif;font-size:19px;white-space:nowrap;color:var(--red)}
+.beat p{margin:0 0 4px}
+.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:1px 9px;margin-right:6px;background:color-mix(in srgb,var(--mus) 35%,var(--card))}
+.tag.v{background:color-mix(in srgb,#7d5fc4 30%,var(--card))}
+ol.inn{margin:0;padding-left:1.2em;display:grid;gap:8px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:12px}
+.rule{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px}
+.ask{background:#2a1d18;color:#f4ead8;border-radius:22px;padding:clamp(20px,3vw,34px)}
+.ask h2{color:var(--mus)}
+.ask ol{margin:0;padding-left:1.3em;display:grid;gap:10px;font-size:18px}
+.ask small{display:block;color:#c9b9a6;font-size:15px;margin-top:2px}
+.note{color:var(--soft);font-size:15px}
+a{color:var(--red)}
+.night{background:#0f0e13;color:#efe6d6;background-image:none}
+.night h2{color:#f2b33d}.night .lede{color:#e6dccb}.night figcaption,.night .note{color:#b8aec2}
+.night .shot{border-color:#3a3146;box-shadow:0 0 0 1px #000,0 18px 40px rgba(0,0,0,.45)}
+.night .scroll{background:#17151d;border-color:#3a3146}.night th{background:#241f30;color:#efe6d6}.night td{border-color:#2e2838}
+.night ul{padding-left:1.2em;margin:0 0 14px;display:grid;gap:6px}
+.vert3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-bottom:18px}
+.vert3 .shot{border-radius:20px}
+.prompt{background:var(--card);border:2px solid var(--line);border-radius:14px;margin-bottom:12px}
+.prompt summary{cursor:pointer;padding:14px 16px;font-family:Fredoka,sans-serif;font-size:19px;font-weight:600;min-height:44px}
+.prompt .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:0 16px 10px}
+.prompt button{font:700 15px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--mus);color:#2a1d18;cursor:pointer}
+.prompt button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.prompt pre{margin:0;padding:14px 16px 18px;max-height:460px;overflow:auto;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;border-top:1px solid var(--line)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px}
+.steps li{counter-increment:s;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px 10px 3.2em;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:9px;width:1.7em;height:1.7em;border-radius:50%;background:var(--mus);color:#2a1d18;font:700 15px/1.7em Fredoka,sans-serif;text-align:center}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;background:color-mix(in srgb,var(--mus) 18%,transparent);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+@media(max-width:600px){.vert3{grid-template-columns:minmax(0,1fr);max-width:360px;margin-inline:auto}}
+@media(min-width:861px){.stick{position:sticky;top:24px}}
+@media(max-width:860px){.two,.two.flip,.pair{grid-template-columns:minmax(0,1fr)}.vert{grid-template-columns:repeat(2,minmax(0,1fr))}.vert>div{grid-column:1/-1}}
+@media(max-width:600px){body{font-size:16px}table{font-size:13px}th,td{padding:7px 8px}.beat{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>Mann Ke Monster</h1>
+  <p class="lede">Arjun ka sabse bada dushman uski apni parchhai hai. Har problem mein woh ek naya roop leti hai: Kal, Scrollu, Adhoora, Dhundh, Chatora, LKK. Arjun roz usse ladta hai, kabhi haarta hai, kabhi jeetta hai, aur har episode ek trick deta hai jo viewer aaj hi try kar sake.</p>
+  <div class="facts">
+   <div class="fact"><b>Shorts + 1 long video</b><span>4 Shorts har hafte, 1 long video (6 se 8 min) har Sunday</span></div>
+   <div class="fact"><b>Narrator nahi</b><span>AI voice sirf jab character bolta hai; baaki visuals, text aur SFX</span></div>
+   <div class="fact"><b>Life ka scorecard</b><span>Cricket scoreboard har episode mein: "OUT! b KAL"</span></div>
+  </div>
+  <figure>
+   <img class="shot" src="img/monsters.jpg" width="1600" height="900" alt="Character sheet: six hand-drawn shadows shaped like Arjun, Kal, Scrollu, Adhoora, Dhundh, Chatora and LKK, each with its problem and catchphrase">
+   <figcaption>Villain sheet, hamare engine mein render kiya hua. Har parchhai ki body Arjun jaisi hai (wahi hoodie, wahi kad), par hand-drawn: kaali pencil hatching, kinaron pe bikhre hue scribble, dhuaan, aur chamakti aankhein. Roop badalta hai toh pose, aankhon ka rang aur haath ki cheez badalti hai. Adhoora aadha Arjun hai, aadha parchhai; LKK ke peeche logon ki bheed.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<section class="band night" id="night">
+ <div class="wrap">
+  <h2>Naya default look: Night Ink</h2>
+  <p class="lede">Aapke teesre reference jaisa andhera aur saaf frame, par hamare apne hand-drawn style mein. Lines chalk jaisi hain, frame mein sirf Arjun rangeen hai, aur parchhai apne roop ke rang mein peeche se chamakti hai.</p>
+  <figure style="margin-bottom:22px">
+   <img class="shot" src="img/night-169.jpg" width="1280" height="720" alt="Night Ink frame, 16:9: dark bedroom drawn in chalk lines, Arjun asleep in bed in his mustard hoodie, his Kal shadow stands beside the side table with a lavender rim glow, the scoreboard reads Arjun 0/1, b Kal, 6:00 AM, a red OUT! stamp, and the shadow says Kal se pakka">
+   <figcaption>8 second ka animated sample (16:9, 720p): 5:59 baje parchhai jaagti hai, alarm bajta hai, woh snooze daba deti hai, OUT!, aur parchhai badi ho jati hai. Video file alag se bheji hai.</figcaption>
+  </figure>
+  <div class="two">
+   <figure>
+    <img class="shot" src="img/night-forms.jpg" width="1600" height="900" alt="All six shadow forms in the Night Ink look, each glowing from behind in its own colour: Kal lavender, Scrollu cyan, Adhoora coral, Dhundh pale blue, Chatora amber, LKK pink">
+    <figcaption>Chhe roop, andhere mein. Har roop ka rang kabhi nahi badlega.</figcaption>
+    <h3 style="margin-top:22px">Reference se kya liya, kya nahi</h3>
+    <p>Liya: andhera kamra, ek chamakti parchhai, kam shabd, time ka text. Nahi liya: battery meter aur roshni wali taar. Woh us channel ki pehchaan hai. Hamari pehchaan cricket scoreboard aur Chhotu hai.</p>
+   </figure>
+   <div>
+    <h3>Kam MB ka raaz</h3>
+    <ul>
+     <li>Background saaf aur andhera, grain ya paper texture nahi. Jo pixel nahi badalta, uske MB nahi lagte.</li>
+     <li>Hilta sirf wahi hai jo kahani mein zaroori hai: parchhai, aankhein, ghadi, text.</li>
+     <li>Export: H.264, animation tuning, crf 28. Long video 720p, Shorts 1080x1920.</li>
+     <li>Aapka reference WhatsApp se aaya tha, isliye woh pehle se compress tha. YouTube pe upload ke liye crf 24 wali copy daalein, WhatsApp ke liye crf 28.</li>
+    </ul>
+    <div class="scroll">
+     <table>
+      <thead><tr><th>File (720p)</th><th>Video bitrate</th><th>MB per minute</th></tr></thead>
+      <tbody>
+       <tr><td>Aapka reference (WhatsApp)</td><td>247 kbps</td><td>2.8 (audio ke saath)</td></tr>
+       <tr><td>Hamara sample, crf 24</td><td>662 kbps</td><td>5.0 (bina audio)</td></tr>
+       <tr><td>Hamara sample, crf 28</td><td>382 kbps</td><td>2.9 (bina audio), lagbhag 3.6 audio ke saath</td></tr>
+       <tr><td>Hamara sample, crf 30</td><td>281 kbps</td><td>2.1 (bina audio)</td></tr>
+      </tbody>
+     </table>
+    </div>
+    <p class="note" style="margin-top:10px">Hamari parchhai mein hand-drawn texture hai, isliye same setting pe thoda zyada MB lagta hai. crf 30 pe texture thoda dhundhla hone lagta hai, isliye default crf 28 hai.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Naya layout, wahi Arjun</h2>
+  <div class="vert3">
+   <figure><img class="shot" src="img/layout-wall.jpg" width="720" height="1280" alt="Vertical frame: Arjun asleep in bed, a lamp at the bottom, his giant hand-drawn shadow rises on the wall with glowing lavender eyes, holding his gym calendar; text: Ye meri parchhai hai"><figcaption>1. Deewar wali parchhai (hook)</figcaption></figure>
+   <figure><img class="shot" src="img/layout-split.jpg" width="720" height="1280" alt="Vertical split frame: top half Arjun ka plan, Arjun in daylight with a gym bag; scoreboard Arjun 0, 1 Parchhai; bottom half Parchhai ka plan, his shadow asleep on the bed hugging the alarm clock"><figcaption>2. Plan vs Parchhai</figcaption></figure>
+   <figure><img class="shot" src="img/layout-night.jpg" width="720" height="1280" alt="Vertical Night Ink frame: scoreboard Arjun 0/1, b Kal, 6:00 AM; red OUT! stamp; the Kal shadow with lavender glow stands by the side table while Arjun sleeps; the shadow says Kal se pakka"><figcaption>3. Night room (Night Ink)</figcaption></figure>
+  </div>
+  <p>Arjun ka character wahi hai. Badla hai frame. Teen vertical layouts har Short mein repeat honge, taaki feed mein channel ek second mein pehchaana jaaye:</p>
+  <ol class="inn">
+   <li><b>Deewar wali parchhai (hook).</b> Arjun neeche so raha hai, uski parchhai deewar pe uthti hai, aankhein khulti hain, upar 3 se 4 shabd. Apni hi parchhai ka zinda ho jaana pehle 2 second mein scroll rokta hai.</li>
+   <li><b>Plan vs Parchhai (beech ka hissa).</b> Upar Arjun ka plan, roshni mein. Neeche parchhai ka plan, raat mein. Beech mein cricket score. Viewer khud ko upar wale hisse mein dekhta hai.</li>
+   <li><b>Night room (kahani ka hissa).</b> Kamra side se, parchhai bed ke paas, upar scoreboard, neeche caption. Yahi look long video ka bhi hai.</li>
+  </ol>
+  <p style="margin-top:12px"><b>Roshni ka rule:</b> jab Arjun bahana banata hai, lamp neeche hota hai aur parchhai deewar pe badi ho jati hai. Jab woh kaam karta hai, khidki se subah ki dhoop aati hai aur parchhai chhoti hoti jati hai. Bina ek shabd bole viewer samajh jata hai ki kaun jeet raha hai.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>Aapke 2 references se kya liya, kya alag kiya</h2>
+   <p>Dono videos ek hi problem, bina narrator ke, ek villain ke through dikhate hain. Yahi formula rakhenge. Alag yeh hoga ki hamara villain koi bahar ka monster nahi, Arjun ki apni parchhai hai. Message seedha hai: tumhara dushman tum khud ho.</p>
+   <p>Ek shadow sirf ek video chalata hai. Ek hi parchhai ke chhe roop ek series chalate hain: viewer Kal ki lavender neend wali aankhein ek second mein pehchaan lega, aur agla roop dhundhega.</p>
+  </div>
+  <div class="scroll">
+   <table>
+    <thead><tr><th></th><th>Reference 1</th><th>Reference 2</th><th>Mann Ke Monster</th></tr></thead>
+    <tbody>
+     <tr><td class="m">Villain</td><td>Ek laal shadow</td><td>Ek kaala scribble shadow</td><td>Arjun ki apni parchhai, 6 roop. Body Arjun jaisi, aankhein har roop mein alag</td></tr>
+     <tr><td class="m">Device</td><td>Game HUD: "MISSION FAILED"</td><td>Countdown: "16 HOURS LEFT"</td><td>Cricket scoreboard: "OUT! b KAL", "ARJUN 1* NOT OUT"</td></tr>
+     <tr><td class="m">Kahani</td><td>Ek video, ek ladka</td><td>Ek video, ek ladki</td><td>Series: Arjun, Rohan, aur Chhotu (Aadat ka paudha)</td></tr>
+     <tr><td class="m">Duniya</td><td>Western city</td><td>Western student</td><td>Indian ghar, hostel, shaadi, coaching, chai</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two flip">
+  <div>
+   <h2>Pichhli video kyun nahi chali</h2>
+   <ul class="why">
+    <li><b>Impressions hi kam the.</b> YouTube ne video logon ko dikhaya hi nahi. Naye channel ki ek akeli 3 minute ki video ko YouTube shuru mein bahut kam logon ko dikhata hai. Shorts se pehli impressions sabse jaldi aati hain.</li>
+    <li><b>Ek akeli video thi, series nahi.</b> Koi wajah nahi thi ki viewer channel pe wapas aaye. Recurring characters wapas laate hain.</li>
+    <li><b>Title salaah tha, situation nahi.</b> "Roz Show Up Karo" advice hai. Log us situation pe click karte hain jo unke saath hoti hai: "DIN 1 (47vi baar)".</li>
+   </ul>
+  </div>
+  <figure>
+   <img class="shot" src="img/thumb-ep1.jpg" width="1600" height="900" alt="Episode 1 thumbnail: the Kal shadow monster sits on Arjun in bed; the gym calendar says Din 1 in every box; text: Din 1, 47vi baar">
+   <figcaption>Long video #1 ka thumbnail: ek chehra, chamakti aankhein, 3 shabd.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Heroes</h2>
+  <div class="pair">
+   <figure><img class="shot" src="img/heroes.jpg" width="1600" height="900" alt="Arjun in his mustard hoodie, his friend Rohan in a teal cap, and Chhotu the habit plant growing from Din 1 to Din 100"><figcaption>Chhotu (Aadat) har din badhta hai jab Arjun show up karta hai, aur murjha jata hai jab woh skip karta hai. Viewer usko bachana chahega.</figcaption></figure>
+   <figure><img class="shot" src="img/arjun-expressions.jpg" width="1600" height="900" alt="Arjun expression sheet: josh, neend, tension, udaas, khushi, zid, shock, smart"><figcaption>Dialogue kam hai, isliye chehra kahani bolta hai. Aath expressions engine mein ready hain. Haath ab chhote kar diye hain, taaki body ke hisaab se sahi lagein.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <figure>
+   <img class="shot" src="img/cricket-frame.jpg" width="1600" height="900" alt="Style frame: Arjun asleep, the Kal shadow holds the ringing alarm clock, a big OUT! stamp and a cricket scoreboard: Arjun 0/1, bowler Kal, target 30 din gym">
+   <figcaption>Signature frame: Arjun ki zindagi ek cricket match hai.</figcaption>
+  </figure>
+  <div>
+   <h2>Signature: life ka scorecard</h2>
+   <p>India mein har koi cricket scoreboard padhna jaanta hai. Isliye bina narrator ke bhi score turant samajh aata hai.</p>
+   <p>Har monster ek bowler hai. Har bahana ek delivery. Skip kiya toh wicket gira, show up kiya toh run bane. Episode ke end mein scorecard aata hai: kitne din, kitne wicket, monster ka size kitna bacha.</p>
+   <p>Reference 1 mein game HUD tha. Yeh hamara apna Indian HUD hai, aur har video mein same rahega, taaki channel ek frame mein pehchaana jaaye.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Pehle 8 Shorts</h2>
+  <div class="scroll">
+   <table>
+    <thead><tr><th>#</th><th>Monster</th><th>Pehle 2 second (hook)</th><th>Trick (takeaway)</th><th>Title</th></tr></thead>
+    <tbody id="shorts"></tbody>
+   </table>
+  </div>
+  <p class="note" style="margin-top:10px">Har Short ke end mein sawaal: "Tumhari parchhai ka kaun sa roop hai?" Jo roop comments mein sabse zyada aaye, agla episode uska.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>Short #1: "Kal se pakka" (40 sec, 9:16)</h2>
+   <p>Sirf 4 voice lines. Baaki sab text, scoreboard aur sound effects. Dono naye layouts isi Short mein aate hain. Last frame wapas pehle frame se judta hai, taaki Short loop ho.</p>
+   <div class="board" id="board"></div>
+  </div>
+  <div class="stick">
+   <h2>Long video #1: "DIN 1 (47vi baar)"</h2>
+   <p>7 se 8 minute, ek cricket match ki tarah:</p>
+   <ol class="inn">
+    <li><b>Toss (0:00 se 0:40).</b> Calendar ke har box mein "DIN 1". Bed ke neeche do lavender aankhein. Target: 30 din gym.</li>
+    <li><b>Innings 1, Kal bowling karta hai (0:40 se 3:00).</b> Har bahana ek delivery: baarish, sardi, "aaj Sunday hai", "pehle naye joote". Har wicket pe Kal aur bhaari. Score 0/7.</li>
+    <li><b>Strategic timeout (3:00 se 4:00).</b> Rohan ki trick: 2-minute rule, joote bed ke paas.</li>
+    <li><b>Innings 2, comeback (4:00 se 6:30).</b> Din 3, Din 7 (dhundh wali subah), Din 14. Bukhaar wala din: sirf 1 push-up, "zero mat hone do". Kal chhota hota jata hai, Chhotu badhta hai.</li>
+    <li><b>Result (6:30 se 7:30).</b> Scorecard: "ARJUN WON. 30/30 din. Kal ka size: 3%." Ant mein Scrollu ki cyan aankhein: agla episode.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Upload aur packaging ke rules</h2>
+  <div class="rules">
+   <div class="rule"><h3>Hafta</h3>Mon, Wed, Fri, Sat: Short (30 se 45 sec). Sunday: long video. Pehle 2 hafte mein sabhi 6 monsters ka intro Short.</div>
+   <div class="rule"><h3>Title</h3>Roman Hinglish, 50 characters se kam. Ek situation jo viewer ke saath hoti hai, aur monster. Title mein "motivation" shabd nahi.</div>
+   <div class="rule"><h3>Thumbnail</h3>Dark background taaki aankhein chamkein. Arjun ka chehra bada. Zyada se zyada 3 shabd.</div>
+   <div class="rule"><h3>Pehchaan</h3>Har roop har baar same dikhe. Aankhon ka rang, pose aur haath ki cheez kabhi nahi badlegi. Parchhai ki body hamesha Arjun jaisi.</div>
+   <div class="rule"><h3>Numbers</h3>Long video: impressions aur CTR. Shorts: "viewed vs swiped away". Faisla 10 Shorts ke baad, ek video ke baad nahi.</div>
+   <div class="rule"><h3>Imaandaari</h3>Viral ki guarantee koi nahi de sakta. Yeh plan isliye bana hai ki YouTube ko testing ke liye zyada Shorts milein, aur jo chale use long video mein badhaya ja sake.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="skill">
+ <div class="wrap">
+  <h2>Aapki skill aur 2 master prompts</h2>
+  <p>Ek Claude Code skill banayi hai: <code>parchhai-video</code>. Yeh repo mein <code>.claude/skills/parchhai-video/</code> pe hai. Jab bhi aap is repo mein Claude Code kholenge, yeh apne aap load hogi. Bas likhiye, jaise "Scrollu ka short banao, raat 1 baje reels", aur Claude yeh kadam follow karega:</p>
+  <ol class="steps">
+   <li>Topic se project banana (Short 9:16 ya long 16:9, Night Ink look).</li>
+   <li>Script, master prompt 1 se. Aapko dikhayega, aapke OK ke baad aage.</li>
+   <li>Scene aur animation sheet, master prompt 2 se: har shot, har second.</li>
+   <li>Shots ka code, stills se check, phir render.</li>
+   <li>Voice lines (sirf jab character bole) time pe lagana, music aur SFX.</li>
+   <li>Kam MB wala export, title, thumbnail aur pinned comment.</li>
+  </ol>
+  <p>Prompts ko Claude Code ke bahar bhi use kar sakte hain. Copy karke <code>{{ }}</code> wali jagah bharein aur kisi bhi AI chat mein paste karein.</p>
+  <details class="prompt">
+   <summary>Master prompt 1: Script writing</summary>
+   <div class="bar"><button type="button" data-copy="p1">Copy prompt</button><span class="note" aria-live="polite" id="p1s"></span></div>
+   <pre id="p1">You are the head writer of a Hindi/Hinglish animated YouTube channel for Indian youth (17 to 28). Every episode turns one everyday problem into a fight between Arjun and his own shadow. Write the script for one episode.
+
+## SERIES CONTEXT (fixed, do not change)
+
+### Cast
+- **Arjun (21):** mustard hoodie, college or job-hunt age, an ordinary Indian home. He speaks little; his face and body tell the story.
+- **The villain: Arjun&#x27;s own parchhai (shadow).**
+  - Look: same body as Arjun, hand-drawn black (pencil hatching, scribbly fur edge), glowing eyes.
+  - Each problem is a different roop (form). A form never changes its eye colour, pose or prop.
+  - Size is power: it grows when Arjun gives in and shrinks with each small win. It never dies; at the end it is a normal small shadow at his feet.
+- **The six forms:**
+  - **KAL** (procrastination). Lavender sleepy eyes, melting, holds the KAL alarm clock. Says &quot;Kal se pakka...&quot;
+  - **SCROLLU** (phone addiction). Cyan spiral eyes, hunched over a glowing phone. Says &quot;Bas ek aur reel.&quot;
+  - **ADHOORA** (starting and quitting midway). Half sketch, half shadow, holds a &quot;12%&quot; board. Says &quot;Chhod na, kuch naya karte hain!&quot;
+  - **DHUNDH** (no clarity, overthinking). Pale eyes looking two ways, legs fade into fog, tags UPSC? MBA? CODING? JOB? Says &quot;Pehle sab soch lo... phir dekhenge.&quot;
+  - **CHATORA** (junk food, late nights, no exercise). Amber greedy eyes, chips and samosa. Says &quot;Ek aur kha le... diet kal se.&quot;
+  - **LKK, Log Kya Kahenge** (comparison, family and society pressure; the boss). Pink slit eyes, crowd of shadows, whispers. Says &quot;Log kya kahenge?&quot;
+- **Rohan:** Arjun&#x27;s friend (teal cap). He brings the trick in one line.
+- **Chhotu (Aadat):** a habit plant in a pot with a face. He grows when Arjun shows up and wilts when he skips.
+
+### Look and devices
+- Dark rooms drawn with chalk lines. Arjun is the only bright colour; the shadow glows from behind in its form colour.
+- **Cricket scoreboard strip** on screen, e.g. `ARJUN 0/1 | b KAL | 6:00 AM`.
+  - Runs are days he showed up; wickets are times he gave in.
+  - &quot;OUT!&quot; stamp when the shadow wins a round; &quot;1* NOT OUT&quot; when Arjun survives.
+
+### Voice and text
+- **No narrator.** Voice is used only when a character speaks to someone. Everything else is told by visuals, on-screen text and sound.
+
+## THIS EPISODE
+- **Format:** {{Short 30 to 45 s, 9:16 | Long 6 to 8 min, 16:9}}
+- **Problem as a real moment** (time, place, object): {{e.g. 1 AM, in bed, &quot;bas 5 minute&quot; reels before an exam}}
+- **Form:** {{KAL / SCROLLU / ADHOORA / DHUNDH / CHATORA / LKK, or blank to choose}}
+- **Trick (one concrete action for today):** {{e.g. phone charges in another room; or blank to propose}}
+- **Episode number and continuity** (score so far, Chhotu stage, last tease): {{...}}
+- **Must include / avoid:** {{...}}
+
+## RULES
+1. **Hook in the first 2 seconds:** a strange or striking image, plus on-screen text of at most 5 words.
+   - Use the shadow doing something to Arjun or his things.
+   - No intro, no greeting, no channel name, no &quot;aaj hum baat karenge&quot;.
+2. **Show the problem, never explain it.** Use exact, relatable Indian detail:
+   - the time on a clock;
+   - the hostel or home room;
+   - mummy&#x27;s call;
+   - chai;
+   - the exam date;
+   - the gym bag gathering dust.
+   The viewer must think &quot;ye toh main hoon&quot; (that&#x27;s me).
+3. **The shadow wins first.** Show it with an OUT! and the score. Raise the stakes: the shadow grows, Chhotu wilts, the calendar fills with &quot;DIN 1&quot;.
+4. **The trick is ONE small, physical, doable action.**
+   - It is shown on screen, not lectured.
+   - It is usually brought by Rohan in one line, or discovered by Arjun.
+   - Give it a 2 to 3 word name shown as text, e.g. &quot;2-MINUTE RULE&quot;.
+5. **The win is small and believable.** One round won, the shadow shrinks, &quot;1* NOT OUT&quot;. No magic transformation.
+6. **Voice lines:**
+   - A Short has at most 5 lines and each takes at most 3 seconds to say. A long video has 15 to 30 lines.
+   - The shadow speaks in short, lazy, tempting lines, with its catchphrase at least once.
+   - Arjun&#x27;s best line is often one word (&quot;Aaj.&quot;).
+7. **On-screen text:** Roman Hinglish, at most 6 words at a time in a Short. Every spoken line also appears as text.
+8. **Language:** everyday Hinglish as young Indians text and talk. No heavy Hindi, no English lecture words, no &quot;motivation&quot;.
+9. **Endings:**
+   - **Short:** the last 2 seconds connect back to the first frame (loop), or another form&#x27;s eyes light up (tease). End with the question &quot;Tumhari parchhai ka kaun sa roop hai? Comment karo.&quot;
+   - **Long:** cricket structure:
+     1. Toss (setup and target)
+     2. Innings 1 (the shadow bowls; each excuse is a delivery; wickets fall)
+     3. Strategic timeout (the trick)
+     4. Innings 2 (comeback with one real setback)
+     5. Result scorecard and the next form&#x27;s tease
+10. **Pace (Short):** something changes on screen every 1.5 to 3 seconds, so there are no dead frames.
+11. **Respect:** health and mental-health topics stay kind and practical. No shaming, no medical claims. Suggest a doctor or counsellor when a topic needs one.
+
+## STEPS (work through them, then write)
+1. **Moments:** list 5 specific moments where this problem happens to an Indian 17 to 28 year old. Pick the most specific and visual one.
+2. **Hooks:** write 5 hook options, each as &quot;image + on-screen text&quot;. Pick the one that makes the viewer stop scrolling. Prefer the shadow doing something unexpected.
+3. **Beat sheet:**
+   - Short: hook, problem, shadow wins (OUT!), low point, trick, small win, loop or tease, question.
+   - Long: the cricket structure.
+4. **Script table:** write it with exact timings.
+5. **Self-check:** run it against the rules and fix any &quot;no&quot;.
+
+## OUTPUT FORMAT
+**A. Logline.** One line: who, what moment, which form, what trick.
+
+**B. Hook options.** The 5 options, then **chosen:** with one line of why.
+
+**C. Script table.** Long videos group the rows under Toss, Innings 1 and so on.
+
+| # | Time | What we SEE (action, 1 to 2 lines) | On-screen TEXT | VOICE (who: line) | SOUND (SFX / music mood) | SCORE / Chhotu / shadow size |
+|---|---|---|---|---|---|---|
+
+**D. Voice lines.** One row per line:
+
+| id | who | emotion | on-screen text (Roman) | TTS text (Devanagari) | max seconds |
+|---|---|---|---|---|---|
+
+**E. Packaging:**
+- 5 titles (Roman Hinglish, under 50 characters, a situation plus the parchhai or form, never &quot;motivation&quot;);
+- 3 thumbnail texts (at most 3 words each);
+- the first 2 lines of the description;
+- the pinned comment question;
+- 3 to 5 hashtags.
+
+**F. Self-check.** Answer yes or no for each rule (1 to 11), plus &quot;total duration matches the format&quot;.</pre>
+  </details>
+  <details class="prompt">
+   <summary>Master prompt 2: Visuals, scenes aur animation</summary>
+   <div class="bar"><button type="button" data-copy="p2">Copy prompt</button><span class="note" aria-live="polite" id="p2s"></span></div>
+   <pre id="p2">You are the storyboard artist and animation director of a hand-drawn 2D channel. Every frame is drawn by code on a canvas, so nothing can be &quot;AI generated&quot; or left vague. Turn the approved script below into a shot-by-shot scene and animation sheet. It must be exact enough that a coder can build each shot without guessing.
+
+## STYLE CONTEXT (fixed, do not change)
+
+### Night Ink look (default)
+- **Background:** near-black `#0f0e13`, with a soft lift behind the subject and a floor line. No grain or texture.
+- **Objects:** dark fills (`#16151c` / `#1d1c25`) with thin chalk outlines (`#e9e2d4` at about 50%), slightly wobbly, redrawn 8 times a second (hand-drawn &quot;boil&quot;).
+- **Arjun:** full colour; the mustard hoodie `#f2b33d` is the only warm colour in frame.
+- **The parchhai:** Arjun&#x27;s body as a black hand-drawn shadow (hatching, fur edge, smoke), glowing eyes and a rim glow in its form colour.
+  - KAL lavender `#c9a8ff`
+  - SCROLLU cyan `#5ee7f0`
+  - ADHOORA coral `#ff8a6a`
+  - DHUNDH pale `#dfe8ff`
+  - CHATORA amber `#ffb347`
+  - LKK pink `#ff7ab6`
+- **Red `#ff5a4a`** is used only for OUT! and alarms.
+
+### Day / paper look
+Cream paper, warm and flat. Use it only for Arjun&#x27;s plan, memories and the trick montage, as a contrast with the night.
+
+### Light tells the story
+- The lamp is low and the shadow is huge on the wall when Arjun gives in.
+- Window or sunrise light makes the shadow shrink when he acts.
+
+## VOCABULARY (use these words so every shot maps to code)
+
+### Sets
+- `night-room`: side view; bed with headboard left, side table, window with moon, floor line.
+- `wall-shadow`: low lamp, the shadow rises huge on the wall behind the bed.
+- `split`: top is the plan (day paper), bottom is the parchhai (night), with the scoreboard strip between.
+- `day-room`: the paper look.
+- `phone-close`: the phone screen fills the frame.
+- `face-close`: Arjun&#x27;s bust big.
+- `outdoor-chalk`: gym, park, road, college gate or hostel corridor, drawn as simple chalk outlines.
+- `void-spot`: black, with one spotlight.
+
+### Arjun
+- **Poses:** `stand`, `walk`, `sit`, `asleep-in-bed`, `pushup`, `phone-in-hands`, `lean`.
+- **Arms:** `relax`, `fist`, `point`, `grip`, `thumb`, `wave`, `open`, `spread`. Hands stay small.
+- **Expressions:** `determined`, `sleepy`, `worried`, `sad`, `big` (big smile), `grit`, `surprised`, `confident`, `happy`, `angry`, `tired`, `cry`, `neutral`.
+
+### Parchhai
+For each appearance, give:
+- **form;**
+- **size %** (100 = Arjun&#x27;s size);
+- **position:** beside bed, on wall, at door, under bed (eyes only), behind Arjun, sitting on him;
+- **action;**
+- **eyes:** closed, opening, open, blink, wide, looking at X;
+- **rim glow:** 0 to 1.
+
+### Props
+- KAL alarm clock (ticking or ringing)
+- phone (screen glow)
+- gym bag
+- wall calendar (&quot;DIN 1&quot; crossed)
+- Chhotu (stage 0 to 3, wilt yes or no)
+- chips jar, samosa
+- &quot;12%&quot; board
+- paper tags
+- shoes
+- water glass
+- books, laptop
+
+### HUD
+- **Strip parts:** e.g. `ARJUN 0/1 | b KAL | 6:00 AM`
+- **Stamps:** `OUT!` stamp (pop), `1* NOT OUT`
+- **Cards:** trick name card (e.g. &quot;2-MINUTE RULE&quot;), end scorecard card
+
+### Text styles
+- `hook`: big Fredoka bold, mustard or white with a dark stroke.
+- `caption`: Kalam handwriting, chalk colour.
+- `say`: Kalam in the speaker&#x27;s colour; the parchhai&#x27;s lines get its colour plus a glow.
+
+### Camera
+- `static` (default)
+- `push-in` (zoom 1 to 1.08)
+- `pull-out`
+- `pan-left` / `pan-right`
+- `shake` (alarm, impact, 0.3 s)
+- `tilt-up` (reveal the wall shadow)
+
+### Transitions
+- `cut` (default)
+- `smash-cut` (on a sound)
+- `match-cut` (same shape)
+- `fade-black` (only at the very end)
+
+### Animation words
+- `hold`
+- `ease-in-out`
+- `pop` (overshoot scale)
+- `snap`
+- `slow-grow`
+- `boil` (always on)
+- `blink`
+- `flicker` (phone or lamp)
+- `float-up` (z&#x27;s, hearts)
+
+### SFX names (generated library)
+`whoosh swish impact hit riser slowmo freeze tick keyclick pageflip clock heartbeat pop blip counter ding shimmer stinger footstep kick whistle carpass phonebuzz phonering cheer applause murmur rain thunder wind roomtone city hum powerup glitch flash buzz`
+
+### Music moods
+`mystery tension action wonder hopeful sad triumph playful calm dark epic`
+
+## FRAMING RULES
+- **9:16 (1080x1920):**
+  - Keep text between y = 180 and y = 1650.
+  - Keep nothing important in the bottom 280 px.
+  - The subject fills the middle 60%.
+- **16:9 (1920x1080):** keep text inside a 60 px margin. The strip sits top-left.
+- **One idea per shot.** The eye should know where to look within 0.3 s.
+- **Change something every 1.5 to 3 s in a Short:** a cut, a move, a text, a score change or an eye opening.
+- **Continuity:** the clock time, the score, Chhotu&#x27;s stage and the shadow&#x27;s size must make sense from shot to shot. List them.
+
+## APPROVED SCRIPT
+{{paste the script table and voice lines here}}
+
+## OUTPUT FORMAT
+
+**1. Shot list table:**
+
+| Shot id | Start to end (s) | Set and light | Camera | Arjun (pose, expression, action) | Parchhai (form, size %, position, action, eyes, rim) | Props and Chhotu | HUD (strip parts, stamp) | On-screen text (exact words, style, where) | Voice id | SFX (name @ second) |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+**2. Animation keys.** For each shot, a short list in local seconds (0 = shot start), with the easing word. For example:
+- `s03`
+  - t=0.0 hold, shadow eyes closed, rim 0.1
+  - t=0.6 eyes opening (ease-out 0.4 s)
+  - t=1.0 rim glow 0.1→1 (ease-in-out 0.8 s)
+  - t=2.2 right arm reaches the clock (ease-in-out 0.7 s), clock stops ringing (snap)
+
+**3. shots.json block:**
+```json
+{&quot;title&quot;: &quot;...&quot;, &quot;duration&quot;: 40, &quot;music&quot;: [{&quot;start&quot;: 0, &quot;end&quot;: 18, &quot;mood&quot;: &quot;mystery&quot;, &quot;intensity&quot;: 0.4}, {&quot;start&quot;: 18, &quot;end&quot;: 40, &quot;mood&quot;: &quot;hopeful&quot;, &quot;intensity&quot;: 0.6}],
+ &quot;shots&quot;: [{&quot;id&quot;: &quot;s01&quot;, &quot;set&quot;: &quot;wall-shadow&quot;, &quot;scene&quot;: &quot;hook&quot;, &quot;start&quot;: 0, &quot;end&quot;: 2.2, &quot;in&quot;: {&quot;type&quot;: &quot;cut&quot;}, &quot;bars&quot;: &quot;none&quot;,
+            &quot;sfx&quot;: [{&quot;at&quot;: 0.4, &quot;name&quot;: &quot;riser&quot;, &quot;gain&quot;: -10}], &quot;notes&quot;: &quot;&quot;, &quot;line&quot;: &quot;&quot;}]}
+```
+
+**4. voice.json block** (`at` = second in the whole video when the line starts):
+```json
+{&quot;lines&quot;: [{&quot;id&quot;: &quot;l1&quot;, &quot;who&quot;: &quot;parchhai&quot;, &quot;at&quot;: 4.6, &quot;text&quot;: &quot;Kal se pakka...&quot;, &quot;say&quot;: &quot;कल से पक्का...&quot;, &quot;emotion&quot;: &quot;lazy, slow&quot;}]}
+```
+
+**5. Thumbnail frame:** which shot and moment, what to change (Arjun&#x27;s face bigger, eyes brighter, at most 3 words of text), and its layout.
+
+**6. Continuity check:** a small table with shot id, clock, score, Chhotu stage and shadow size %.
+
+**7. Build notes:** anything new that needs drawing beyond the vocabulary above (a new prop or set), described as simple shapes.</pre>
+  </details>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="ask">
+   <h2>Aage badhne se pehle 4 faisle</h2>
+   <ol>
+    <li>Series ka naam "Mann Ke Monster" theek hai?<small>Doosre options: "Andar Ka Villain", "Arjun vs Aadat". Final karne se pehle YouTube pe handle check kar lena.</small></li>
+    <li>Cricket scoreboard ko har episode ka signature banayein?</li>
+    <li>Pehla Short Kal ka banayein? (Meri salaah: haan. Yeh sabse common problem hai aur thumbnail sabse strong hai.)</li>
+    <li>Short #1 kis layout mein banayein: "deewar wali parchhai" ya "Plan vs Parchhai" split?<small>Meri salaah: deewar wali. Pehle second mein hi ek aisa frame jo feed mein kisi aur ka nahi dikhta.</small></li>
+   </ol>
+  </div>
+  <p class="note" style="margin-top:14px">Niche check: ek chhoti web search mein koi Hindi animated channel nahi mila jo young adults ki bad habits ko alag-alag characters bana ke dikhata ho. Bachchon ke "good habits" cartoons milte hain. Yeh search poori nahi thi, isliye launch se pehle YouTube pe khud bhi search kar lena.</p>
+ </div>
+</section>
+
+<script>
+{
+const shorts=[
+ ['KAL','Deewar pe Arjun ki parchhai ki aankhein khulti hain. Text: "YE MERI PARCHHAI HAI".','2-minute rule: sirf joote pehno, bas shuru karo.','Meri parchhai mujhe gym nahi jaane deti'],
+ ['SCROLLU','"Bas 5 minute". Agle frame mein ghadi 1:47 AM, spiral aankhein chamak rahi hain.','Raat ko phone doosre kamre mein charge karo.','5 minute ki reel, 3 ghante gayab'],
+ ['ADHOORA','Aadha Arjun, aadhi parchhai. Kamra adhoore kaamon se bhara: 12% course, aadhi guitar, aadhi diary.','Naya tabhi shuru karo jab purana khatam ho. Finish line pehle likho.','Tumhare paas kitne adhoore kaam hain?'],
+ ['DHUNDH','Arjun chauraahe pe, dhundh mein 4 tags: UPSC? MBA? CODING? JOB?','2 hafte ka chhota experiment karo, poori zindagi ka faisla nahi.','UPSC, MBA ya coding? Ye monster sochne nahi deta'],
+ ['CHATORA','Raat 1 baje fridge ki roshni mein ek chamakti muskaan.','Ghar mein junk mat rakho. Craving aaye toh pehle ek glass paani.','Raat 1 baje ye monster jaagta hai'],
+ ['LKK','Shaadi mein 12 chamakti gulabi aankhein: "abhi tak job nahi?"','Apna scorecard: kal ke Arjun se compare karo, Sharma ji ke bete se nahi.','Sharma ji ka beta vs tum'],
+ ['KAL + SCROLLU','Exam se pehle wali raat, parchhai ke do roop ek saath bed pe.','25 minute ka timer, phone kamre ke bahar.','Exam se pehle wali raat ka sach'],
+ ['SAB ROOP','30 din ka scorecard. Parchhai ab chhoti, Chhotu ab paudha.','Zero mat hone do: bure din 1 push-up bhi chalega.','30 din baad meri parchhai ka kya hua']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('shorts').innerHTML=shorts.map((r,i)=>`<tr><td>${i+1}</td><td class="m">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><b>${esc(r[3])}</b></td></tr>`).join('');
+const beats=[
+ ['0:00 – 0:02','Layout 1. Lamp wala kamra, Arjun so raha hai. Deewar pe uski parchhai uthti hai aur lavender aankhein khulti hain.','YE MERI PARCHHAI HAI / aur ye mujhe gym nahi jaane deti...',null],
+ ['0:02 – 0:06','Alarm "6:00 · DIN 1" bajta hai. Parchhai ka haath deewar se nikal ke snooze daba deta hai. Scoreboard slide karta hai: "OUT! b KAL · ARJUN 0/1".',null,['Parchhai','Kal se pakka...']],
+ ['0:06 – 0:14','Layout 2. Upar Arjun ka plan, neeche parchhai ka plan. MON, TUE, WED: beech ka score 0-1, 0-2, 0-3. Har din parchhai badi, khidki pe Chhotu murjhata hai.','DIN 1... DIN 1... DIN 1...',null],
+ ['0:14 – 0:18','Parchhai poori deewar aur chhat pe phail gayi. Arjun neeche chhota sa.','Kal kabhi aata hi nahi.',null],
+ ['0:18 – 0:23','Phone buzz karta hai: Rohan ka video call.','2-MINUTE RULE',['Rohan','Bhai, sirf 2 minute. Bas joote pehen.']],
+ ['0:23 – 0:32','Arjun ek joota pehenta hai. Khidki se dhoop aati hai. Timer 0:00 se 2:00, push-ups; har push-up pe parchhai chhoti. Score 1, 2, 4, 6! Chhotu pe naya patta.',null,null],
+ ['0:32 – 0:37','Parchhai ab Arjun ke pairon ke paas ek normal chhoti parchhai. Scoreboard: "ARJUN 1* NOT OUT".',null,['Parchhai / Arjun','"...kal se pakka?" / "Aaj."']],
+ ['0:37 – 0:40','Deewar pe ek aur parchhai, cyan spiral aankhein (Scrollu, agla episode). Cut wapas pehle frame pe: loop.','Tumhari parchhai ka kaun sa roop hai? Comment karo.',null]
+];
+document.getElementById('board').innerHTML=beats.map(b=>`<div class="beat"><time>${esc(b[0])}</time><div><p>${esc(b[1])}</p>${b[2]?`<p><span class="tag">Text</span>${esc(b[2])}</p>`:''}${b[3]?`<p><span class="tag v">Voice: ${esc(b[3][0])}</span><span class="say">${esc(b[3][1])}</span></p>`:''}</div></div>`).join('');
+for(const b of document.querySelectorAll('[data-copy]')){b.addEventListener('click',async()=>{const id=b.dataset.copy,st=document.getElementById(id+'s');try{await navigator.clipboard.writeText(document.getElementById(id).textContent);st.textContent='Copy ho gaya.'}catch(e){st.textContent='Copy nahi hua. Text select karke copy karein.'}});}
+}
+</script>
+</body>
+</html>
