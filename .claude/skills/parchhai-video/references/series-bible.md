@@ -133,11 +133,14 @@ Safe area: keep text between y = 180 and y = 1650 (of 1920). The bottom 280 px a
    - In a Short, the last frame connects to the first so it loops.
    - In a long video, another form's eyes appear (the next episode).
 7. **End question:** "Tumhari parchhai ka kaun sa roop hai? Comment karo."
+8. **Vary the setting (user's rule).** Do not open every episode in bed or in Arjun's room. Start wherever the moment really happens: bus stop, park, college gate, result board, kitchen, metro, gym. Use the bedroom only when the problem truly lives there.
+9. **Action over words (user's rule).** When a comparison can be shown, show it as two actions happening at the same moment. Never have Arjun explain it ("99% log kya karte hain...").
 
 ## Formats
 - **Short:**
   - 30 to 45 s, 9:16 at 1080x1920, 24 fps.
   - 6 to 10 shots, 2 to 5 voice lines.
+- **99% vs 1% Short (proven layout, s01):** 9:16 split LEFT | RIGHT. Left: a grey crowd (bheed) of about 20 people, all doing the easy thing together. Right: Arjun alone, doing the hard thing at the same time. Shared time chip on the divider; "99%" and "1%" in the header; no dialogue. 3 action rounds in different places, then "1 saal baad", then one crowd member steps out to join him. Code: `projects/s01-99-vs-1/scenes/shots/ep.js` (`crowd()`, `phoneCrowd()`, `pushCrowd()`, `failCrowd()`).
 - **Long (weekly):** 6 to 8 min, 16:9 at 720p, 24 fps, built like a cricket match:
   1. Toss (0:00 to 0:40): the setup and the target.
   2. Innings 1: the shadow bowls; every excuse is a delivery; wickets fall.

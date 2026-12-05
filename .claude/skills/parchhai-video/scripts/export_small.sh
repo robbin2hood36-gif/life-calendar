@@ -9,7 +9,7 @@ in="${1:?usage: export_small.sh in.mp4 [out.mp4] [crf]}"
 out="${2:-${in%.*}_small.mp4}"
 crf="${3:-28}"
 if ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$in" | grep -q .; then
-  audio=(-c:a aac -b:a 96k -ac 2)
+  audio=(-af "alimiter=limit=0.891:level=disabled" -c:a aac -b:a 96k -ac 2)   # peak safety at -1 dBFS
 else
   audio=(-an)
 fi

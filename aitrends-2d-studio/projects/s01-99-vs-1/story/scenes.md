@@ -1,30 +1,14 @@
-# 99% vs 1%: Scenes and animation
+# 99% vs 1% (Scenes and animation, v2)
 
-Layout: split screen for the whole Short except the ending. TOP half = 99% (Night Ink, moon, the shadow grows). BOTTOM half = 1% (warmer lift, dawn window, desk lamp). Divider strip at y 905-995 carries the round name. Tags "99% | ARJUN x" (y 190) and "1% | ARJUN x" (y 1012). Captions sit on the floor strip of each half (y 864 and y 1604). Bottom-half text stays left of x 940 (YouTube buttons).
+Layout: 9:16 split LEFT | RIGHT at x = 540 for the whole Short (the divider fades in the ending). Header band y 150-330: "99%" (cool grey, x 255) and "1%" (mustard, x 790), with the habit pots (left wilts, Chhotu right grows at 10.2, 17.7, 24.7 s). Shared time chip on the divider at y 356. Floor at y 1560.
 
-## Shot list
-| Shot | Time | Set and light | TOP (99%) | BOTTOM (1%) | HUD / text | SFX |
-|---|---|---|---|---|---|---|
-| s01 | 0-12 | split bedroom, night / dawn | Arjun asleep, Kal stands by the side table, reaches and snoozes the alarm, grows to 128% | same until 4.2; swish: Arjun up, switches alarm off, shadow asleep in the bed, sunrise, stretch, Chhotu leaf | hook badge "99% vs 1%", "Same Arjun. / Same parchhai.", ROUND 1, OUT! / NOT OUT, "5 minute aur..." / "Uth gaya." | impact, shimmer, riser, whoosh, alarm, swish, clicks, hit, ding, pop |
-| s02 | 12-20.5 | split desk, phone glow / desk lamp | phone in hands, cyan glow, Scrollu looms, wall clock 11:47 PM to 2:13 AM, OUT!, Scrollu grows | book, writing, phone in a PHONE box, timer 25:00 to 00:00, tiny Scrollu fades, Chhotu stage 2 | ROUND 2 11:47 PM EXAM KAL, "Bas ek aur reel..." / "Phone door. Bas 25 minute." | whoosh, phone buzz, ticking, counter, hit, ding, pop |
-| s03 | 20.5-29 | split plain room | holds "32/100 FAIL", coral shadow points at the bin, paper flies in, Arjun slumps, OUT! | same paper flies onto a cork board, "GALTI #1: dekhi", fist, Chhotu flowers | ROUND 3 RESULT: FAIL, "Chhod de. Kuch naya kar." / "Galti dekhi. Phir se." | whoosh, stinger, page, swish, thud, hit, ding, pop |
-| s04 | 29-35 | split night / full sunrise | huge Kal by the bed, Arjun asleep, Chhotu wilted, "0/3 OUT, OUT, OUT" | Arjun stands, fist, tiny sleepy shadow at his feet, Chhotu big flower, "3* NOT OUT" | 3 DIN BAAD SCORECARD, "Kal se pakka..." / "Wahi Arjun. Alag choice." | whoosh, impact, shimmer, ding |
-| s05 | 35-41 | full screen night | one Arjun, his shadow beside him shrinks from 145% to 42% when he raises his fist | | "Parchhai sabke paas hai." / "1% bas shuru kar dete hain. (pehle sirf 2 minute)" / "Tum kaun ho? 99% ya 1%? Comment karo" | whoosh, power-up, pop, riser into the loop |
+The crowd: 21 grey people in 4 rows (s 0.20, 0.27, 0.34, 0.44), back rows behind a dark haze. Six muted outfits (hoodie/tee, cap/no cap). Arjun: s 0.88 at x 810, the only warm colour.
 
-## Animation keys (local seconds)
-- s01: 0.1 badge pops; 0.5 both shadows open their eyes; 0.6-1.4 rim glow up; 1.1 "Same..." captions; 3.0 round strip + tags; 3.3 both alarms ring; TOP 3.9-4.6 reach, 4.75 click, 5.3 OUT!, 5.6 caption, 6.0-11.8 grow; BOTTOM 4.15 white swish flash, 4.6-7.2 sunrise, 4.9 click, 5.4 caption, 5.5 NOT OUT, 7.0 stretch, 8.5 Chhotu leaf (pop), 8.6 arms down.
-- s02: 0.8 captions; TOP 1.5-4.0 clock runs, 4.3 OUT!, 4.6-8.4 grow; BOTTOM 1.2-4.2 timer, pencil moves all along, 4.6 NOT OUT, 5.2 Chhotu stage 2.
-- s03: 0.9 top caption; TOP 2.4-3.2 paper to the bin, 3.2 arms drop + slump, 3.8 OUT!, 4.2-8.4 grow; BOTTOM 1.0 grit, 2.2-3.0 paper to the board, 3.1 note, 3.2 fist, 3.4 caption, 4.0 NOT OUT, 4.6 flower.
-- s04: 0.3/0.5 big scores pop, 0.8 fist, 1.2 flower pop + glow, 1.6/2.0 captions, Kal grows throughout.
-- s05: 0.2 line 1; 2.3 line 2 + fist + shadow shrinks (to 3.8); 4.3 question; 4.8 "Comment karo".
-
-## Continuity
-| Shot | Clock | 99% score | 1% score | Chhotu 99% / 1% | Shadow 99% / 1% |
-|---|---|---|---|---|---|
-| s01 | 6:00 AM | 0/1 | 1* | wilting / stage 1 | 128% / asleep |
-| s02 | 11:47 PM to 2:13 AM | 0/2 | 2* | wilted / stage 2 | 125% / tiny |
-| s03 | next day | 0/3 | 3* | wilted / stage 3 | 122% / small |
-| s04 | 3 din baad | 0/3 | 3* | wilted / flower | huge / tiny at feet |
-
-## Music
-0-29 s "tension" (intensity 0.55), 29-41 s "hopeful" (0.65). No voice, so music is the main bed.
+| Shot | Time | Set | Animation keys |
+|---|---|---|---|
+| h01 | 0-3 | plain | 99% pops 0.05, 1% pops 0.35; chip 0.9; crowd heads turn right 1.45-1.65 (ripple 25 ms per column), back at 2.55 |
+| r1 | 3-10.5 | bus stop (street, shelter roof y 560, BUS sign) | clock 9:00 to 9:20; feed icons rise from phones; page turns every 1.3 s; book closes at 5.0 + green tick 5.15; bus slides in 5.7-6.4, leaves 6.75-7.3; Arjun is gone after 6.6 |
+| r2 | 10.5-18 | park (trees, grass from y 880; warm lamp on the right) | push-ups for all, rep 0.95 s; each crowd member quits at 1.3 + n*0.36 s (flop dust, then phone glow); Arjun's count pops per rep |
+| r3 | 18-25 | dark room / board | papers appear 0.3; crumple 1.8-2.2; throw 2.3-2.9; walk away (back view, shrink, fade) from 3.0; right: pin 2.2-2.8, fist 3.0, TRY #2 3.8, book 4.6 |
+| r4 | 25-31 | sunrise right | PASS paper up 0.4-0.75; crowd lowers phones and looks right from 2.6 |
+| e01 | 31-37.5 | crowd + sunrise | header out 0-0.35, divider out 0.6-1.4; walker 1.0-3.6 (scale 0.44 to 0.8, hoodie grey to orange); Arjun waves 3.7; texts at 0.4, 1.3, 2.6 |

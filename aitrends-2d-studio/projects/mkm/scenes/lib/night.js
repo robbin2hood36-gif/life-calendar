@@ -26,7 +26,7 @@ export function sideTable(g, x, floor, w, h, t) {
   stroke(g, [[x + 12, floor - h * 0.52], [x + w - 12, floor - h * 0.52]], ch(0.35), 2.5, { t, seed: 52 }); ell(g, x + w / 2, floor - h * 0.28, 5, 5, ch(0.6), { line: null });
 }
 // bed seen from the side, headboard on the left; Arjun asleep with his head on the pillow, blanket to the chin
-// o.expr: Arjun's face; o.empty: nobody in bed; o.sleeper(hx, hy, s): draw someone else in bed (under the blanket)
+// o.expr: the sleeper's face; o.who: who sleeps (default Arjun); o.empty: nobody in bed; o.sleeper(hx, hy, s): draw someone else in bed (under the blanket)
 export function nightBed(g, x, floor, len, s, t, o = {}) {
   box(g, x - 26 * s, floor - 330 * s, 34 * s, 330 * s, NIGHT.fill2, { r: 8, line: ch(0.5), lw: 3, t, seed: 61 });
   box(g, x, floor - 190 * s, len, 130 * s, NIGHT.fill, { r: 14, line: ch(0.5), lw: 3, t, seed: 62 });
@@ -35,7 +35,7 @@ export function nightBed(g, x, floor, len, s, t, o = {}) {
   const hx = x + 150 * s, hy = floor - 252 * s;
   if (o.sleeper) o.sleeper(hx, hy, s);   // something else sleeps here (e.g. the shadow), drawn under the blanket
   else if (!o.empty) { g.save(); g.beginPath(); g.rect(x - 200 * s, floor - 700 * s, len + 400 * s, 520 * s); g.clip(); g.filter = 'brightness(0.9)';
-    g.translate(hx, hy); g.rotate(-1.25); bust(g, 0, 0, 64 * s, { expr: o.expr || 'sleepy', t, who: HERO, still: true, arms: { l: [0.1, 0.1], r: [0.1, 0.1] } }); g.restore(); }
+    g.translate(hx, hy); g.rotate(-1.25); bust(g, 0, 0, 64 * s, { expr: o.expr || 'sleepy', t, who: o.who || HERO, seed: o.seed || 0, still: true, arms: { l: [0.1, 0.1], r: [0.1, 0.1] } }); g.restore(); }
   box(g, x + 200 * s, floor - 262 * s, len - 196 * s, 140 * s, NIGHT.blanket, { r: 60 * s, line: ch(0.55), lw: 3, t, seed: 65 });
   for (let i = 0; i < 4; i++) { const bx = x + 300 * s + i * (len - 360 * s) / 4; stroke(g, [[bx, floor - 248 * s], [bx + 26 * s, floor - 132 * s]], alpha(NIGHT.blanketLine, 0.9), 4, { t, seed: 66 + i }); }
   return [hx, hy - 40 * s];
