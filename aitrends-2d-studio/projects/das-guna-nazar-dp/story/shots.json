@@ -1,0 +1,1 @@
+{ "title": "dp", "duration": 1.0, "shots": [ { "id": "dp", "start": 0, "end": 1.0, "in": { "type": "cut" }, "bars": "none", "vignette": false, "sfx": [], "line": "" } ], "music": [], "sfx": [] }
